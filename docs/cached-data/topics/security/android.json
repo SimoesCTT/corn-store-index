@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-11-28T11:40:06.254521+00:00",
+  "lastUpdated": "2026-11-29T11:52:42.709271+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2344,
+      "stargazersCount": 2348,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-11-04T21:51:00Z",
       "latestReleaseDate": "2026-11-04T21:51:00Z",
-      "trendingScore": 2344.0,
-      "popularityScore": 2344,
+      "trendingScore": 2348.0,
+      "popularityScore": 2348,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -80,7 +80,7 @@
       "description": "Unlock your Android phone with an alternative PIN, and run any root command when you enter it. Works before the first unlock after a reboot. (Xposed)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leohearts/AlternativeUnlockXposed",
-      "stargazersCount": 209,
+      "stargazersCount": 210,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -96,8 +96,8 @@
       "releasesUrl": "https://api.github.com/repos/leohearts/AlternativeUnlockXposed/releases{/id}",
       "updatedAt": "2026-10-07T04:47:19Z",
       "latestReleaseDate": "2026-10-07T04:47:19Z",
-      "trendingScore": 209.0,
-      "popularityScore": 209,
+      "trendingScore": 210.0,
+      "popularityScore": 210,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1252,
+      "stargazersCount": 1255,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1252.0,
-      "popularityScore": 1252,
+      "trendingScore": 1255.0,
+      "popularityScore": 1255,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -267,7 +267,7 @@
       "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 577,
+      "stargazersCount": 576,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -293,10 +293,10 @@
         "vault"
       ],
       "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
-      "updatedAt": "2026-11-10T23:52:00Z",
-      "latestReleaseDate": "2026-11-10T23:52:00Z",
-      "trendingScore": 577.0,
-      "popularityScore": 577,
+      "updatedAt": "2026-11-29T10:56:04Z",
+      "latestReleaseDate": "2026-11-29T10:56:04Z",
+      "trendingScore": 576.0,
+      "popularityScore": 576,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -427,7 +427,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 171,
+      "stargazersCount": 172,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -442,8 +442,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 171.0,
-      "popularityScore": 171,
+      "trendingScore": 172.0,
+      "popularityScore": 172,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -461,7 +461,7 @@
       "description": "A realtime malware scanner (fork of Divestos version)| Maintained by: @Inhishonor",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MaintainTeam/Hypatia",
-      "stargazersCount": 490,
+      "stargazersCount": 491,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -472,8 +472,8 @@
       "releasesUrl": "https://api.github.com/repos/MaintainTeam/Hypatia/releases{/id}",
       "updatedAt": "2026-02-20T17:47:33Z",
       "latestReleaseDate": "2026-02-20T17:47:33Z",
-      "trendingScore": 490.0,
-      "popularityScore": 490,
+      "trendingScore": 491.0,
+      "popularityScore": 491,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -672,7 +672,7 @@
       "description": "A simple app for discovering tools that respects your privacy.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kaleedtc/Privacium",
-      "stargazersCount": 307,
+      "stargazersCount": 309,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -697,8 +697,8 @@
       "releasesUrl": "https://api.github.com/repos/kaleedtc/Privacium/releases{/id}",
       "updatedAt": "2026-10-14T19:32:20Z",
       "latestReleaseDate": "2026-10-14T19:32:20Z",
-      "trendingScore": 307.0,
-      "popularityScore": 307,
+      "trendingScore": 309.0,
+      "popularityScore": 309,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -763,7 +763,7 @@
       "description": "Privacy-first SOS application for sending emergency messages and real-time location updates to trusted contacts.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dhilipmpms/SOS-alerter",
-      "stargazersCount": 35,
+      "stargazersCount": 36,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -785,8 +785,8 @@
       "releasesUrl": "https://api.github.com/repos/dhilipmpms/SOS-alerter/releases{/id}",
       "updatedAt": "2026-07-24T17:42:08Z",
       "latestReleaseDate": "2026-07-24T17:42:08Z",
-      "trendingScore": 35.0,
-      "popularityScore": 35,
+      "trendingScore": 36.0,
+      "popularityScore": 36,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
