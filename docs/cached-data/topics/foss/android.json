@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-11-30T14:12:11.418340+00:00",
+  "lastUpdated": "2026-12-01T17:34:18.032827+00:00",
   "totalCount": 56,
   "repositories": [
     {
@@ -106,7 +106,7 @@
       "description": "An open-source Android app for music recognition that integrates AudD, ACRCloud, and Shazam to perform song identification.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AudileTeam/Audile",
-      "stargazersCount": 1446,
+      "stargazersCount": 1447,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -126,8 +126,8 @@
       "releasesUrl": "https://api.github.com/repos/AudileTeam/Audile/releases{/id}",
       "updatedAt": "2026-11-27T22:07:18Z",
       "latestReleaseDate": "2026-11-27T22:07:18Z",
-      "trendingScore": 1446.0,
-      "popularityScore": 1446,
+      "trendingScore": 1447.0,
+      "popularityScore": 1447,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -145,7 +145,7 @@
       "description": "A simple, rational music player for android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OxygenCobalt/Auxio",
-      "stargazersCount": 4531,
+      "stargazersCount": 4536,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -170,8 +170,8 @@
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
       "updatedAt": "2026-08-04T04:07:24Z",
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "trendingScore": 4531.0,
-      "popularityScore": 4531,
+      "trendingScore": 4536.0,
+      "popularityScore": 4536,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -189,7 +189,7 @@
       "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 576,
+      "stargazersCount": 573,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -217,8 +217,8 @@
       "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
       "updatedAt": "2026-11-29T10:56:04Z",
       "latestReleaseDate": "2026-11-29T10:56:04Z",
-      "trendingScore": 576.0,
-      "popularityScore": 576,
+      "trendingScore": 573.0,
+      "popularityScore": 573,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -236,7 +236,7 @@
       "description": "Book's Story \u2014 Material You eBook reader built with Jetpack Compose. Free & Open source & Ad-free, with extensive customization options and support for multiple file formats.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Acclorite/book-story",
-      "stargazersCount": 1437,
+      "stargazersCount": 1438,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -263,8 +263,8 @@
       "releasesUrl": "https://api.github.com/repos/Acclorite/book-story/releases{/id}",
       "updatedAt": "2025-10-13T11:53:04Z",
       "latestReleaseDate": "2025-10-13T11:53:04Z",
-      "trendingScore": 1437.0,
-      "popularityScore": 1437,
+      "trendingScore": 1438.0,
+      "popularityScore": 1438,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -282,7 +282,7 @@
       "description": "Clean, fast, and Material-driven Android music player with powerful features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mardous/BoomingMusic",
-      "stargazersCount": 636,
+      "stargazersCount": 639,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -303,8 +303,8 @@
       "releasesUrl": "https://api.github.com/repos/mardous/BoomingMusic/releases{/id}",
       "updatedAt": "2026-09-28T18:53:16Z",
       "latestReleaseDate": "2026-09-28T18:53:16Z",
-      "trendingScore": 636.0,
-      "popularityScore": 636,
+      "trendingScore": 639.0,
+      "popularityScore": 639,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -322,7 +322,7 @@
       "description": "A simple calendar with events, customizable widgets and no ads.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Calendar",
-      "stargazersCount": 2308,
+      "stargazersCount": 2310,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -335,8 +335,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Calendar/releases{/id}",
       "updatedAt": "2026-11-07T16:07:42Z",
       "latestReleaseDate": "2026-11-07T16:07:42Z",
-      "trendingScore": 2308.0,
-      "popularityScore": 2308,
+      "trendingScore": 2310.0,
+      "popularityScore": 2310,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -386,7 +386,7 @@
       "description": "Customizable, privacy\u2011first, open-source clock app inspired by AOSP Clock",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BlackyHawky/Clock",
-      "stargazersCount": 1219,
+      "stargazersCount": 1220,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -414,8 +414,8 @@
       "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
       "updatedAt": "2026-11-29T16:10:54Z",
       "latestReleaseDate": "2026-11-29T16:10:54Z",
-      "trendingScore": 1219.0,
-      "popularityScore": 1219,
+      "trendingScore": 1220.0,
+      "popularityScore": 1220,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -539,7 +539,7 @@
       "description": "EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/EasyNotes",
-      "stargazersCount": 1108,
+      "stargazersCount": 1109,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -556,8 +556,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/EasyNotes/releases{/id}",
       "updatedAt": "2026-01-24T15:53:52Z",
       "latestReleaseDate": "2026-01-24T15:53:52Z",
-      "trendingScore": 1108.0,
-      "popularityScore": 1108,
+      "trendingScore": 1109.0,
+      "popularityScore": 1109,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -575,7 +575,7 @@
       "description": "A multi-platform document and e-book reader.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Aryan-Raj3112/episteme",
-      "stargazersCount": 1403,
+      "stargazersCount": 1459,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -594,8 +594,8 @@
       "releasesUrl": "https://api.github.com/repos/Aryan-Raj3112/episteme/releases{/id}",
       "updatedAt": "2026-11-25T05:18:41Z",
       "latestReleaseDate": "2026-11-25T05:18:41Z",
-      "trendingScore": 1403.0,
-      "popularityScore": 1403,
+      "trendingScore": 1459.0,
+      "popularityScore": 1459,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -613,7 +613,7 @@
       "description": "A minimalist android launcher to help you quit your phone addiction",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GeorgeClensy/Escape-Launcher",
-      "stargazersCount": 486,
+      "stargazersCount": 490,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -640,8 +640,8 @@
       "releasesUrl": "https://api.github.com/repos/GeorgeClensy/Escape-Launcher/releases{/id}",
       "updatedAt": "2026-01-02T20:22:12Z",
       "latestReleaseDate": "2026-01-02T20:22:12Z",
-      "trendingScore": 486.0,
-      "popularityScore": 486,
+      "trendingScore": 490.0,
+      "popularityScore": 490,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -659,7 +659,7 @@
       "description": "Open-source, ad-free Android multimedia recorder with background video recording, screen recording, live streaming, and remote camera control",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/anonfaded/FadCam",
-      "stargazersCount": 2933,
+      "stargazersCount": 2936,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -685,8 +685,8 @@
       "releasesUrl": "https://api.github.com/repos/anonfaded/FadCam/releases{/id}",
       "updatedAt": "2026-08-17T23:04:17Z",
       "latestReleaseDate": "2026-08-17T23:04:17Z",
-      "trendingScore": 2933.0,
-      "popularityScore": 2933,
+      "trendingScore": 2936.0,
+      "popularityScore": 2936,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -715,8 +715,8 @@
         "retro-game"
       ],
       "releasesUrl": "https://api.github.com/repos/rama-io/fikret/releases{/id}",
-      "updatedAt": "2026-11-18T05:37:30Z",
-      "latestReleaseDate": "2026-11-18T05:37:30Z",
+      "updatedAt": "2026-12-01T08:42:55Z",
+      "latestReleaseDate": "2026-12-01T08:42:55Z",
       "trendingScore": 4.0,
       "popularityScore": 4,
       "dailyStars": 0,
@@ -736,7 +736,7 @@
       "description": "Easy app for managing your files without ads, respecting your privacy & security",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/File-Manager",
-      "stargazersCount": 1908,
+      "stargazersCount": 1912,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -749,8 +749,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/File-Manager/releases{/id}",
       "updatedAt": "2026-11-21T17:08:59Z",
       "latestReleaseDate": "2026-11-21T17:08:59Z",
-      "trendingScore": 1908.0,
-      "popularityScore": 1908,
+      "trendingScore": 1912.0,
+      "popularityScore": 1912,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -805,41 +805,6 @@
       "downloadCount": 0
     },
     {
-      "id": 3154266564004480439,
-      "name": "foss-browser-android-tv",
-      "fullName": "virusdeflect21/foss-browser-android-tv",
-      "owner": {
-        "login": "virusdeflect21",
-        "avatarUrl": "https://github.com/virusdeflect21.png"
-      },
-      "description": "Android TV port of FOSS Browser: remote mouse pointer, 10-foot UI, idle hiding, edge scrolling. AGPL-3.0.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/virusdeflect21/foss-browser-android-tv",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "agpl",
-        "android",
-        "android-tv",
-        "browser",
-        "foss",
-        "leanback",
-        "tv",
-        "webview"
-      ],
-      "releasesUrl": "https://api.github.com/repos/virusdeflect21/foss-browser-android-tv/releases{/id}",
-      "updatedAt": "2026-10-19T17:16:35Z",
-      "latestReleaseDate": "2026-10-19T17:16:35Z",
-      "trendingScore": 2.0,
-      "popularityScore": 2,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 6782965189606880783,
       "name": "Gallery",
       "fullName": "FossifyOrg/Gallery",
@@ -850,7 +815,7 @@
       "description": "Browse your memories without any interruptions with this photo and video gallery",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Gallery",
-      "stargazersCount": 3970,
+      "stargazersCount": 3974,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -863,8 +828,51 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Gallery/releases{/id}",
       "updatedAt": "2026-11-21T17:10:55Z",
       "latestReleaseDate": "2026-11-21T17:10:55Z",
-      "trendingScore": 3970.0,
-      "popularityScore": 3970,
+      "trendingScore": 3974.0,
+      "popularityScore": 3974,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 4689915400346690934,
+      "name": "iPlay",
+      "fullName": "skt019/iPlay",
+      "owner": {
+        "login": "skt019",
+        "avatarUrl": "https://github.com/skt019.png"
+      },
+      "description": "iPlay \u2014 No Track, No Ads Android HD Video & Music Player | \ud83d\udd12 Private 4-Digit PIN Vault, Pop-up PiP Video, Seekbar Frame Preview, Dolby Atmos 7.1 & GitHub Auto-Update",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/skt019/iPlay",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audio-player",
+        "dolby-atmos",
+        "foss",
+        "java",
+        "media-player",
+        "music-player",
+        "no-ads",
+        "no-tracking",
+        "obtainium",
+        "offline-music-player",
+        "pip-player",
+        "privacy",
+        "private-vault",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/skt019/iPlay/releases{/id}",
+      "updatedAt": "2026-11-30T19:21:29Z",
+      "latestReleaseDate": "2026-11-30T19:21:29Z",
+      "trendingScore": 2.0,
+      "popularityScore": 2,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -882,7 +890,7 @@
       "description": "Easy keyboard for inserting all kinds of texts, special characters and numbers.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Keyboard",
-      "stargazersCount": 711,
+      "stargazersCount": 712,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -895,8 +903,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Keyboard/releases{/id}",
       "updatedAt": "2026-02-02T06:05:10Z",
       "latestReleaseDate": "2026-02-02T06:05:10Z",
-      "trendingScore": 711.0,
-      "popularityScore": 711,
+      "trendingScore": 712.0,
+      "popularityScore": 712,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -914,7 +922,7 @@
       "description": "A practical and customizable launcher for launching your favorite apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Launcher",
-      "stargazersCount": 741,
+      "stargazersCount": 742,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -927,8 +935,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Launcher/releases{/id}",
       "updatedAt": "2026-02-17T02:37:58Z",
       "latestReleaseDate": "2026-02-17T02:37:58Z",
-      "trendingScore": 741.0,
-      "popularityScore": 741,
+      "trendingScore": 742.0,
+      "popularityScore": 742,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -993,7 +1001,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music \u266b",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "stargazersCount": 2207,
+      "stargazersCount": 2420,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1021,8 +1029,8 @@
       "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
       "updatedAt": "2026-11-29T22:39:24Z",
       "latestReleaseDate": "2026-11-29T22:39:24Z",
-      "trendingScore": 2207.0,
-      "popularityScore": 2207,
+      "trendingScore": 2420.0,
+      "popularityScore": 2420,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1120,8 +1128,8 @@
         "privacy-first"
       ],
       "releasesUrl": "https://api.github.com/repos/rama-io/mako_zero/releases{/id}",
-      "updatedAt": "2026-11-24T22:45:00Z",
-      "latestReleaseDate": "2026-11-24T22:45:00Z",
+      "updatedAt": "2026-12-01T11:29:15Z",
+      "latestReleaseDate": "2026-12-01T11:29:15Z",
       "trendingScore": 5.0,
       "popularityScore": 5,
       "dailyStars": 0,
@@ -1243,7 +1251,7 @@
       "description": "An F-Droid client with modern UI and an arsenal of extra features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/NeoApplications/Neo-Store",
-      "stargazersCount": 5771,
+      "stargazersCount": 5781,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1255,8 +1263,8 @@
       "releasesUrl": "https://api.github.com/repos/NeoApplications/Neo-Store/releases{/id}",
       "updatedAt": "2026-10-23T00:58:55Z",
       "latestReleaseDate": "2026-10-23T00:58:55Z",
-      "trendingScore": 5771.0,
-      "popularityScore": 5771,
+      "trendingScore": 5781.0,
+      "popularityScore": 5781,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1391,7 +1399,7 @@
       "description": "Open Notes is a minimal note taking app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Fandroid745/Open-notes",
-      "stargazersCount": 72,
+      "stargazersCount": 73,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1411,8 +1419,8 @@
       "releasesUrl": "https://api.github.com/repos/Fandroid745/Open-notes/releases{/id}",
       "updatedAt": "2026-10-01T05:21:51Z",
       "latestReleaseDate": "2026-10-01T05:21:51Z",
-      "trendingScore": 72.0,
-      "popularityScore": 72,
+      "trendingScore": 73.0,
+      "popularityScore": 73,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1476,7 +1484,7 @@
       "description": "A handy phone call manager with phonebook, number blocking and multi-SIM support",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Phone",
-      "stargazersCount": 1427,
+      "stargazersCount": 1428,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1489,8 +1497,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Phone/releases{/id}",
       "updatedAt": "2026-02-03T02:36:25Z",
       "latestReleaseDate": "2026-02-03T02:36:25Z",
-      "trendingScore": 1427.0,
-      "popularityScore": 1427,
+      "trendingScore": 1428.0,
+      "popularityScore": 1428,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1598,7 +1606,7 @@
       "description": "Explore apps published on GitHub, view release details, and install APKs instantly \u2014 all in one place. Developed using pure Kotlin, optimized for modern Android devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/samyak2403/RepoStore",
-      "stargazersCount": 1420,
+      "stargazersCount": 1421,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1617,8 +1625,8 @@
       "releasesUrl": "https://api.github.com/repos/samyak2403/RepoStore/releases{/id}",
       "updatedAt": "2026-10-29T13:06:00Z",
       "latestReleaseDate": "2026-10-29T13:06:00Z",
-      "trendingScore": 1420.0,
-      "popularityScore": 1420,
+      "trendingScore": 1421.0,
+      "popularityScore": 1421,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1661,8 +1669,8 @@
         "storyteller"
       ],
       "releasesUrl": "https://api.github.com/repos/pkmetski/riffle/releases{/id}",
-      "updatedAt": "2026-11-30T09:37:31Z",
-      "latestReleaseDate": "2026-11-30T09:37:31Z",
+      "updatedAt": "2026-11-30T19:49:42Z",
+      "latestReleaseDate": "2026-11-30T19:49:42Z",
       "trendingScore": 17.0,
       "popularityScore": 17,
       "dailyStars": 0,
@@ -1734,8 +1742,8 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/rama-io/suri_zero/releases{/id}",
-      "updatedAt": "2026-11-17T08:31:47Z",
-      "latestReleaseDate": "2026-11-17T08:31:47Z",
+      "updatedAt": "2026-12-01T08:34:46Z",
+      "latestReleaseDate": "2026-12-01T08:34:46Z",
       "trendingScore": 4.0,
       "popularityScore": 4,
       "dailyStars": 0,
@@ -1836,7 +1844,7 @@
       "description": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/eddyizm/tempus",
-      "stargazersCount": 1460,
+      "stargazersCount": 1462,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1858,8 +1866,8 @@
       "releasesUrl": "https://api.github.com/repos/eddyizm/tempus/releases{/id}",
       "updatedAt": "2026-11-26T18:14:57Z",
       "latestReleaseDate": "2026-11-26T18:14:57Z",
-      "trendingScore": 1460.0,
-      "popularityScore": 1460,
+      "trendingScore": 1462.0,
+      "popularityScore": 1462,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1910,7 +1918,7 @@
       "description": "Track your network and data usage with privacy",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leekleak/traffic-light",
-      "stargazersCount": 955,
+      "stargazersCount": 963,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1927,8 +1935,8 @@
       "releasesUrl": "https://api.github.com/repos/leekleak/traffic-light/releases{/id}",
       "updatedAt": "2026-11-13T19:06:58Z",
       "latestReleaseDate": "2026-11-13T19:06:58Z",
-      "trendingScore": 955.0,
-      "popularityScore": 955,
+      "trendingScore": 963.0,
+      "popularityScore": 963,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2024,7 +2032,7 @@
       "description": "An easy way of recording any discussion or sounds without ads or internet access",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Voice-Recorder",
-      "stargazersCount": 1073,
+      "stargazersCount": 1074,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2037,8 +2045,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Voice-Recorder/releases{/id}",
       "updatedAt": "2026-11-21T17:09:26Z",
       "latestReleaseDate": "2026-11-21T17:09:26Z",
-      "trendingScore": 1073.0,
-      "popularityScore": 1073,
+      "trendingScore": 1074.0,
+      "popularityScore": 1074,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2046,7 +2054,7 @@
       "downloadCount": 0
     },
     {
-      "id": 7854926299480322979,
+      "id": 4502990342411197373,
       "name": "android",
       "fullName": "wgtunnel/android",
       "owner": {
@@ -2056,7 +2064,7 @@
       "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wgtunnel/android",
-      "stargazersCount": 3406,
+      "stargazersCount": 3410,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2076,10 +2084,10 @@
         "wireguard-vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/wgtunnel/android/releases{/id}",
-      "updatedAt": "2026-11-30T03:25:34Z",
-      "latestReleaseDate": "2026-11-30T03:25:34Z",
-      "trendingScore": 3406.0,
-      "popularityScore": 3406,
+      "updatedAt": "2026-12-01T08:06:00Z",
+      "latestReleaseDate": "2026-12-01T08:06:00Z",
+      "trendingScore": 3410.0,
+      "popularityScore": 3410,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2138,7 +2146,7 @@
       "description": "\u606f\u5c4f\u901f\u5f55 - \u514droot\u5b89\u5353\u606f\u5c4f\u97f3\u91cf\u952e\u540e\u53f0\u5f55\u97f3\uff0c~25KB\u5355APK\uff0c\u96f6\u8054\u7f51\u6743\u9650\uff0cMIT\u5f00\u6e90",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jzp520520/ScreenOffRec",
-      "stargazersCount": 5,
+      "stargazersCount": 4,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2157,8 +2165,8 @@
       "releasesUrl": "https://api.github.com/repos/jzp520520/ScreenOffRec/releases{/id}",
       "updatedAt": "2026-11-14T11:57:28Z",
       "latestReleaseDate": "2026-11-14T11:57:28Z",
-      "trendingScore": 5.0,
-      "popularityScore": 5,
+      "trendingScore": 4.0,
+      "popularityScore": 4,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
