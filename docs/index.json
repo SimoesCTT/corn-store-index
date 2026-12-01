@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T17:34:18.032827+00:00",
+  "generated_at": "2026-12-01T20:54:22.828227+00:00",
   "count": 285,
   "apps": [
     {
@@ -70,7 +70,7 @@
       "repo": "accrescent/accrescent",
       "description": "A novel Android app store focused on security, privacy, and usability",
       "license": "Apache-2.0",
-      "stars": 2351,
+      "stars": 2352,
       "homepage": "https://accrescent.app",
       "topics": [
         "android",
@@ -270,7 +270,7 @@
       "repo": "open-ani/animeko",
       "description": "\u96c6\u627e\u756a\u3001\u8ffd\u756a\u3001\u770b\u756a\u7684\u4e00\u7ad9\u5f0f\u5f39\u5e55\u8ffd\u756a\u5e73\u53f0\uff0c\u4e91\u6536\u85cf\u540c\u6b65 (Bangumi)\uff0c\u79bb\u7ebf\u7f13\u5b58\uff0cBitTorrent\uff0c\u5f39\u5e55\u4e91\u8fc7\u6ee4\u3002100% Kotlin/Compose Multiplatform",
       "license": "AGPL-3.0",
-      "stars": 22262,
+      "stars": 22269,
       "homepage": "https://animeko.org",
       "topics": [
         "android",
@@ -620,7 +620,7 @@
       "repo": "OxygenCobalt/Auxio",
       "description": "A simple, rational music player for android",
       "license": "GPL-3.0",
-      "stars": 4536,
+      "stars": 4537,
       "homepage": "",
       "topics": [
         "album",
@@ -661,7 +661,7 @@
       "repo": "arpanjot-coding/AVault",
       "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
       "license": "NOASSERTION",
-      "stars": 573,
+      "stars": 574,
       "homepage": "https://arpanjot-coding.github.io/AVault/",
       "topics": [
         "aes-256",
@@ -812,7 +812,7 @@
       "repo": "pass-with-high-score/blockads-android",
       "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
       "license": "GPL-3.0",
-      "stars": 2902,
+      "stars": 2904,
       "homepage": "https://blockads.pwhs.app",
       "topics": [
         "adblocker",
@@ -924,7 +924,7 @@
       "repo": "mardous/BoomingMusic",
       "description": "Clean, fast, and Material-driven Android music player with powerful features.",
       "license": "GPL-3.0",
-      "stars": 639,
+      "stars": 641,
       "homepage": "https://boomingmusic.org/",
       "topics": [
         "android",
@@ -950,6 +950,36 @@
       "published_at": "2026-09-28T18:53:16Z",
       "signature_sha256": "971e4ea01b40120df023d00e72111325dcd802def7a1e5e5dbdd192f3c60d7d7",
       "icon_url": "https://github.com/mardous.png?size=128"
+    },
+    {
+      "package": "org.dergigi.boris",
+      "versionCode": "226",
+      "versionName": "1.6.27",
+      "minSdk": "26",
+      "targetSdk": "35",
+      "label": "Boris",
+      "repo": "nostr-reader/boris-android",
+      "description": "Distraction-free social reader with swarm highlights, built on nostr.",
+      "license": "MIT",
+      "stars": 7,
+      "homepage": "https://readwithboris.com",
+      "topics": [
+        "android",
+        "android-app",
+        "long-form",
+        "nostr",
+        "read-it-later",
+        "reader"
+      ],
+      "tag": "v1.6.27",
+      "release_url": "https://github.com/nostr-reader/boris-android/releases/tag/v1.6.27",
+      "apk_url": "https://github.com/nostr-reader/boris-android/releases/download/v1.6.27/boris-1.6.27.apk",
+      "apk_name": "boris-1.6.27.apk",
+      "apk_size": 26065278,
+      "download_count": 0,
+      "published_at": "2026-11-17T14:26:44Z",
+      "signature_sha256": "78fadad16ed2625151be59c4ad9b8ab24a96e9e4e454751f40623fa149c278cd",
+      "icon_url": "https://simoesctt.github.io/corn-store-index/icons/org.dergigi.boris.png"
     },
     {
       "package": "com.buge.files",
@@ -1121,7 +1151,7 @@
       "repo": "GrapheneOS/Camera",
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "license": "MIT",
-      "stars": 1444,
+      "stars": 1445,
       "homepage": "https://grapheneos.org/",
       "topics": [
         "android",
@@ -1282,7 +1312,7 @@
       "repo": "wingedpanther/cleanmytv",
       "description": "Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.",
       "license": "MIT",
-      "stars": 856,
+      "stars": 857,
       "homepage": "",
       "topics": [
         "ad-free",
@@ -1616,7 +1646,7 @@
       "repo": "jd1378/otphelper",
       "description": "open-source application that can copy OTP and codes from notifications automatically for you",
       "license": "AGPL-3.0",
-      "stars": 956,
+      "stars": 957,
       "homepage": "",
       "topics": [
         "android",
@@ -1681,7 +1711,7 @@
       "repo": "Ayushxxy/Corvo",
       "description": "Offline Running companion for Android \u2014 Camera PPG heart rate, 3-layer GPS/Stride tracker & zero internet permission.                                                                                               Bugs Will We Fixed Under An Hour Just Say it ",
       "license": "GPL-3.0",
-      "stars": 10,
+      "stars": 11,
       "homepage": "https://github.com/Ayushxxy/Corvo/releases/latest",
       "topics": [
         "android",
@@ -2006,7 +2036,7 @@
       "repo": "Kin69/EasyNotes",
       "description": "EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.",
       "license": "GPL-3.0",
-      "stars": 1109,
+      "stars": 1110,
       "homepage": "",
       "topics": [
         "android",
@@ -2039,7 +2069,7 @@
       "repo": "Aryan-Raj3112/episteme",
       "description": "A multi-platform document and e-book reader.",
       "license": "AGPL-3.0",
-      "stars": 1459,
+      "stars": 1467,
       "homepage": "",
       "topics": [
         "android",
@@ -2343,7 +2373,7 @@
       "repo": "caydey/ffshare",
       "description": "An android app to compress image, video and audio files through ffmpeg before sharing them",
       "license": "GPL-3.0",
-      "stars": 1148,
+      "stars": 1149,
       "homepage": "",
       "topics": [
         "android",
@@ -2654,7 +2684,7 @@
       "repo": "mlm-games/flicky",
       "description": "Yet Another FDroid Client (wide screen / TV friendly)",
       "license": "GPL-3.0",
-      "stars": 488,
+      "stars": 489,
       "homepage": "",
       "topics": [
         "android",
@@ -2939,7 +2969,7 @@
       "repo": "gkd-kit/gkd",
       "description": "\u57fa\u4e8e\u65e0\u969c\u788d\uff0c\u9ad8\u7ea7\u9009\u62e9\u5668\uff0c\u8ba2\u9605\u89c4\u5219\u7684\u81ea\u5b9a\u4e49\u5c4f\u5e55\u70b9\u51fb\u5b89\u5353\u5e94\u7528 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "license": "GPL-3.0",
-      "stars": 45721,
+      "stars": 45725,
       "homepage": "https://gkd.li",
       "topics": [
         "accessibility",
@@ -3302,7 +3332,7 @@
       "repo": "HuangAntimony/Hoshi-Reader-Android",
       "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
       "license": "GPL-3.0",
-      "stars": 516,
+      "stars": 517,
       "homepage": "",
       "topics": [
         "android",
@@ -3734,7 +3764,7 @@
       "repo": "ybblab/Jiumi",
       "description": "\u63ea\u54aa Jiumi\uff1a\u5f00\u6e90\u5b89\u5353\u5e94\u7528\u884c\u4e3a\u76d1\u6d4b\u4e0e\u7ba1\u7406 App\uff0c\u67e5\u770b\u6743\u9650\u8bbf\u95ee\u548c\u7f51\u7edc\u6d3b\u52a8\u3002Android app activity & privacy monitor. No root required.",
       "license": "Apache-2.0",
-      "stars": 1982,
+      "stars": 1985,
       "homepage": "https://jiumi.ybblab.com",
       "topics": [
         "android",
@@ -3870,7 +3900,7 @@
       "repo": "tiann/KernelSU",
       "description": "A Kernel based root solution for Android",
       "license": "GPL-3.0",
-      "stars": 21276,
+      "stars": 21281,
       "homepage": "https://kernelsu.org",
       "topics": [
         "android",
@@ -3899,7 +3929,7 @@
       "repo": "keymapperorg/KeyMapper",
       "description": "An Android app to remap the buttons on your devices",
       "license": "GPL-3.0",
-      "stars": 2890,
+      "stars": 2891,
       "homepage": "https://keymapper.app",
       "topics": [
         "accessibilityservice",
@@ -4029,7 +4059,7 @@
       "repo": "komi-store/komi-store",
       "description": "\ud83e\ude75 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo \u2014 browse, discover, and install apps with one click. Formerly GitHub Store.",
       "license": "Apache-2.0",
-      "stars": 23102,
+      "stars": 23113,
       "homepage": "https://www.komistore.app",
       "topics": [
         "android",
@@ -4133,7 +4163,7 @@
       "repo": "MM2-0/Kvaesitso",
       "description": "A search-focused Android launcher",
       "license": "GPL-3.0",
-      "stars": 5437,
+      "stars": 5439,
       "homepage": "https://kvaesitso.mm20.de/",
       "topics": [
         "android",
@@ -4224,7 +4254,7 @@
       "repo": "LawnchairLauncher/lawnchair",
       "description": "No clever tagline needed.",
       "license": "NOASSERTION",
-      "stars": 14064,
+      "stars": 14065,
       "homepage": "https://lawnchair.app",
       "topics": [
         "android",
@@ -4291,8 +4321,8 @@
     },
     {
       "package": "com.leanbitlab.leantype",
-      "versionCode": "4400",
-      "versionName": "4.4.0",
+      "versionCode": "4410",
+      "versionName": "4.4.1",
       "minSdk": "23",
       "targetSdk": "35",
       "label": "LeanType",
@@ -4320,13 +4350,13 @@
         "proofreading",
         "translation"
       ],
-      "tag": "v4.4.0",
-      "release_url": "https://github.com/LeanBitLab/LeanType/releases/tag/v4.4.0",
-      "apk_url": "https://github.com/LeanBitLab/LeanType/releases/download/v4.4.0/1-LeanType_4.4.0-standard-lite-release.apk",
-      "apk_name": "1-LeanType_4.4.0-standard-lite-release.apk",
-      "apk_size": 9300341,
+      "tag": "beta-441-1",
+      "release_url": "https://github.com/LeanBitLab/LeanType/releases/tag/beta-441-1",
+      "apk_url": "https://github.com/LeanBitLab/LeanType/releases/download/beta-441-1/1-LeanType_4.4.1-standard-lite-release.apk",
+      "apk_name": "1-LeanType_4.4.1-standard-lite-release.apk",
+      "apk_size": 9300330,
       "download_count": 0,
-      "published_at": "2026-11-30T14:28:51Z",
+      "published_at": "2026-12-01T18:25:15Z",
       "signature_sha256": "ac7360ae311a36f2cc1caf1dad4848e18e191c55aaf128838fc34c92c6838016",
       "icon_url": "https://simoesctt.github.io/corn-store-index/icons/com.leanbitlab.leantype.png"
     },
@@ -4383,7 +4413,7 @@
       "repo": "LUC4N3X/Levyra-deepsound",
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music \u266b",
       "license": "GPL-3.0",
-      "stars": 2420,
+      "stars": 2437,
       "homepage": "https://levyra.dpdns.org",
       "topics": [
         "ad-free-music",
@@ -4455,7 +4485,7 @@
       "repo": "librepods-org/librepods",
       "description": "AirPods liberated from Apple's ecosystem.",
       "license": "GPL-3.0",
-      "stars": 31055,
+      "stars": 31058,
       "homepage": "",
       "topics": [
         "accessiblity",
@@ -4521,7 +4551,7 @@
       "repo": "libre-tube/LibreTube",
       "description": "An alternative frontend for YouTube, for Android.",
       "license": "GPL-3.0",
-      "stars": 13112,
+      "stars": 13113,
       "homepage": "https://libretube.dev",
       "topics": [
         "android",
@@ -4963,7 +4993,7 @@
       "repo": "zhanghai/MaterialFiles",
       "description": "Material Design file manager for Android",
       "license": "GPL-3.0",
-      "stars": 9598,
+      "stars": 9601,
       "homepage": "https://play.google.com/store/apps/details?id=me.zhanghai.android.files",
       "topics": [
         "android",
@@ -5036,42 +5066,6 @@
       "icon_url": "https://github.com/FossifyOrg.png?size=128"
     },
     {
-      "package": "com.metrolist.music",
-      "versionCode": "155",
-      "versionName": "14.0.1",
-      "minSdk": "24",
-      "targetSdk": "37",
-      "label": "Metrolist",
-      "repo": "MetrolistGroup/Metrolist",
-      "description": "Material Design YouTube Music client for Android, iOS and desktop",
-      "license": "GPL-3.0",
-      "stars": 15514,
-      "homepage": "https://metrolist.cc",
-      "topics": [
-        "android",
-        "ios-app",
-        "kotlin",
-        "kotlin-multiplatform",
-        "linux-app",
-        "macos-app",
-        "material-design",
-        "material-ui",
-        "music",
-        "music-player",
-        "windows-app",
-        "youtube-player"
-      ],
-      "tag": "v14.0.1",
-      "release_url": "https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.0.1",
-      "apk_url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-izzy.apk",
-      "apk_name": "Metrolist-izzy.apk",
-      "apk_size": 13461114,
-      "download_count": 0,
-      "published_at": "2026-11-19T01:04:09Z",
-      "signature_sha256": "e32c4f2efd7ee9548faee22e45a60425f7728a55a610fd5e8ab9364f74b7bcc9",
-      "icon_url": "https://github.com/MetrolistGroup.png?size=128"
-    },
-    {
       "package": "com.android.vending",
       "versionCode": "84022636",
       "versionName": "0.3.18.40226-hw",
@@ -5081,7 +5075,7 @@
       "repo": "microg/GmsCore",
       "description": "Free implementation of Play Services",
       "license": "Apache-2.0",
-      "stars": 15567,
+      "stars": 15569,
       "homepage": "https://microg.org",
       "topics": [
         "android",
@@ -5119,7 +5113,7 @@
       "repo": "mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
       "license": "Apache-2.0",
-      "stars": 25819,
+      "stars": 25821,
       "homepage": "",
       "topics": [
         "android",
@@ -5275,7 +5269,7 @@
       "repo": "Monica-Pass/Monica",
       "description": " Monica Pass\uff0cPassword Management, 2FA Generator",
       "license": "GPL-3.0",
-      "stars": 1298,
+      "stars": 1299,
       "homepage": "https://monica-pass.github.io/MonicaDocs/",
       "topics": [
         "android",
@@ -5371,7 +5365,7 @@
       "repo": "GeneralZyonix/morphe-download-helper",
       "description": "Unofficial APK download helper for Morphe Manager: APKMirror, APKPure, Uptodown, F-Droid and Aptoide fallbacks",
       "license": "MIT",
-      "stars": 340,
+      "stars": 341,
       "homepage": "https://github.com/GeneralZyonix/morphe-download-helper/blob/main/GUIDE.md",
       "topics": [
         "android",
@@ -5738,7 +5732,7 @@
       "repo": "NeoApplications/Neo-Store",
       "description": "An F-Droid client with modern UI and an arsenal of extra features.",
       "license": "GPL-3.0",
-      "stars": 5781,
+      "stars": 5783,
       "homepage": "",
       "topics": [
         "android",
@@ -6567,7 +6561,7 @@
       "repo": "FossifyOrg/Phone",
       "description": "A handy phone call manager with phonebook, number blocking and multi-SIM support",
       "license": "GPL-3.0",
-      "stars": 1428,
+      "stars": 1430,
       "homepage": "https://www.fossify.org",
       "topics": [
         "android",
@@ -6659,7 +6653,7 @@
       "repo": "ianshulyadav/PixelMusic",
       "description": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with synced lyrics & 10-band EQ.",
       "license": "GPL-3.0",
-      "stars": 483,
+      "stars": 484,
       "homepage": "https://pixelmusic.me",
       "topics": [
         "android",
@@ -6692,7 +6686,7 @@
       "repo": "plainhub/plain-app",
       "description": "\ud83d\udd25 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "license": "AGPL-3.0",
-      "stars": 7320,
+      "stars": 7322,
       "homepage": "https://plainapp.app",
       "topics": [
         "android",
@@ -6847,7 +6841,7 @@
       "repo": "Yigder/Prism",
       "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
       "license": "GPL-3.0",
-      "stars": 764,
+      "stars": 765,
       "homepage": "",
       "topics": [
         "android",
@@ -7002,7 +6996,7 @@
       "repo": "QuantumBadger/RedReader",
       "description": "An unofficial open source Android app for Reddit.",
       "license": "GPL-3.0",
-      "stars": 2744,
+      "stars": 2745,
       "homepage": "",
       "topics": [
         "android",
@@ -7175,7 +7169,7 @@
       "repo": "ReVanced/revanced-manager",
       "description": "\ud83d\udc8a Application to use ReVanced on Android ",
       "license": "GPL-3.0",
-      "stars": 30302,
+      "stars": 30304,
       "homepage": "https://revanced.app",
       "topics": [
         "android",
@@ -7382,7 +7376,7 @@
       "repo": "CeuiLiSA/Pixiv-Shaft",
       "description": "Pixiv\u7b2c\u4e09\u65b9Android\u5ba2\u6237\u7aef",
       "license": "GPL-2.0",
-      "stars": 8489,
+      "stars": 8490,
       "homepage": "",
       "topics": [
         "android-app",
@@ -7503,7 +7497,7 @@
       "repo": "maxrave-dev/SimpMusic",
       "description": "A cross-platform music app using YouTube Music for backend",
       "license": "GPL-3.0",
-      "stars": 14108,
+      "stars": 14116,
       "homepage": "https://simpmusic.org/",
       "topics": [
         "android",
@@ -7545,7 +7539,7 @@
       "repo": "yuliskov/SmartTube",
       "description": "Browse media content with your own rules on Android TV",
       "license": "MIT",
-      "stars": 36824,
+      "stars": 36828,
       "homepage": "https://smarttubeapp.github.io",
       "topics": [
         "android",
@@ -7713,7 +7707,7 @@
       "repo": "team-spotube/spotube",
       "description": "\ud83c\udfa7 Open source music streaming app! Available for both desktop & mobile!",
       "license": "AGPL-3.0",
-      "stars": 51066,
+      "stars": 51068,
       "homepage": "https://spotube.org/",
       "topics": [
         "android",
@@ -7871,7 +7865,7 @@
       "repo": "lordnordic-debug/StradaOS",
       "description": "A new lease on life for your vehicle\u2019s Android screen.",
       "license": "GPL-3.0",
-      "stars": 588,
+      "stars": 589,
       "homepage": "https://lordnordic-debug.github.io/StradaOS/",
       "topics": [
         "android",
@@ -7906,7 +7900,7 @@
       "repo": "CluvexStudio/Strata",
       "description": "An open-source file manager for Android: two panes, archives, APK and DEX editing, a code editor, network storages and an encrypted vault. No ads, no accounts, no tracking.",
       "license": "AGPL-3.0",
-      "stars": 191,
+      "stars": 193,
       "homepage": "",
       "topics": [
         "7zip",
@@ -8153,7 +8147,7 @@
       "repo": "Mahmud0808/TeleDrive",
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "license": "Apache-2.0",
-      "stars": 611,
+      "stars": 614,
       "homepage": "https://mahmud0808.github.io/TeleDrive/",
       "topics": [
         "android",
@@ -8190,7 +8184,7 @@
       "repo": "man15h/tellyscope",
       "description": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.",
       "license": "GPL-3.0",
-      "stars": 2422,
+      "stars": 2452,
       "homepage": "https://man15h.github.io/tellyscope/",
       "topics": [
         "android",
@@ -8218,7 +8212,7 @@
       "repo": "eddyizm/tempus",
       "description": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
       "license": "GPL-3.0",
-      "stars": 1462,
+      "stars": 1463,
       "homepage": "https://eddyizm.github.io/tempus/",
       "topics": [
         "android",
@@ -8314,7 +8308,7 @@
       "repo": "thunderbird/thunderbird-android",
       "description": "Thunderbird for Android \u2013 Open Source Email App for Android (fka K-9 Mail)",
       "license": "Apache-2.0",
-      "stars": 14325,
+      "stars": 14326,
       "homepage": "https://thunderbird.net/mobile",
       "topics": [
         "android",
@@ -8342,7 +8336,7 @@
       "repo": "leekleak/traffic-light",
       "description": "Track your network and data usage with privacy",
       "license": "GPL-3.0",
-      "stars": 963,
+      "stars": 964,
       "homepage": "",
       "topics": [
         "android",
@@ -8411,8 +8405,8 @@
     },
     {
       "package": "com.omaawr.tuisku",
-      "versionCode": "29",
-      "versionName": "1.4.1",
+      "versionCode": "30",
+      "versionName": "1.4.2",
       "minSdk": "28",
       "targetSdk": "37",
       "label": "Tuisku",
@@ -8440,13 +8434,13 @@
         "plaintext",
         "silly"
       ],
-      "tag": "1.4.1",
-      "release_url": "https://github.com/omaawr/tuisku/releases/tag/1.4.1",
-      "apk_url": "https://github.com/omaawr/tuisku/releases/download/1.4.1/app-release.apk",
+      "tag": "1.4.2",
+      "release_url": "https://github.com/omaawr/tuisku/releases/tag/1.4.2",
+      "apk_url": "https://github.com/omaawr/tuisku/releases/download/1.4.2/app-release.apk",
       "apk_name": "app-release.apk",
-      "apk_size": 7243862,
+      "apk_size": 7243854,
       "download_count": 0,
-      "published_at": "2026-11-06T14:16:51Z",
+      "published_at": "2026-12-01T18:51:16Z",
       "signature_sha256": "db2911b11ba6b08a7a8ba317d168307743e4f211a51e9aa6db81dd3c9a53b2e9",
       "icon_url": "https://github.com/omaawr.png?size=128"
     },
@@ -8532,7 +8526,7 @@
       "repo": "dengxuezhao/TypeFree",
       "description": "Android \u539f\u751f\u300cAI \u8bed\u97f3 + librime \u7801\u8868/\u62fc\u97f3\u5168\u952e\u76d8\u300d\u53cc\u5f15\u64ce\u8f93\u5165\u6cd5\u4e0e\u5168\u5c40\u60ac\u6d6e\u80f6\u56ca | Native Kotlin + Compose BYOK AI Voice & Rime Keyboard",
       "license": "GPL-3.0",
-      "stars": 116,
+      "stars": 117,
       "homepage": "",
       "topics": [
         "ai",
@@ -8770,7 +8764,7 @@
       "repo": "ravindu644/USB-Arsenal",
       "description": "Turn a rooted Android phone into a USB drive, CD-ROM, network adapter and keyboard at once, all from one app.",
       "license": "GPL-3.0",
-      "stars": 56,
+      "stars": 57,
       "homepage": "",
       "topics": [
         "android",
@@ -8812,7 +8806,7 @@
       "repo": "2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "license": "GPL-3.0",
-      "stars": 66934,
+      "stars": 66936,
       "homepage": "https://v2rayng.2dust.link",
       "topics": [
         "android",
@@ -8901,7 +8895,7 @@
       "repo": "venera-app/venera",
       "description": "A comic app",
       "license": "GPL-3.0",
-      "stars": 11544,
+      "stars": 11547,
       "homepage": "",
       "topics": [
         "android-app",
@@ -8932,7 +8926,7 @@
       "repo": "GPLaider/Ventoid",
       "description": "Android OTG Ventoy-style USB writer - GPL-3.0-only, ad-free, available on F-Droid",
       "license": "GPL-3.0",
-      "stars": 484,
+      "stars": 485,
       "homepage": "https://f-droid.org/packages/com.ventoid.app/",
       "topics": [
         "android",
@@ -9347,7 +9341,7 @@
       "repo": "wasi-master/wmkeyboard",
       "description": "A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.",
       "license": "MIT",
-      "stars": 1178,
+      "stars": 1180,
       "homepage": "https://wmkeyboard.app",
       "topics": [
         "android",
@@ -9467,7 +9461,7 @@
       "repo": "deniscerri/ytdlnis",
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "license": "GPL-3.0",
-      "stars": 11406,
+      "stars": 11407,
       "homepage": "https://ytdlnis.org",
       "topics": [
         "android",
@@ -9503,7 +9497,7 @@
       "repo": "Jasonzhu1207/ZenConverter",
       "description": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
       "license": "AGPL-3.0",
-      "stars": 2033,
+      "stars": 2035,
       "homepage": "https://zenconverter.xlab.my",
       "topics": [
         "android-app",
@@ -9613,7 +9607,7 @@
       "repo": "pppscn/SmsForwarder",
       "description": "\u77ed\u4fe1\u8f6c\u53d1\u5668\u2014\u2014\u76d1\u63a7Android\u624b\u673a\u77ed\u4fe1\u3001\u6765\u7535\u3001APP\u901a\u77e5\uff0c\u5e76\u6839\u636e\u6307\u5b9a\u89c4\u5219\u8f6c\u53d1\u5230\u5176\u4ed6\u624b\u673a\uff1a\u9489\u9489\u7fa4\u81ea\u5b9a\u4e49\u673a\u5668\u4eba\u3001\u9489\u9489\u4f01\u4e1a\u5185\u673a\u5668\u4eba\u3001\u4f01\u4e1a\u5fae\u4fe1\u7fa4\u673a\u5668\u4eba\u3001\u98de\u4e66\u673a\u5668\u4eba\u3001\u4f01\u4e1a\u5fae\u4fe1\u5e94\u7528\u6d88\u606f\u3001\u90ae\u7bb1\u3001bark\u3001webhook\u3001Telegram\u673a\u5668\u4eba\u3001Server\u9171\u3001PushPlus\u3001\u624b\u673a\u77ed\u4fe1\u7b49\u3002\u5305\u62ec\u4e3b\u52a8\u63a7\u5236\u670d\u52a1\u7aef\u4e0e\u5ba2\u6237\u7aef\uff0c\u8ba9\u4f60\u8f7b\u677e\u8fdc\u7a0b\u53d1\u77ed\u4fe1\u3001\u67e5\u77ed\u4fe1\u3001\u67e5\u901a\u8bdd\u3001\u67e5\u8bdd\u7c3f\u3001\u67e5\u7535\u91cf\u7b49\u3002\uff08V3.0 \u65b0\u589e\uff09PS.\u8fd9\u4e2aAPK\u4e3b\u8981\u662f\u5b66\u4e60\u4e0e\u81ea\u7528\uff0c\u5982\u6709BUG\u8bf7\u63d0ISSUE\uff0c\u540c\u65f6\u6b22\u8fce\u5927\u5bb6\u63d0PR\u6307\u6b63",
       "license": "BSD-2-Clause",
-      "stars": 29171,
+      "stars": 29173,
       "homepage": "",
       "topics": [
         "android",
@@ -9683,7 +9677,7 @@
       "repo": "MewX/light-novel-library_Wenku8_Android",
       "description": "\u8f7b\u5c0f\u8bf4\u6587\u5e93 (Wenku8.com) \u5b89\u5353\u7248\u7b2c\u4e09\u65b9\u516c\u76caApp\uff0c\u59cb\u4e8e2014\u5e74\u7684\u521d\u7248Material Design\u98ce\u683c\u3001\u975e\u76c8\u5229\u3001Play Store\u4e0a\u5b89\u88c5\u5305\u6700\u5c0f\u7684\u8f7b\u5c0f\u8bf4\u9605\u8bfb\u5668 (light novel reader)\u3002\u76ee\u524d\u7f51\u7ad9\u7684API\u7531\u4e8e\u88ab\u5927\u91cf\u6ee5\u7528\uff0c\u5df2\u66f4\u65b0\u6210\u6211\u81ea\u5df1\u67b6\u7684 Cloudflare Worker API \u4e2d\u7ee7\u8282\u70b9\uff0c\u4e0d\u7136\u7684\u8bdd\u7f51\u7ad9\u5173\u95edAPI\u5c31\u5168\u519b\u8986\u6ca1\u4e86\u3002",
       "license": "GPL-2.0",
-      "stars": 3860,
+      "stars": 3863,
       "homepage": "https://wenku8.mewx.org",
       "topics": [
         "2014-now",
@@ -9749,8 +9743,8 @@
     },
     {
       "package": "moe.ouom.neriplayer",
-      "versionCode": "26120113",
-      "versionName": "b8855dfd.12012111",
+      "versionCode": "26120116",
+      "versionName": "b8855dfd.12020034",
       "minSdk": "28",
       "targetSdk": "36",
       "label": "\u97f3\u7406\u97f3\u7406!",
@@ -9778,13 +9772,13 @@
         "webdav",
         "websocket"
       ],
-      "tag": "ci-build",
-      "release_url": "https://github.com/cwuom/NeriPlayer/releases/tag/ci-build",
-      "apk_url": "https://github.com/cwuom/NeriPlayer/releases/download/ci-build/NeriPlayer-b8855dfd.12012111.apk",
-      "apk_name": "NeriPlayer-b8855dfd.12012111.apk",
-      "apk_size": 16506126,
+      "tag": "NeriPlayer-b8855dfd.12020034",
+      "release_url": "https://github.com/cwuom/NeriPlayer/releases/tag/NeriPlayer-b8855dfd.12020034",
+      "apk_url": "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-b8855dfd.12020034/NeriPlayer-b8855dfd.12020034-arm64-v8a.apk",
+      "apk_name": "NeriPlayer-b8855dfd.12020034-arm64-v8a.apk",
+      "apk_size": 16506166,
       "download_count": 0,
-      "published_at": "2026-11-29T12:00:23Z",
+      "published_at": "2026-12-01T18:02:45Z",
       "signature_sha256": "a01aedf08aca1ce6c781f49ba5301c856c021db993ab62e4e98d9f917a2e2fa6",
       "icon_url": "https://github.com/cwuom.png?size=128"
     }
