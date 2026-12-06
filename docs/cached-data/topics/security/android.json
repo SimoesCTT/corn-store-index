@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-05T11:49:56.015897+00:00",
+  "lastUpdated": "2026-12-06T11:49:06.028527+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2355,
+      "stargazersCount": 2358,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-11-04T21:51:00Z",
       "latestReleaseDate": "2026-11-04T21:51:00Z",
-      "trendingScore": 2355.0,
-      "popularityScore": 2355,
+      "trendingScore": 2358.0,
+      "popularityScore": 2358,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -115,7 +115,7 @@
       "description": "Powerful privacy tool to lock apps from intruders",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aload0/AppLock",
-      "stargazersCount": 920,
+      "stargazersCount": 919,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -131,8 +131,8 @@
       "releasesUrl": "https://api.github.com/repos/aload0/AppLock/releases{/id}",
       "updatedAt": "2026-07-09T06:56:05Z",
       "latestReleaseDate": "2026-07-09T06:56:05Z",
-      "trendingScore": 920.0,
-      "popularityScore": 920,
+      "trendingScore": 919.0,
+      "popularityScore": 919,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -173,6 +173,38 @@
       "latestReleaseDate": "2025-04-23T02:06:39Z",
       "trendingScore": 1264.0,
       "popularityScore": 1264,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5577659902132321089,
+      "name": "AstraCrypt",
+      "fullName": "gromif/AstraCrypt",
+      "owner": {
+        "login": "gromif",
+        "avatarUrl": "https://github.com/gromif.png"
+      },
+      "description": "Hide and encrypt your files with modern security standards.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gromif/AstraCrypt",
+      "stargazersCount": 158,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "jetpack-compose",
+        "kotlin",
+        "security"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gromif/AstraCrypt/releases{/id}",
+      "updatedAt": "2025-09-22T17:02:36Z",
+      "latestReleaseDate": "2025-09-22T17:02:36Z",
+      "trendingScore": 158.0,
+      "popularityScore": 158,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +267,7 @@
       "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 574,
+      "stargazersCount": 575,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -263,8 +295,8 @@
       "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
       "updatedAt": "2026-11-29T10:56:04Z",
       "latestReleaseDate": "2026-11-29T10:56:04Z",
-      "trendingScore": 574.0,
-      "popularityScore": 574,
+      "trendingScore": 575.0,
+      "popularityScore": 575,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -395,7 +427,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 176,
+      "stargazersCount": 178,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -410,8 +442,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 176.0,
-      "popularityScore": 176,
+      "trendingScore": 178.0,
+      "popularityScore": 178,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -459,7 +491,7 @@
       "description": "i2pd for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/PurpleI2P/i2pd-android",
-      "stargazersCount": 352,
+      "stargazersCount": 351,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -476,8 +508,8 @@
       "releasesUrl": "https://api.github.com/repos/PurpleI2P/i2pd-android/releases{/id}",
       "updatedAt": "2026-10-24T01:42:52Z",
       "latestReleaseDate": "2026-10-24T01:42:52Z",
-      "trendingScore": 352.0,
-      "popularityScore": 352,
+      "trendingScore": 351.0,
+      "popularityScore": 351,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -604,7 +636,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1017,
+      "stargazersCount": 1020,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -621,8 +653,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-05T10:00:03Z",
       "latestReleaseDate": "2026-12-05T10:00:03Z",
-      "trendingScore": 1017.0,
-      "popularityScore": 1017,
+      "trendingScore": 1020.0,
+      "popularityScore": 1020,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -663,8 +695,8 @@
         "surveillance"
       ],
       "releasesUrl": "https://api.github.com/repos/kaleedtc/Privacium/releases{/id}",
-      "updatedAt": "2026-10-14T19:32:20Z",
-      "latestReleaseDate": "2026-10-14T19:32:20Z",
+      "updatedAt": "2026-12-05T20:32:00Z",
+      "latestReleaseDate": "2026-12-05T20:32:00Z",
       "trendingScore": 310.0,
       "popularityScore": 310,
       "dailyStars": 0,
@@ -798,53 +830,6 @@
       "latestReleaseDate": "2026-07-30T10:47:15Z",
       "trendingScore": 224.0,
       "popularityScore": 224,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 2720625552745440181,
-      "name": "VD-Google",
-      "fullName": "VD171/VD-Google",
-      "owner": {
-        "login": "VD171",
-        "avatarUrl": "https://github.com/VD171.png"
-      },
-      "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. No internet, root required.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/VD171/VD-Google",
-      "stargazersCount": 158,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "attestation",
-        "droidguard",
-        "gemini",
-        "google-wallet",
-        "jetpack-compose",
-        "kernelsu",
-        "kotlin",
-        "lsposed",
-        "magisk",
-        "material3",
-        "nfc",
-        "no-internet",
-        "play-integrity",
-        "play-protect",
-        "privacy",
-        "rcs",
-        "root",
-        "security",
-        "vdgoogle"
-      ],
-      "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
-      "updatedAt": "2026-11-29T16:59:38Z",
-      "latestReleaseDate": "2026-11-29T16:59:38Z",
-      "trendingScore": 158.0,
-      "popularityScore": 158,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
