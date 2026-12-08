@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-07T13:13:26.565583+00:00",
+  "lastUpdated": "2026-12-08T14:17:13.165154+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -15,7 +15,7 @@
       "description": "Source code for 2FAS Pass Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/twofas/2fas-pass-android",
-      "stargazersCount": 333,
+      "stargazersCount": 335,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -26,8 +26,8 @@
       "releasesUrl": "https://api.github.com/repos/twofas/2fas-pass-android/releases{/id}",
       "updatedAt": "2026-12-02T23:37:41Z",
       "latestReleaseDate": "2026-12-02T23:37:41Z",
-      "trendingScore": 333.0,
-      "popularityScore": 333,
+      "trendingScore": 335.0,
+      "popularityScore": 335,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2359,
+      "stargazersCount": 2360,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -59,10 +59,10 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
-      "updatedAt": "2026-11-04T21:51:00Z",
-      "latestReleaseDate": "2026-11-04T21:51:00Z",
-      "trendingScore": 2359.0,
-      "popularityScore": 2359,
+      "updatedAt": "2026-12-08T04:09:51Z",
+      "latestReleaseDate": "2026-12-08T04:09:51Z",
+      "trendingScore": 2360.0,
+      "popularityScore": 2360,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -80,7 +80,7 @@
       "description": "Unlock your Android phone with an alternative PIN, and run any root command when you enter it. Works before the first unlock after a reboot. (Xposed)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leohearts/AlternativeUnlockXposed",
-      "stargazersCount": 214,
+      "stargazersCount": 215,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -96,8 +96,8 @@
       "releasesUrl": "https://api.github.com/repos/leohearts/AlternativeUnlockXposed/releases{/id}",
       "updatedAt": "2026-10-07T04:47:19Z",
       "latestReleaseDate": "2026-10-07T04:47:19Z",
-      "trendingScore": 214.0,
-      "popularityScore": 214,
+      "trendingScore": 215.0,
+      "popularityScore": 215,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1266,
+      "stargazersCount": 1267,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1266.0,
-      "popularityScore": 1266,
+      "trendingScore": 1267.0,
+      "popularityScore": 1267,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -190,7 +190,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 757,
+      "stargazersCount": 758,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -216,8 +216,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
       "updatedAt": "2026-01-18T13:36:44Z",
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "trendingScore": 757.0,
-      "popularityScore": 757,
+      "trendingScore": 758.0,
+      "popularityScore": 758,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +235,7 @@
       "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 577,
+      "stargazersCount": 576,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -263,8 +263,8 @@
       "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
       "updatedAt": "2026-11-29T10:56:04Z",
       "latestReleaseDate": "2026-11-29T10:56:04Z",
-      "trendingScore": 577.0,
-      "popularityScore": 577,
+      "trendingScore": 576.0,
+      "popularityScore": 576,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -282,7 +282,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1450,
+      "stargazersCount": 1451,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -295,8 +295,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-11-20T23:45:28Z",
       "latestReleaseDate": "2026-11-20T23:45:28Z",
-      "trendingScore": 1450.0,
-      "popularityScore": 1450,
+      "trendingScore": 1451.0,
+      "popularityScore": 1451,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -395,7 +395,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 180,
+      "stargazersCount": 181,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -410,8 +410,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 180.0,
-      "popularityScore": 180,
+      "trendingScore": 181.0,
+      "popularityScore": 181,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -571,7 +571,7 @@
       "description": "Simple Android PDF viewer based on pdf.js and content providers. The app doesn't require any permissions. The PDF stream is fed into the sandboxed WebView without giving it access to content or files. CSP is used to enforce that the JavaScript and styling properties within the WebView are entirely static.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/PdfViewer",
-      "stargazersCount": 1078,
+      "stargazersCount": 1081,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -585,8 +585,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/PdfViewer/releases{/id}",
       "updatedAt": "2026-07-30T22:59:39Z",
       "latestReleaseDate": "2026-07-30T22:59:39Z",
-      "trendingScore": 1078.0,
-      "popularityScore": 1078,
+      "trendingScore": 1081.0,
+      "popularityScore": 1081,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -604,7 +604,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1025,
+      "stargazersCount": 1028,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -619,10 +619,10 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
-      "updatedAt": "2026-12-05T10:00:03Z",
-      "latestReleaseDate": "2026-12-05T10:00:03Z",
-      "trendingScore": 1025.0,
-      "popularityScore": 1025,
+      "updatedAt": "2026-12-07T18:36:15Z",
+      "latestReleaseDate": "2026-12-07T18:36:15Z",
+      "trendingScore": 1028.0,
+      "popularityScore": 1028,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -684,7 +684,7 @@
       "description": "An Activist Grade Privacy & Security App that provides multi-layered defense by isolating data within encrypted sandbox, inaccessible to other apps, the OS, or unauthorized physical extraction - With the Belief \"Privacy Without the Tradeoff of Ease\"",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/duckniii/SeekPrivacy",
-      "stargazersCount": 91,
+      "stargazersCount": 92,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -712,8 +712,8 @@
       "releasesUrl": "https://api.github.com/repos/duckniii/SeekPrivacy/releases{/id}",
       "updatedAt": "2026-07-07T16:59:04Z",
       "latestReleaseDate": "2026-07-07T16:59:04Z",
-      "trendingScore": 91.0,
-      "popularityScore": 91,
+      "trendingScore": 92.0,
+      "popularityScore": 92,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -772,7 +772,7 @@
       "description": "Radio frequency scanner with recon and offensive capabilities",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thomasbuilds/Spectre",
-      "stargazersCount": 224,
+      "stargazersCount": 225,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -796,8 +796,8 @@
       "releasesUrl": "https://api.github.com/repos/thomasbuilds/Spectre/releases{/id}",
       "updatedAt": "2026-07-30T10:47:15Z",
       "latestReleaseDate": "2026-07-30T10:47:15Z",
-      "trendingScore": 224.0,
-      "popularityScore": 224,
+      "trendingScore": 225.0,
+      "popularityScore": 225,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -815,7 +815,7 @@
       "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. No internet, root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VD171/VD-Google",
-      "stargazersCount": 159,
+      "stargazersCount": 161,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -843,8 +843,8 @@
       "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
       "updatedAt": "2026-11-29T16:59:38Z",
       "latestReleaseDate": "2026-11-29T16:59:38Z",
-      "trendingScore": 159.0,
-      "popularityScore": 159,
+      "trendingScore": 161.0,
+      "popularityScore": 161,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"

@@ -1,8 +1,8 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-07T13:13:26.565583+00:00",
-  "totalCount": 8,
+  "lastUpdated": "2026-12-08T14:17:13.165154+00:00",
+  "totalCount": 9,
   "repositories": [
     {
       "id": 8375005144160759605,
@@ -55,7 +55,7 @@
       "description": "A desktop-class file manager for Android optimized for DeX, tablets, and mouse/keyboard productivity.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/troikoss/Continuum-Explorer",
-      "stargazersCount": 73,
+      "stargazersCount": 74,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -68,8 +68,8 @@
       "releasesUrl": "https://api.github.com/repos/troikoss/Continuum-Explorer/releases{/id}",
       "updatedAt": "2026-04-24T16:19:43Z",
       "latestReleaseDate": "2026-04-24T16:19:43Z",
-      "trendingScore": 73.0,
-      "popularityScore": 73,
+      "trendingScore": 74.0,
+      "popularityScore": 74,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -207,6 +207,51 @@
       "downloadCount": 0
     },
     {
+      "id": 3223731884716247025,
+      "name": "MyBrain",
+      "fullName": "mhss1/MyBrain",
+      "owner": {
+        "login": "mhss1",
+        "avatarUrl": "https://github.com/mhss1.png"
+      },
+      "description": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mhss1/MyBrain",
+      "stargazersCount": 2251,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chatbot",
+        "clean-architecture",
+        "gemini",
+        "gpt",
+        "jetpack-compose",
+        "koin",
+        "kotlin",
+        "kotlin-multiplatform",
+        "ktor",
+        "local-first",
+        "mvi",
+        "mvvm",
+        "notes-app",
+        "privacy",
+        "productivity",
+        "productivity-app",
+        "second-brain"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mhss1/MyBrain/releases{/id}",
+      "updatedAt": "2026-12-05T11:36:42Z",
+      "latestReleaseDate": "2026-12-05T11:36:42Z",
+      "trendingScore": 2251.0,
+      "popularityScore": 2251,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
       "id": 1708834381671615942,
       "name": "orgzly-android",
       "fullName": "orgzly/orgzly-android",
@@ -217,7 +262,7 @@
       "description": "Outliner for taking notes and managing to-do lists",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/orgzly/orgzly-android",
-      "stargazersCount": 2820,
+      "stargazersCount": 2821,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -234,8 +279,8 @@
       "releasesUrl": "https://api.github.com/repos/orgzly/orgzly-android/releases{/id}",
       "updatedAt": "2026-01-29T18:22:04Z",
       "latestReleaseDate": "2026-01-29T18:22:04Z",
-      "trendingScore": 2820.0,
-      "popularityScore": 2820,
+      "trendingScore": 2821.0,
+      "popularityScore": 2821,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -253,7 +298,7 @@
       "description": "\ud83d\udd25 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7359,
+      "stargazersCount": 7361,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -281,8 +326,8 @@
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
       "updatedAt": "2026-12-07T00:18:07Z",
       "latestReleaseDate": "2026-12-07T00:18:07Z",
-      "trendingScore": 7359.0,
-      "popularityScore": 7359,
+      "trendingScore": 7361.0,
+      "popularityScore": 7361,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
