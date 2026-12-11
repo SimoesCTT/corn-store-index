@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-10T18:06:44.590409+00:00",
+  "lastUpdated": "2026-12-11T19:27:35.111867+00:00",
   "totalCount": 23,
   "repositories": [
     {
@@ -15,7 +15,7 @@
       "description": "Source code for 2FAS Pass Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/twofas/2fas-pass-android",
-      "stargazersCount": 335,
+      "stargazersCount": 336,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -26,8 +26,8 @@
       "releasesUrl": "https://api.github.com/repos/twofas/2fas-pass-android/releases{/id}",
       "updatedAt": "2026-12-02T23:37:41Z",
       "latestReleaseDate": "2026-12-02T23:37:41Z",
-      "trendingScore": 335.0,
-      "popularityScore": 335,
+      "trendingScore": 336.0,
+      "popularityScore": 336,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2367,
+      "stargazersCount": 2369,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2367.0,
-      "popularityScore": 2367,
+      "trendingScore": 2369.0,
+      "popularityScore": 2369,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1271,
+      "stargazersCount": 1272,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1271.0,
-      "popularityScore": 1271,
+      "trendingScore": 1272.0,
+      "popularityScore": 1272,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -225,17 +225,17 @@
       "downloadCount": 0
     },
     {
-      "id": 7124465909958512517,
+      "id": 6018283638511987768,
       "name": "AVault",
       "fullName": "arpanjot-coding/AVault",
       "owner": {
         "login": "arpanjot-coding",
         "avatarUrl": "https://github.com/arpanjot-coding.png"
       },
-      "description": "AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.",
+      "description": "Open-source Android dialler and call recorder by HumNod. Use AVault Helper to record supported calls, then find, play and export audio from your phone. Android 11+.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 581,
+      "stargazersCount": 582,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -245,6 +245,7 @@
         "android-15",
         "android-16",
         "android-call-recorder",
+        "android-dialer",
         "audio-recorder",
         "biometrics",
         "call-recorder",
@@ -257,14 +258,13 @@
         "privacy",
         "rootless",
         "security",
-        "shizuku",
         "vault"
       ],
       "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
-      "updatedAt": "2026-11-29T10:56:04Z",
-      "latestReleaseDate": "2026-11-29T10:56:04Z",
-      "trendingScore": 581.0,
-      "popularityScore": 581,
+      "updatedAt": "2026-12-11T14:48:40Z",
+      "latestReleaseDate": "2026-12-11T14:48:40Z",
+      "trendingScore": 582.0,
+      "popularityScore": 582,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -282,7 +282,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1454,
+      "stargazersCount": 1456,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -295,8 +295,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-11-20T23:45:28Z",
       "latestReleaseDate": "2026-11-20T23:45:28Z",
-      "trendingScore": 1454.0,
-      "popularityScore": 1454,
+      "trendingScore": 1456.0,
+      "popularityScore": 1456,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -395,7 +395,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 184,
+      "stargazersCount": 185,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -410,8 +410,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 184.0,
-      "popularityScore": 184,
+      "trendingScore": 185.0,
+      "popularityScore": 185,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -429,7 +429,7 @@
       "description": "A realtime malware scanner (fork of Divestos version)| Maintained by: Hopefully Someone",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MaintainTeam/Hypatia",
-      "stargazersCount": 497,
+      "stargazersCount": 498,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -440,8 +440,8 @@
       "releasesUrl": "https://api.github.com/repos/MaintainTeam/Hypatia/releases{/id}",
       "updatedAt": "2026-02-20T17:47:33Z",
       "latestReleaseDate": "2026-02-20T17:47:33Z",
-      "trendingScore": 497.0,
-      "popularityScore": 497,
+      "trendingScore": 498.0,
+      "popularityScore": 498,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -571,7 +571,7 @@
       "description": "Simple Android PDF viewer based on pdf.js and content providers. The app doesn't require any permissions. The PDF stream is fed into the sandboxed WebView without giving it access to content or files. CSP is used to enforce that the JavaScript and styling properties within the WebView are entirely static.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/PdfViewer",
-      "stargazersCount": 1081,
+      "stargazersCount": 1082,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -585,8 +585,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/PdfViewer/releases{/id}",
       "updatedAt": "2026-07-30T22:59:39Z",
       "latestReleaseDate": "2026-07-30T22:59:39Z",
-      "trendingScore": 1081.0,
-      "popularityScore": 1081,
+      "trendingScore": 1082.0,
+      "popularityScore": 1082,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -772,7 +772,7 @@
       "description": "Radio frequency scanner with recon and offensive capabilities",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thomasbuilds/Spectre",
-      "stargazersCount": 225,
+      "stargazersCount": 226,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -796,8 +796,8 @@
       "releasesUrl": "https://api.github.com/repos/thomasbuilds/Spectre/releases{/id}",
       "updatedAt": "2026-07-30T10:47:15Z",
       "latestReleaseDate": "2026-07-30T10:47:15Z",
-      "trendingScore": 225.0,
-      "popularityScore": 225,
+      "trendingScore": 226.0,
+      "popularityScore": 226,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -815,7 +815,7 @@
       "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. No internet, root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VD171/VD-Google",
-      "stargazersCount": 163,
+      "stargazersCount": 167,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -843,8 +843,8 @@
       "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
       "updatedAt": "2026-12-09T17:14:07Z",
       "latestReleaseDate": "2026-12-09T17:14:07Z",
-      "trendingScore": 163.0,
-      "popularityScore": 163,
+      "trendingScore": 167.0,
+      "popularityScore": 167,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"

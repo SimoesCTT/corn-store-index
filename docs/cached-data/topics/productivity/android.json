@@ -1,8 +1,8 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-10T18:06:44.590409+00:00",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-11T19:27:35.111867+00:00",
+  "totalCount": 8,
   "repositories": [
     {
       "id": 8375005144160759605,
@@ -217,7 +217,7 @@
       "description": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mhss1/MyBrain",
-      "stargazersCount": 2251,
+      "stargazersCount": 2261,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -243,8 +243,8 @@
       "releasesUrl": "https://api.github.com/repos/mhss1/MyBrain/releases{/id}",
       "updatedAt": "2026-12-05T11:36:42Z",
       "latestReleaseDate": "2026-12-05T11:36:42Z",
-      "trendingScore": 2251.0,
-      "popularityScore": 2251,
+      "trendingScore": 2261.0,
+      "popularityScore": 2261,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -262,7 +262,7 @@
       "description": "Outliner for taking notes and managing to-do lists",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/orgzly/orgzly-android",
-      "stargazersCount": 2821,
+      "stargazersCount": 2822,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -279,8 +279,8 @@
       "releasesUrl": "https://api.github.com/repos/orgzly/orgzly-android/releases{/id}",
       "updatedAt": "2026-01-29T18:22:04Z",
       "latestReleaseDate": "2026-01-29T18:22:04Z",
-      "trendingScore": 2821.0,
-      "popularityScore": 2821,
+      "trendingScore": 2822.0,
+      "popularityScore": 2822,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -298,7 +298,7 @@
       "description": "\ud83d\udd25 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7369,
+      "stargazersCount": 7378,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -326,49 +326,8 @@
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
       "updatedAt": "2026-12-07T00:18:07Z",
       "latestReleaseDate": "2026-12-07T00:18:07Z",
-      "trendingScore": 7369.0,
-      "popularityScore": 7369,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 354491594128098520,
-      "name": "WhatsApp-Auto-Responder",
-      "fullName": "Prince-nebhwani/WhatsApp-Auto-Responder",
-      "owner": {
-        "login": "Prince-nebhwani",
-        "avatarUrl": "https://github.com/Prince-nebhwani.png"
-      },
-      "description": "\ud83e\udd16 Smart Android Auto-Responder for WhatsApp powered by Google Gemini AI with customizable personality tones, scheduling, and local privacy-first architecture.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "ai-agent",
-        "android",
-        "apk",
-        "auto-responder",
-        "automation",
-        "chatbot",
-        "foss",
-        "gemini-api",
-        "jetpack-compose",
-        "open-source",
-        "productivity",
-        "whatsapp",
-        "whatsapp-automation",
-        "whatsapp-bot"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Prince-nebhwani/WhatsApp-Auto-Responder/releases{/id}",
-      "updatedAt": "2026-09-30T13:26:30Z",
-      "latestReleaseDate": "2026-09-30T13:26:30Z",
-      "trendingScore": 2.0,
-      "popularityScore": 2,
+      "trendingScore": 7378.0,
+      "popularityScore": 7378,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
