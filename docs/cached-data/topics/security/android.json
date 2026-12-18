@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-17T09:41:55.805593+00:00",
+  "lastUpdated": "2026-12-18T09:32:21.237715+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -15,7 +15,7 @@
       "description": "Source code for 2FAS Pass Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/twofas/2fas-pass-android",
-      "stargazersCount": 341,
+      "stargazersCount": 342,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -26,8 +26,8 @@
       "releasesUrl": "https://api.github.com/repos/twofas/2fas-pass-android/releases{/id}",
       "updatedAt": "2026-12-02T23:37:41Z",
       "latestReleaseDate": "2026-12-02T23:37:41Z",
-      "trendingScore": 341.0,
-      "popularityScore": 341,
+      "trendingScore": 342.0,
+      "popularityScore": 342,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2379,
+      "stargazersCount": 2381,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2379.0,
-      "popularityScore": 2379,
+      "trendingScore": 2381.0,
+      "popularityScore": 2381,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1281,
+      "stargazersCount": 1284,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1281.0,
-      "popularityScore": 1281,
+      "trendingScore": 1284.0,
+      "popularityScore": 1284,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -190,7 +190,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 763,
+      "stargazersCount": 765,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -216,55 +216,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
       "updatedAt": "2026-01-18T13:36:44Z",
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "trendingScore": 763.0,
-      "popularityScore": 763,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 6018283638511987768,
-      "name": "AVault",
-      "fullName": "arpanjot-coding/AVault",
-      "owner": {
-        "login": "arpanjot-coding",
-        "avatarUrl": "https://github.com/arpanjot-coding.png"
-      },
-      "description": "Open-source Android dialler and call recorder by HumNod. Use AVault Helper to record supported calls, then find, play and export audio from your phone. Android 11+.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/arpanjot-coding/AVault",
-      "stargazersCount": 578,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "aes-256",
-        "android",
-        "android-14",
-        "android-15",
-        "android-16",
-        "android-call-recorder",
-        "android-dialer",
-        "audio-recorder",
-        "biometrics",
-        "call-recorder",
-        "call-recording",
-        "encryption",
-        "foss",
-        "jetpack-compose",
-        "kotlin",
-        "open-source",
-        "privacy",
-        "rootless",
-        "security",
-        "vault"
-      ],
-      "releasesUrl": "https://api.github.com/repos/arpanjot-coding/AVault/releases{/id}",
-      "updatedAt": "2026-12-14T10:16:14Z",
-      "latestReleaseDate": "2026-12-14T10:16:14Z",
-      "trendingScore": 578.0,
-      "popularityScore": 578,
+      "trendingScore": 765.0,
+      "popularityScore": 765,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -282,7 +235,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1465,
+      "stargazersCount": 1468,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -295,8 +248,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1465.0,
-      "popularityScore": 1465,
+      "trendingScore": 1468.0,
+      "popularityScore": 1468,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -395,7 +348,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 187,
+      "stargazersCount": 189,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -410,8 +363,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 187.0,
-      "popularityScore": 187,
+      "trendingScore": 189.0,
+      "popularityScore": 189,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -459,7 +412,7 @@
       "description": "i2pd for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/PurpleI2P/i2pd-android",
-      "stargazersCount": 355,
+      "stargazersCount": 356,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -476,8 +429,8 @@
       "releasesUrl": "https://api.github.com/repos/PurpleI2P/i2pd-android/releases{/id}",
       "updatedAt": "2026-10-24T01:42:52Z",
       "latestReleaseDate": "2026-10-24T01:42:52Z",
-      "trendingScore": 355.0,
-      "popularityScore": 355,
+      "trendingScore": 356.0,
+      "popularityScore": 356,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -495,7 +448,7 @@
       "description": "An application designed to silently protect user data from powerful adversaries.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bakad3v/Android-AntiForensic-Tools",
-      "stargazersCount": 224,
+      "stargazersCount": 225,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -506,8 +459,8 @@
       "releasesUrl": "https://api.github.com/repos/bakad3v/Android-AntiForensic-Tools/releases{/id}",
       "updatedAt": "2026-11-25T04:33:15Z",
       "latestReleaseDate": "2026-11-25T04:33:15Z",
-      "trendingScore": 224.0,
-      "popularityScore": 224,
+      "trendingScore": 225.0,
+      "popularityScore": 225,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -604,7 +557,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1038,
+      "stargazersCount": 1039,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -621,8 +574,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-12T18:25:42Z",
       "latestReleaseDate": "2026-12-12T18:25:42Z",
-      "trendingScore": 1038.0,
-      "popularityScore": 1038,
+      "trendingScore": 1039.0,
+      "popularityScore": 1039,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -640,7 +593,7 @@
       "description": "A simple app for discovering tools that respects your privacy.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kaleedtc/Privacium",
-      "stargazersCount": 312,
+      "stargazersCount": 313,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -665,8 +618,8 @@
       "releasesUrl": "https://api.github.com/repos/kaleedtc/Privacium/releases{/id}",
       "updatedAt": "2026-12-05T20:32:00Z",
       "latestReleaseDate": "2026-12-05T20:32:00Z",
-      "trendingScore": 312.0,
-      "popularityScore": 312,
+      "trendingScore": 313.0,
+      "popularityScore": 313,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -798,6 +751,53 @@
       "latestReleaseDate": "2026-07-30T10:47:15Z",
       "trendingScore": 227.0,
       "popularityScore": 227,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 2720625552745440181,
+      "name": "VD-Google",
+      "fullName": "VD171/VD-Google",
+      "owner": {
+        "login": "VD171",
+        "avatarUrl": "https://github.com/VD171.png"
+      },
+      "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. No internet, root required.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VD171/VD-Google",
+      "stargazersCount": 177,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "attestation",
+        "droidguard",
+        "gemini",
+        "google-wallet",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "lsposed",
+        "magisk",
+        "material3",
+        "nfc",
+        "no-internet",
+        "play-integrity",
+        "play-protect",
+        "privacy",
+        "rcs",
+        "root",
+        "security",
+        "vdgoogle"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
+      "updatedAt": "2026-12-17T12:42:50Z",
+      "latestReleaseDate": "2026-12-17T12:42:50Z",
+      "trendingScore": 177.0,
+      "popularityScore": 177,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
