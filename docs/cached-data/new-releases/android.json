@@ -1,48 +1,39 @@
 {
   "category": "new-releases",
   "platform": "android",
-  "lastUpdated": "2026-12-20T09:19:31.720697+00:00",
+  "lastUpdated": "2026-12-21T10:31:03.266973+00:00",
   "totalCount": 288,
   "repositories": [
     {
-      "id": 4839901865038793123,
-      "name": "blockads-android",
-      "fullName": "pass-with-high-score/blockads-android",
+      "id": 7131231714922384740,
+      "name": "scratchpad-launcher",
+      "fullName": "mstcgalis/scratchpad-launcher",
       "owner": {
-        "login": "pass-with-high-score",
-        "avatarUrl": "https://github.com/pass-with-high-score.png"
+        "login": "mstcgalis",
+        "avatarUrl": "https://github.com/mstcgalis.png"
       },
-      "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
+      "description": "A minimal Android launcher with an always-visible scratchpad. Fork of Olauncher.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
-      "stargazersCount": 3093,
+      "htmlUrl": "https://github.com/mstcgalis/scratchpad-launcher",
+      "stargazersCount": 34,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
-        "adblocker",
         "android",
-        "block-ads",
-        "blockads",
-        "dns",
-        "dns-filter",
-        "firewall",
-        "go-mobile",
-        "golang",
-        "https-filtering",
-        "jetpack-compose",
-        "kotlin",
-        "no-root",
-        "privacy",
-        "root",
-        "tailscasle",
-        "vpn",
-        "wireguard"
+        "android-launcher",
+        "f-droid",
+        "launcher",
+        "markdown",
+        "minimalist",
+        "notes",
+        "olauncher",
+        "scratchpad"
       ],
-      "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
-      "updatedAt": "2026-12-20T08:27:07Z",
-      "latestReleaseDate": "2026-12-20T08:27:07Z",
-      "trendingScore": 3093.0,
-      "popularityScore": 3093,
+      "releasesUrl": "https://api.github.com/repos/mstcgalis/scratchpad-launcher/releases{/id}",
+      "updatedAt": "2026-12-21T09:43:45Z",
+      "latestReleaseDate": "2026-12-21T09:43:45Z",
+      "trendingScore": 34.0,
+      "popularityScore": 34,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -50,40 +41,80 @@
       "downloadCount": 0
     },
     {
-      "id": 2700155548612768359,
-      "name": "ordo",
-      "fullName": "BEKO2210/ordo",
+      "id": 769477018712284006,
+      "name": "Opusetta",
+      "fullName": "ShintoKosei/Opusetta",
       "owner": {
-        "login": "BEKO2210",
-        "avatarUrl": "https://github.com/BEKO2210.png"
+        "login": "ShintoKosei",
+        "avatarUrl": "https://github.com/ShintoKosei.png"
       },
-      "description": "Free, open-source file manager for Android with on-device AI, music and video player, storage analysis, encrypted vault and backup. No ads, no tracking.",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/BEKO2210/ordo",
-      "stargazersCount": 13,
+      "htmlUrl": "https://github.com/ShintoKosei/Opusetta",
+      "stargazersCount": 1141,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
         "android",
-        "android-app",
-        "file-explorer",
-        "file-manager",
-        "foss",
+        "claude",
+        "jetpack-compose",
         "kotlin",
-        "llama-cpp",
-        "material-design",
-        "music-player",
-        "offline-first",
-        "on-device-ai",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy",
+        "region-spoofing",
+        "xposed"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ShintoKosei/Opusetta/releases{/id}",
+      "updatedAt": "2026-12-21T08:46:43Z",
+      "latestReleaseDate": "2026-12-21T08:46:43Z",
+      "trendingScore": 1141.0,
+      "popularityScore": 1141,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 9219855344076731213,
+      "name": "MirrlyGram",
+      "fullName": "MirrlyDev/MirrlyGram",
+      "owner": {
+        "login": "MirrlyDev",
+        "avatarUrl": "https://github.com/MirrlyDev.png"
+      },
+      "description": "Open-source Android Telegram client with embedded Rust proxy core (mirrlyengine: SOCKS5, MTProto FakeTLS, Cloudflare Anycast/Workers), local edit history, notes, and Yandex Maps",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MirrlyDev/MirrlyGram",
+      "stargazersCount": 35,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anti-censorship",
+        "cloudflare",
+        "dpi-bypass",
+        "foss",
+        "messaging",
+        "mirrly",
+        "mtproto",
         "open-source",
         "privacy",
-        "video-player"
+        "rust",
+        "socks5",
+        "telegram",
+        "telegram-client",
+        "telegram-fork",
+        "telegram-proxy",
+        "yandex-maps"
       ],
-      "releasesUrl": "https://api.github.com/repos/BEKO2210/ordo/releases{/id}",
-      "updatedAt": "2026-12-20T05:51:01Z",
-      "latestReleaseDate": "2026-12-20T05:51:01Z",
-      "trendingScore": 13.0,
-      "popularityScore": 13,
+      "releasesUrl": "https://api.github.com/repos/MirrlyDev/MirrlyGram/releases{/id}",
+      "updatedAt": "2026-12-21T08:35:48Z",
+      "latestReleaseDate": "2026-12-21T08:35:48Z",
+      "trendingScore": 35.0,
+      "popularityScore": 35,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -101,7 +132,7 @@
       "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wgtunnel/android",
-      "stargazersCount": 3487,
+      "stargazersCount": 3493,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -121,10 +152,10 @@
         "wireguard-vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/wgtunnel/android/releases{/id}",
-      "updatedAt": "2026-12-20T04:38:27Z",
-      "latestReleaseDate": "2026-12-20T04:38:27Z",
-      "trendingScore": 3487.0,
-      "popularityScore": 3487,
+      "updatedAt": "2026-12-21T05:45:45Z",
+      "latestReleaseDate": "2026-12-21T05:45:45Z",
+      "trendingScore": 3493.0,
+      "popularityScore": 3493,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -132,46 +163,110 @@
       "downloadCount": 0
     },
     {
-      "id": 7565533157024216957,
-      "name": "plain-app",
-      "fullName": "plainhub/plain-app",
+      "id": 4430521892992184993,
+      "name": "Anki-Android",
+      "fullName": "ankidroid/Anki-Android",
       "owner": {
-        "login": "plainhub",
-        "avatarUrl": "https://github.com/plainhub.png"
+        "login": "ankidroid",
+        "avatarUrl": "https://github.com/ankidroid.png"
       },
-      "description": "\ud83d\udd25 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+      "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7426,
+      "htmlUrl": "https://github.com/ankidroid/Anki-Android",
+      "stargazersCount": 12516,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anki",
+        "ankidroid",
+        "education",
+        "flashcards",
+        "kotlin",
+        "learning",
+        "srs"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ankidroid/Anki-Android/releases{/id}",
+      "updatedAt": "2026-12-21T05:28:56Z",
+      "latestReleaseDate": "2026-12-21T05:28:56Z",
+      "trendingScore": 12516.0,
+      "popularityScore": 12516,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 7526877133078606511,
+      "name": "vivi-music",
+      "fullName": "vivizzz007/vivi-music",
+      "owner": {
+        "login": "vivizzz007",
+        "avatarUrl": "https://github.com/vivizzz007.png"
+      },
+      "description": "Vivi-Music is an expressive Material 3\u2013based YouTube Music client for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vivizzz007/vivi-music",
+      "stargazersCount": 4440,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
         "android",
         "android-app",
-        "compose",
-        "compose-ui",
-        "f-droid",
-        "fdroid",
-        "filemanager",
-        "graphql",
-        "jetpack-compose",
-        "ktor",
-        "learning",
-        "material-you",
-        "music-player",
-        "note-taking",
-        "privacy-protection",
-        "productivity",
-        "rss",
-        "rss-reader",
-        "screen-mirroring",
-        "web"
+        "download",
+        "material-3-expressive",
+        "music",
+        "music-client",
+        "ytmusic"
       ],
-      "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-20T04:11:03Z",
-      "latestReleaseDate": "2026-12-20T04:11:03Z",
-      "trendingScore": 7426.0,
-      "popularityScore": 7426,
+      "releasesUrl": "https://api.github.com/repos/vivizzz007/vivi-music/releases{/id}",
+      "updatedAt": "2026-12-21T05:28:01Z",
+      "latestReleaseDate": "2026-12-21T05:28:01Z",
+      "trendingScore": 4440.0,
+      "popularityScore": 4440,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 1058208872827688446,
+      "name": "twig",
+      "fullName": "dev2ex/twig",
+      "owner": {
+        "login": "dev2ex",
+        "avatarUrl": "https://github.com/dev2ex.png"
+      },
+      "description": "Dual-pane Android file manager: local storage, archives, FTP, SFTP, SMB, NFS, WebDAV, S3, restic and Jellyfin/Emby in one tree. Plain Kotlin, compact APK.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dev2ex/twig",
+      "stargazersCount": 259,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "archive",
+        "dual-pane",
+        "emby",
+        "file-explorer",
+        "file-manager",
+        "ftp",
+        "jellyfin",
+        "kotlin",
+        "nfs",
+        "restic",
+        "s3",
+        "sftp",
+        "smb",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dev2ex/twig/releases{/id}",
+      "updatedAt": "2026-12-21T04:20:50Z",
+      "latestReleaseDate": "2026-12-21T04:20:50Z",
+      "trendingScore": 259.0,
+      "popularityScore": 259,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -189,7 +284,7 @@
       "description": "Minimal Launcher app for Android. Customized olauncher as I just started learning kotlin . ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CodeWorksCreativeHub/mLauncher",
-      "stargazersCount": 331,
+      "stargazersCount": 332,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -215,10 +310,803 @@
         "viewmodel"
       ],
       "releasesUrl": "https://api.github.com/repos/CodeWorksCreativeHub/mLauncher/releases{/id}",
-      "updatedAt": "2026-12-20T02:58:02Z",
-      "latestReleaseDate": "2026-12-20T02:58:02Z",
-      "trendingScore": 331.0,
-      "popularityScore": 331,
+      "updatedAt": "2026-12-21T03:16:34Z",
+      "latestReleaseDate": "2026-12-21T03:16:34Z",
+      "trendingScore": 332.0,
+      "popularityScore": 332,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 6727493932531674123,
+      "name": "FTS-Files",
+      "fullName": "EltanceX/FTS-Files",
+      "owner": {
+        "login": "EltanceX",
+        "avatarUrl": "https://github.com/EltanceX.png"
+      },
+      "description": "\u4e00\u4e2a\u9762\u5411\u5f00\u53d1\u8005\u7684\u3001\u4e3aAndroid Pad\u8bbe\u8ba1\u7684Windows11 Fluent 2\u98ce\u683c\u6587\u4ef6\u7ba1\u7406\u5668\uff0c\u652f\u6301\u952e\u9f20\u64cd\u4f5c \u7f51\u7edc\u9a71\u52a8\u5668 \u4e0e \u7ec8\u7aef\u4eff\u771f\uff0c\u57fa\u4e8eJetpack Compose\u3001C++20 NDK\u6784\u5efa\u3002",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/EltanceX/FTS-Files",
+      "stargazersCount": 14,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "cpp20",
+        "file-manager",
+        "fluent2",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "root",
+        "sftp",
+        "shizuku",
+        "smb",
+        "tablet",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/EltanceX/FTS-Files/releases{/id}",
+      "updatedAt": "2026-12-21T03:13:52Z",
+      "latestReleaseDate": "2026-12-21T03:13:52Z",
+      "trendingScore": 14.0,
+      "popularityScore": 14,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 7459707821324069644,
+      "name": "Jiumi",
+      "fullName": "ybblab/Jiumi",
+      "owner": {
+        "login": "ybblab",
+        "avatarUrl": "https://github.com/ybblab.png"
+      },
+      "description": "\u63ea\u54aa Jiumi\uff1a\u5f00\u6e90\u5b89\u5353\u5e94\u7528\u884c\u4e3a\u76d1\u6d4b\u4e0e\u7ba1\u7406 App\uff0c\u67e5\u770b\u6743\u9650\u8bbf\u95ee\u548c\u7f51\u7edc\u6d3b\u52a8\u3002Android app activity & privacy monitor. No root required.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ybblab/Jiumi",
+      "stargazersCount": 3347,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops",
+        "kotlin",
+        "network-monitoring",
+        "privacy",
+        "shizuku",
+        "wireless-debugging"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ybblab/Jiumi/releases{/id}",
+      "updatedAt": "2026-12-21T02:38:43Z",
+      "latestReleaseDate": "2026-12-21T02:38:43Z",
+      "trendingScore": 3347.0,
+      "popularityScore": 3347,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5350725083503113645,
+      "name": "Hoshi-Reader-Android",
+      "fullName": "HuangAntimony/Hoshi-Reader-Android",
+      "owner": {
+        "login": "HuangAntimony",
+        "avatarUrl": "https://github.com/HuangAntimony.png"
+      },
+      "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android",
+      "stargazersCount": 555,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anki",
+        "audiobook",
+        "chinese",
+        "dictionary",
+        "ebook-reader",
+        "eink",
+        "english",
+        "epub",
+        "epub-reader",
+        "japanese",
+        "japanese-learning",
+        "korean",
+        "lightnovel",
+        "novel",
+        "reader",
+        "tts",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
+      "updatedAt": "2026-12-21T02:29:13Z",
+      "latestReleaseDate": "2026-12-21T02:29:13Z",
+      "trendingScore": 555.0,
+      "popularityScore": 555,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 7565533157024216957,
+      "name": "plain-app",
+      "fullName": "plainhub/plain-app",
+      "owner": {
+        "login": "plainhub",
+        "avatarUrl": "https://github.com/plainhub.png"
+      },
+      "description": "\ud83d\udd25 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/plainhub/plain-app",
+      "stargazersCount": 7436,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "compose",
+        "compose-ui",
+        "f-droid",
+        "fdroid",
+        "filemanager",
+        "graphql",
+        "jetpack-compose",
+        "ktor",
+        "learning",
+        "material-you",
+        "music-player",
+        "note-taking",
+        "privacy-protection",
+        "productivity",
+        "rss",
+        "rss-reader",
+        "screen-mirroring",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
+      "updatedAt": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "trendingScore": 7436.0,
+      "popularityScore": 7436,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 8759285173864426956,
+      "name": "ytdlnis",
+      "fullName": "deniscerri/ytdlnis",
+      "owner": {
+        "login": "deniscerri",
+        "avatarUrl": "https://github.com/deniscerri.png"
+      },
+      "description": "Full-featured audio/video downloader for Android using yt-dlp",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/deniscerri/ytdlnis",
+      "stargazersCount": 11707,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audio",
+        "downloader",
+        "kotlin",
+        "material-design",
+        "mp3",
+        "video",
+        "youtube",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp",
+        "yt-dlp-gui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/deniscerri/ytdlnis/releases{/id}",
+      "updatedAt": "2026-12-21T02:12:54Z",
+      "latestReleaseDate": "2026-12-21T02:12:54Z",
+      "trendingScore": 11707.0,
+      "popularityScore": 11707,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 4294514149783081942,
+      "name": "lawnchair",
+      "fullName": "LawnchairLauncher/lawnchair",
+      "owner": {
+        "login": "LawnchairLauncher",
+        "avatarUrl": "https://github.com/LawnchairLauncher.png"
+      },
+      "description": "No clever tagline needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LawnchairLauncher/lawnchair",
+      "stargazersCount": 14237,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "hacktoberfest",
+        "java",
+        "kotlin",
+        "launcher",
+        "launcher3"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LawnchairLauncher/lawnchair/releases{/id}",
+      "updatedAt": "2026-12-21T01:42:15Z",
+      "latestReleaseDate": "2026-12-21T01:42:15Z",
+      "trendingScore": 14237.0,
+      "popularityScore": 14237,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 7124465909958512517,
+      "name": "ShizuCallRecorder",
+      "fullName": "kitsumed/ShizuCallRecorder",
+      "owner": {
+        "login": "kitsumed",
+        "avatarUrl": "https://github.com/kitsumed.png"
+      },
+      "description": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kitsumed/ShizuCallRecorder",
+      "stargazersCount": 2389,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "call-recorder",
+        "call-recording",
+        "callrecorder",
+        "foss",
+        "no-root",
+        "privacy",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kitsumed/ShizuCallRecorder/releases{/id}",
+      "updatedAt": "2026-12-20T23:41:29Z",
+      "latestReleaseDate": "2026-12-20T23:41:29Z",
+      "trendingScore": 2389.0,
+      "popularityScore": 2389,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 1189183163965101792,
+      "name": "litedash",
+      "fullName": "IrvingGuerra/litedash",
+      "owner": {
+        "login": "IrvingGuerra",
+        "avatarUrl": "https://github.com/IrvingGuerra.png"
+      },
+      "description": "Launcher para pantallas Android de auto: 2.4 MB con navegaci\u00f3n sin conexi\u00f3n (43 pa\u00edses), esc\u00e1ner OBD2, presi\u00f3n de llantas (TPMS), radio FM de f\u00e1brica, Dise\u00f1os con vidrio l\u00edquido y app de celular \u00b7 Android 6+ \u00b7 Lightweight car launcher for Android head units with offline navigation, OBD2, TPMS, FM radio and glass designs",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/IrvingGuerra/litedash",
+      "stargazersCount": 242,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-head-unit",
+        "android-launcher",
+        "car-launcher",
+        "car-radio",
+        "car-stereo",
+        "carplay",
+        "elm327",
+        "fm-radio",
+        "head-unit",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "obd2",
+        "obd2-scanner",
+        "offline-maps",
+        "open-source",
+        "tire-pressure",
+        "tpms"
+      ],
+      "releasesUrl": "https://api.github.com/repos/IrvingGuerra/litedash/releases{/id}",
+      "updatedAt": "2026-12-20T20:33:09Z",
+      "latestReleaseDate": "2026-12-20T20:33:09Z",
+      "trendingScore": 242.0,
+      "popularityScore": 242,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5299439436735305341,
+      "name": "buddy-android",
+      "fullName": "ghorbelhamdi/buddy-android",
+      "owner": {
+        "login": "ghorbelhamdi",
+        "avatarUrl": "https://github.com/ghorbelhamdi.png"
+      },
+      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you \u2014 read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ghorbelhamdi/buddy-android",
+      "stargazersCount": 576,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "android-app",
+        "android-automation",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "gemini",
+        "grok",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "no-root",
+        "opencode",
+        "phone-automation"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghorbelhamdi/buddy-android/releases{/id}",
+      "updatedAt": "2026-12-20T19:52:42Z",
+      "latestReleaseDate": "2026-12-20T19:52:42Z",
+      "trendingScore": 576.0,
+      "popularityScore": 576,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 3119627772718261174,
+      "name": "KArchiver",
+      "fullName": "sysrv64/KArchiver",
+      "owner": {
+        "login": "sysrv64",
+        "avatarUrl": "https://github.com/sysrv64.png"
+      },
+      "description": "KArchiver - Android file manager and archiver built with Kotlin / Rust and Material 3 Expressive",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sysrv64/KArchiver",
+      "stargazersCount": 43,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "archiver",
+        "file-manager",
+        "kotlin-android",
+        "rust",
+        "rust-crate"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sysrv64/KArchiver/releases{/id}",
+      "updatedAt": "2026-12-20T18:37:32Z",
+      "latestReleaseDate": "2026-12-20T18:37:32Z",
+      "trendingScore": 43.0,
+      "popularityScore": 43,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 8079024720021636190,
+      "name": "IReader",
+      "fullName": "IReaderorg/IReader",
+      "owner": {
+        "login": "IReaderorg",
+        "avatarUrl": "https://github.com/IReaderorg.png"
+      },
+      "description": "Free and open source novel reader for Android and Desktop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/IReaderorg/IReader",
+      "stargazersCount": 1015,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose",
+        "hacktoberfest",
+        "ireader",
+        "kotlin",
+        "light-novels",
+        "novel",
+        "novel-reader",
+        "reader",
+        "webnovel",
+        "webnovels"
+      ],
+      "releasesUrl": "https://api.github.com/repos/IReaderorg/IReader/releases{/id}",
+      "updatedAt": "2026-12-20T18:31:00Z",
+      "latestReleaseDate": "2026-12-20T18:31:00Z",
+      "trendingScore": 1015.0,
+      "popularityScore": 1015,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 4839901865038793123,
+      "name": "blockads-android",
+      "fullName": "pass-with-high-score/blockads-android",
+      "owner": {
+        "login": "pass-with-high-score",
+        "avatarUrl": "https://github.com/pass-with-high-score.png"
+      },
+      "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
+      "stargazersCount": 3100,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adblocker",
+        "android",
+        "block-ads",
+        "blockads",
+        "dns",
+        "dns-filter",
+        "firewall",
+        "go-mobile",
+        "golang",
+        "https-filtering",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "privacy",
+        "root",
+        "tailscasle",
+        "vpn",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
+      "updatedAt": "2026-12-20T15:22:10Z",
+      "latestReleaseDate": "2026-12-20T15:22:10Z",
+      "trendingScore": 3100.0,
+      "popularityScore": 3100,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 954855529832571471,
+      "name": "Kvaesitso",
+      "fullName": "MM2-0/Kvaesitso",
+      "owner": {
+        "login": "MM2-0",
+        "avatarUrl": "https://github.com/MM2-0.png"
+      },
+      "description": "A search-focused Android launcher",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MM2-0/Kvaesitso",
+      "stargazersCount": 5539,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "launcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MM2-0/Kvaesitso/releases{/id}",
+      "updatedAt": "2026-12-20T14:31:45Z",
+      "latestReleaseDate": "2026-12-20T14:31:45Z",
+      "trendingScore": 5539.0,
+      "popularityScore": 5539,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 422900844963796631,
+      "name": "episteme",
+      "fullName": "Aryan-Raj3112/episteme",
+      "owner": {
+        "login": "Aryan-Raj3112",
+        "avatarUrl": "https://github.com/Aryan-Raj3112.png"
+      },
+      "description": "A multi-platform document and e-book reader.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Aryan-Raj3112/episteme",
+      "stargazersCount": 1664,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "ebook",
+        "epub",
+        "foss",
+        "ios",
+        "jetpack-compose",
+        "kotlin",
+        "linux",
+        "macos",
+        "opensource",
+        "pdf",
+        "reader",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Aryan-Raj3112/episteme/releases{/id}",
+      "updatedAt": "2026-12-20T14:24:03Z",
+      "latestReleaseDate": "2026-12-20T14:24:03Z",
+      "trendingScore": 1664.0,
+      "popularityScore": 1664,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 639901410663622020,
+      "name": "KeepADB",
+      "fullName": "m00sfett/KeepADB",
+      "owner": {
+        "login": "m00sfett",
+        "avatarUrl": "https://github.com/m00sfett.png"
+      },
+      "description": "KeepADB \u2013 Keep Android Wireless Debugging (Wifi-ADB) alive in trusted WLAN: TLS-encrypted with webhook endpoint sync, or an unencrypted fixed port. No root, no PC/USB needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/m00sfett/KeepADB",
+      "stargazersCount": 35,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-development",
+        "f-droid",
+        "foss",
+        "homelab",
+        "no-root",
+        "open-source",
+        "quick-settings",
+        "tailscale",
+        "tasker",
+        "webhook",
+        "wifi-adb",
+        "wireless-debugging"
+      ],
+      "releasesUrl": "https://api.github.com/repos/m00sfett/KeepADB/releases{/id}",
+      "updatedAt": "2026-12-20T13:44:31Z",
+      "latestReleaseDate": "2026-12-20T13:44:31Z",
+      "trendingScore": 35.0,
+      "popularityScore": 35,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 212471184635541210,
+      "name": "davx5-ose",
+      "fullName": "bitfireAT/davx5-ose",
+      "owner": {
+        "login": "bitfireAT",
+        "avatarUrl": "https://github.com/bitfireAT.png"
+      },
+      "description": "DAVx\u2075 is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) with it.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitfireAT/davx5-ose",
+      "stargazersCount": 3116,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "caldav",
+        "calendars",
+        "carddav",
+        "contacts",
+        "hilt-android",
+        "privacy",
+        "sync",
+        "tasks",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases{/id}",
+      "updatedAt": "2026-12-20T12:29:18Z",
+      "latestReleaseDate": "2026-12-20T12:29:18Z",
+      "trendingScore": 3116.0,
+      "popularityScore": 3116,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 9450275837350339,
+      "name": "lagrange-reader",
+      "fullName": "van-geaux/lagrange-reader",
+      "owner": {
+        "login": "van-geaux",
+        "avatarUrl": "https://github.com/van-geaux.png"
+      },
+      "description": "Offline-first Android reader for self-hosted book servers. EPUB, PDF, comics, audiobooks, offline downloads, and reading progress sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/van-geaux/lagrange-reader",
+      "stargazersCount": 172,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audiobook",
+        "bookorbit",
+        "comic",
+        "ebook",
+        "epub",
+        "kavita",
+        "komga",
+        "pdf",
+        "reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/van-geaux/lagrange-reader/releases{/id}",
+      "updatedAt": "2026-12-20T12:07:54Z",
+      "latestReleaseDate": "2026-12-20T12:07:54Z",
+      "trendingScore": 172.0,
+      "popularityScore": 172,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 190390911180047643,
+      "name": "LeanType",
+      "fullName": "LeanBitLab/LeanType",
+      "owner": {
+        "login": "LeanBitLab",
+        "avatarUrl": "https://github.com/LeanBitLab.png"
+      },
+      "description": "LeanType is an Open-source keyboard, fork of HeliBoard with additional features and customisation",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LeanBitLab/LeanType",
+      "stargazersCount": 1308,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "ai-tools",
+        "android",
+        "aosp",
+        "customisation",
+        "free-software",
+        "gemini-api",
+        "gguf-models",
+        "groq",
+        "keyboard",
+        "kotlin",
+        "leanbitlab",
+        "leantype-theme",
+        "offline-ai",
+        "opensource",
+        "privacy",
+        "proofreading",
+        "translation"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LeanBitLab/LeanType/releases{/id}",
+      "updatedAt": "2026-12-20T11:15:31Z",
+      "latestReleaseDate": "2026-12-20T11:15:31Z",
+      "trendingScore": 1308.0,
+      "popularityScore": 1308,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5277856495706591150,
+      "name": "kinetica",
+      "fullName": "EZ-eta/kinetica",
+      "owner": {
+        "login": "EZ-eta",
+        "avatarUrl": "https://github.com/EZ-eta.png"
+      },
+      "description": "Privacy-friendly Android keyboard with two-thumb swipe input",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/EZ-eta/kinetica",
+      "stargazersCount": 87,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "f-droid",
+        "gesture-typing",
+        "ime",
+        "keyboard",
+        "kotlin",
+        "privacy",
+        "swipe-typing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/EZ-eta/kinetica/releases{/id}",
+      "updatedAt": "2026-12-20T10:08:40Z",
+      "latestReleaseDate": "2026-12-20T10:08:40Z",
+      "trendingScore": 87.0,
+      "popularityScore": 87,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 2700155548612768359,
+      "name": "ordo",
+      "fullName": "BEKO2210/ordo",
+      "owner": {
+        "login": "BEKO2210",
+        "avatarUrl": "https://github.com/BEKO2210.png"
+      },
+      "description": "Free, open-source file manager for Android with on-device AI, music and video player, storage analysis, encrypted vault and backup. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BEKO2210/ordo",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "file-explorer",
+        "file-manager",
+        "foss",
+        "kotlin",
+        "llama-cpp",
+        "material-design",
+        "music-player",
+        "offline-first",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BEKO2210/ordo/releases{/id}",
+      "updatedAt": "2026-12-20T05:51:01Z",
+      "latestReleaseDate": "2026-12-20T05:51:01Z",
+      "trendingScore": 15.0,
+      "popularityScore": 15,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -236,7 +1124,7 @@
       "description": "LocalViewer is a fast and full-featured Android SMB/WebDAV/CBZ/RAW photo/comic/ebook viewer and video and DSD music player with folder and library support.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/zmz125000/LocalViewer",
-      "stargazersCount": 282,
+      "stargazersCount": 284,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -264,8 +1152,8 @@
       "releasesUrl": "https://api.github.com/repos/zmz125000/LocalViewer/releases{/id}",
       "updatedAt": "2026-12-20T02:28:03Z",
       "latestReleaseDate": "2026-12-20T02:28:03Z",
-      "trendingScore": 282.0,
-      "popularityScore": 282,
+      "trendingScore": 284.0,
+      "popularityScore": 284,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -283,7 +1171,7 @@
       "description": "\u4e91\u7aef\u5927\u6a21\u578b\u9a71\u52a8\u7684 Android \u8bed\u97f3\u5408\u6210\u5e94\u7528\uff08TTS\u5f15\u64ce\uff09\u3002\u652f\u6301ChatGPT\u3001Gemini\u3001\u8c46\u5305\u3001\u817e\u8baf\u3001\u5fae\u8f6f\u3001\u5343\u95ee\u7b49\u6a21\u578b\u3002Cloud LLM-driven Android TTS engine supporting ChatGPT, Gemini, Doubao, Tencent, Microsoft, Qwen, and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LonePheasantWarrior/TalkifyTTS",
-      "stargazersCount": 441,
+      "stargazersCount": 442,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -308,80 +1196,8 @@
       "releasesUrl": "https://api.github.com/repos/LonePheasantWarrior/TalkifyTTS/releases{/id}",
       "updatedAt": "2026-12-20T01:23:45Z",
       "latestReleaseDate": "2026-12-20T01:23:45Z",
-      "trendingScore": 441.0,
-      "popularityScore": 441,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 4294514149783081942,
-      "name": "lawnchair",
-      "fullName": "LawnchairLauncher/lawnchair",
-      "owner": {
-        "login": "LawnchairLauncher",
-        "avatarUrl": "https://github.com/LawnchairLauncher.png"
-      },
-      "description": "No clever tagline needed.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/LawnchairLauncher/lawnchair",
-      "stargazersCount": 14234,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "app",
-        "hacktoberfest",
-        "java",
-        "kotlin",
-        "launcher",
-        "launcher3"
-      ],
-      "releasesUrl": "https://api.github.com/repos/LawnchairLauncher/lawnchair/releases{/id}",
-      "updatedAt": "2026-12-20T00:27:41Z",
-      "latestReleaseDate": "2026-12-20T00:27:41Z",
-      "trendingScore": 14234.0,
-      "popularityScore": 14234,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 707770944321678872,
-      "name": "StradaOS",
-      "fullName": "lordnordic-debug/StradaOS",
-      "owner": {
-        "login": "lordnordic-debug",
-        "avatarUrl": "https://github.com/lordnordic-debug.png"
-      },
-      "description": "A new lease on life for your vehicle\u2019s Android screen.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/lordnordic-debug/StradaOS",
-      "stargazersCount": 788,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-4-4",
-        "android-app",
-        "android-application",
-        "android-automation",
-        "android-launcher",
-        "android17",
-        "car-launcher",
-        "head-unit",
-        "offline-maps",
-        "openstreetmap"
-      ],
-      "releasesUrl": "https://api.github.com/repos/lordnordic-debug/StradaOS/releases{/id}",
-      "updatedAt": "2026-12-19T23:28:03Z",
-      "latestReleaseDate": "2026-12-19T23:28:03Z",
-      "trendingScore": 788.0,
-      "popularityScore": 788,
+      "trendingScore": 442.0,
+      "popularityScore": 442,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -399,7 +1215,7 @@
       "description": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/opendocument-app/OpenDocument.droid",
-      "stargazersCount": 533,
+      "stargazersCount": 538,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -424,52 +1240,8 @@
       "releasesUrl": "https://api.github.com/repos/opendocument-app/OpenDocument.droid/releases{/id}",
       "updatedAt": "2026-12-19T22:44:58Z",
       "latestReleaseDate": "2026-12-19T22:44:58Z",
-      "trendingScore": 533.0,
-      "popularityScore": 533,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 190390911180047643,
-      "name": "LeanType",
-      "fullName": "LeanBitLab/LeanType",
-      "owner": {
-        "login": "LeanBitLab",
-        "avatarUrl": "https://github.com/LeanBitLab.png"
-      },
-      "description": "LeanType is an Open-source keyboard, fork of HeliBoard with additional features and customisation",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/LeanBitLab/LeanType",
-      "stargazersCount": 1304,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "ai-tools",
-        "android",
-        "aosp",
-        "customisation",
-        "free-software",
-        "gemini-api",
-        "gguf-models",
-        "groq",
-        "keyboard",
-        "kotlin",
-        "leanbitlab",
-        "leantype-theme",
-        "offline-ai",
-        "opensource",
-        "privacy",
-        "proofreading",
-        "translation"
-      ],
-      "releasesUrl": "https://api.github.com/repos/LeanBitLab/LeanType/releases{/id}",
-      "updatedAt": "2026-12-19T20:34:55Z",
-      "latestReleaseDate": "2026-12-19T20:34:55Z",
-      "trendingScore": 1304.0,
-      "popularityScore": 1304,
+      "trendingScore": 538.0,
+      "popularityScore": 538,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -487,7 +1259,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music \u266b",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "stargazersCount": 4158,
+      "stargazersCount": 4163,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -515,8 +1287,8 @@
       "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
       "updatedAt": "2026-12-19T19:57:59Z",
       "latestReleaseDate": "2026-12-19T19:57:59Z",
-      "trendingScore": 4158.0,
-      "popularityScore": 4158,
+      "trendingScore": 4163.0,
+      "popularityScore": 4163,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -534,7 +1306,7 @@
       "description": "Clean, fast, and Material-driven Android music player with powerful features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mardous/BoomingMusic",
-      "stargazersCount": 659,
+      "stargazersCount": 658,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -555,8 +1327,8 @@
       "releasesUrl": "https://api.github.com/repos/mardous/BoomingMusic/releases{/id}",
       "updatedAt": "2026-12-19T19:23:32Z",
       "latestReleaseDate": "2026-12-19T19:23:32Z",
-      "trendingScore": 659.0,
-      "popularityScore": 659,
+      "trendingScore": 658.0,
+      "popularityScore": 658,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -657,7 +1429,7 @@
       "description": "Dual-panel Android file manager & reverse engineering suite (MT Manager alternative). DEX/Smali & HEX editor, Apktool, AntiSplit, ARSC/AXML editor, Shizuku & Root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/uamo11/OpenManager",
-      "stargazersCount": 122,
+      "stargazersCount": 131,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -681,8 +1453,8 @@
       "releasesUrl": "https://api.github.com/repos/uamo11/OpenManager/releases{/id}",
       "updatedAt": "2026-12-19T15:52:04Z",
       "latestReleaseDate": "2026-12-19T15:52:04Z",
-      "trendingScore": 122.0,
-      "popularityScore": 122,
+      "trendingScore": 131.0,
+      "popularityScore": 131,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -700,7 +1472,7 @@
       "description": "Unlock the full potential of music: Stream effortlessly with one app!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gokadzev/Musify",
-      "stargazersCount": 4596,
+      "stargazersCount": 4597,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -727,8 +1499,8 @@
       "releasesUrl": "https://api.github.com/repos/gokadzev/Musify/releases{/id}",
       "updatedAt": "2026-12-19T15:30:57Z",
       "latestReleaseDate": "2026-12-19T15:30:57Z",
-      "trendingScore": 4596.0,
-      "popularityScore": 4596,
+      "trendingScore": 4597.0,
+      "popularityScore": 4597,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -781,7 +1553,7 @@
       "description": "A third-party music client based on MeloX, styled after Apple Music and featuring unique functions.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MeloX-Third/MeloX-Android",
-      "stargazersCount": 525,
+      "stargazersCount": 529,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -801,87 +1573,8 @@
       "releasesUrl": "https://api.github.com/repos/MeloX-Third/MeloX-Android/releases{/id}",
       "updatedAt": "2026-12-19T13:53:48Z",
       "latestReleaseDate": "2026-12-19T13:53:48Z",
-      "trendingScore": 525.0,
-      "popularityScore": 525,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 1058208872827688446,
-      "name": "twig",
-      "fullName": "dev2ex/twig",
-      "owner": {
-        "login": "dev2ex",
-        "avatarUrl": "https://github.com/dev2ex.png"
-      },
-      "description": "Dual-pane Android file manager: local storage, archives, FTP, SFTP, SMB, NFS, WebDAV, S3, restic and Jellyfin/Emby in one tree. Plain Kotlin, compact APK.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dev2ex/twig",
-      "stargazersCount": 256,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "archive",
-        "dual-pane",
-        "emby",
-        "file-explorer",
-        "file-manager",
-        "ftp",
-        "jellyfin",
-        "kotlin",
-        "nfs",
-        "restic",
-        "s3",
-        "sftp",
-        "smb",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/dev2ex/twig/releases{/id}",
-      "updatedAt": "2026-12-19T13:35:41Z",
-      "latestReleaseDate": "2026-12-19T13:35:41Z",
-      "trendingScore": 256.0,
-      "popularityScore": 256,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 9450275837350339,
-      "name": "lagrange-reader",
-      "fullName": "van-geaux/lagrange-reader",
-      "owner": {
-        "login": "van-geaux",
-        "avatarUrl": "https://github.com/van-geaux.png"
-      },
-      "description": "Offline-first Android reader for self-hosted book servers. EPUB, PDF, comics, audiobooks, offline downloads, and reading progress sync.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/van-geaux/lagrange-reader",
-      "stargazersCount": 170,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "audiobook",
-        "bookorbit",
-        "comic",
-        "ebook",
-        "epub",
-        "kavita",
-        "komga",
-        "pdf",
-        "reader"
-      ],
-      "releasesUrl": "https://api.github.com/repos/van-geaux/lagrange-reader/releases{/id}",
-      "updatedAt": "2026-12-19T13:26:38Z",
-      "latestReleaseDate": "2026-12-19T13:26:38Z",
-      "trendingScore": 170.0,
-      "popularityScore": 170,
+      "trendingScore": 529.0,
+      "popularityScore": 529,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -899,7 +1592,7 @@
       "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
-      "stargazersCount": 197,
+      "stargazersCount": 223,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -927,8 +1620,8 @@
       "releasesUrl": "https://api.github.com/repos/bonfiglioalessio/openLauncher/releases{/id}",
       "updatedAt": "2026-12-19T13:04:44Z",
       "latestReleaseDate": "2026-12-19T13:04:44Z",
-      "trendingScore": 197.0,
-      "popularityScore": 197,
+      "trendingScore": 223.0,
+      "popularityScore": 223,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -979,7 +1672,7 @@
       "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Yigder/Prism",
-      "stargazersCount": 1018,
+      "stargazersCount": 1032,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -999,8 +1692,8 @@
       "releasesUrl": "https://api.github.com/repos/Yigder/Prism/releases{/id}",
       "updatedAt": "2026-12-19T12:25:46Z",
       "latestReleaseDate": "2026-12-19T12:25:46Z",
-      "trendingScore": 1018.0,
-      "popularityScore": 1018,
+      "trendingScore": 1032.0,
+      "popularityScore": 1032,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1102,7 +1795,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/maxrave-dev/SimpMusic",
-      "stargazersCount": 14959,
+      "stargazersCount": 15003,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1128,8 +1821,8 @@
       "releasesUrl": "https://api.github.com/repos/maxrave-dev/SimpMusic/releases{/id}",
       "updatedAt": "2026-12-19T06:24:45Z",
       "latestReleaseDate": "2026-12-19T06:24:45Z",
-      "trendingScore": 14959.0,
-      "popularityScore": 14959,
+      "trendingScore": 15003.0,
+      "popularityScore": 15003,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1183,7 +1876,7 @@
       "description": "\u8bed\u71d5\u8f93\u5165\u6cd5-\u4e00\u6b3e\u57fa\u4e8eRime\u5b9a\u5236\u5f00\u53d1\u7684\u4e5d\u952e\u3001\u5168\u62fc\u3001\u53cc\u62fc\u3001\u624b\u5199\u3001\u706b\u661f\u6587\u7b49\u65b9\u6848\u3001\u652f\u6301\u60ac\u6d6e\u3001\u5355\u624b\u3001\u6570\u5b57\u884c\u7b49\u952e\u76d8\u6a21\u5f0f\u7684\u4e2d\u6587\u8f93\u5165\u6cd5",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gurecn/YuyanIme-android",
-      "stargazersCount": 3853,
+      "stargazersCount": 3852,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1196,8 +1889,8 @@
       "releasesUrl": "https://api.github.com/repos/gurecn/YuyanIme-android/releases{/id}",
       "updatedAt": "2026-12-19T05:17:50Z",
       "latestReleaseDate": "2026-12-19T05:17:50Z",
-      "trendingScore": 3853.0,
-      "popularityScore": 3853,
+      "trendingScore": 3852.0,
+      "popularityScore": 3852,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1215,7 +1908,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/yashoncode/meetube",
-      "stargazersCount": 696,
+      "stargazersCount": 726,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1243,8 +1936,8 @@
       "releasesUrl": "https://api.github.com/repos/yashoncode/meetube/releases{/id}",
       "updatedAt": "2026-12-18T21:21:14Z",
       "latestReleaseDate": "2026-12-18T21:21:14Z",
-      "trendingScore": 696.0,
-      "popularityScore": 696,
+      "trendingScore": 726.0,
+      "popularityScore": 726,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1291,7 +1984,7 @@
       "description": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/eddyizm/tempus",
-      "stargazersCount": 1499,
+      "stargazersCount": 1501,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1313,8 +2006,8 @@
       "releasesUrl": "https://api.github.com/repos/eddyizm/tempus/releases{/id}",
       "updatedAt": "2026-12-18T20:16:08Z",
       "latestReleaseDate": "2026-12-18T20:16:08Z",
-      "trendingScore": 1499.0,
-      "popularityScore": 1499,
+      "trendingScore": 1501.0,
+      "popularityScore": 1501,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1362,7 +2055,7 @@
       "description": "A full-featured open-source Android launcher in 0.7 MB. No libraries, no ads, no internet permission.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/krishnanunnir/vulcan-launcher",
-      "stargazersCount": 165,
+      "stargazersCount": 167,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1385,8 +2078,8 @@
       "releasesUrl": "https://api.github.com/repos/krishnanunnir/vulcan-launcher/releases{/id}",
       "updatedAt": "2026-12-18T15:33:12Z",
       "latestReleaseDate": "2026-12-18T15:33:12Z",
-      "trendingScore": 165.0,
-      "popularityScore": 165,
+      "trendingScore": 167.0,
+      "popularityScore": 167,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1404,7 +2097,7 @@
       "description": "Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever. ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rawnaldclark/Stash",
-      "stargazersCount": 1972,
+      "stargazersCount": 1975,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1430,8 +2123,8 @@
       "releasesUrl": "https://api.github.com/repos/rawnaldclark/Stash/releases{/id}",
       "updatedAt": "2026-12-18T14:55:06Z",
       "latestReleaseDate": "2026-12-18T14:55:06Z",
-      "trendingScore": 1972.0,
-      "popularityScore": 1972,
+      "trendingScore": 1975.0,
+      "popularityScore": 1975,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1449,7 +2142,7 @@
       "description": "Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wingedpanther/cleanmytv",
-      "stargazersCount": 1039,
+      "stargazersCount": 1050,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1469,45 +2162,8 @@
       "releasesUrl": "https://api.github.com/repos/wingedpanther/cleanmytv/releases{/id}",
       "updatedAt": "2026-12-18T13:39:32Z",
       "latestReleaseDate": "2026-12-18T13:39:32Z",
-      "trendingScore": 1039.0,
-      "popularityScore": 1039,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 212471184635541210,
-      "name": "davx5-ose",
-      "fullName": "bitfireAT/davx5-ose",
-      "owner": {
-        "login": "bitfireAT",
-        "avatarUrl": "https://github.com/bitfireAT.png"
-      },
-      "description": "DAVx\u2075 is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) with it.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/bitfireAT/davx5-ose",
-      "stargazersCount": 3116,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "caldav",
-        "calendars",
-        "carddav",
-        "contacts",
-        "hilt-android",
-        "privacy",
-        "sync",
-        "tasks",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases{/id}",
-      "updatedAt": "2026-12-18T12:58:07Z",
-      "latestReleaseDate": "2026-12-18T12:58:07Z",
-      "trendingScore": 3116.0,
-      "popularityScore": 3116,
+      "trendingScore": 1050.0,
+      "popularityScore": 1050,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1608,50 +2264,6 @@
       "downloadCount": 0
     },
     {
-      "id": 2275854938161901052,
-      "name": "NeriPlayer",
-      "fullName": "cwuom/NeriPlayer",
-      "owner": {
-        "login": "cwuom",
-        "avatarUrl": "https://github.com/cwuom.png"
-      },
-      "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / \u2728 \u4e00\u4e2a\u628a\u591a\u6e90\u5728\u7ebf\u64ad\u653e\u3001\u672c\u5730\u7ba1\u7406\u3001\u6b4c\u8bcd\u4f53\u9a8c\u548c\u81ea\u5efa\u540c\u6b65\u505a\u8fdb\u539f\u751f Android \u7684\u97f3\u9891\u64ad\u653e\u5668 \ud83c\udfb5",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/cwuom/NeriPlayer",
-      "stargazersCount": 5045,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "equalizer",
-        "exoplayer",
-        "glsl",
-        "jetpack-compose",
-        "karaoke-lyrics",
-        "listen-together",
-        "media3",
-        "music",
-        "native-apps",
-        "player",
-        "privacy-focused",
-        "self-hosted",
-        "shaders",
-        "usb-exclusive",
-        "webdav",
-        "websocket"
-      ],
-      "releasesUrl": "https://api.github.com/repos/cwuom/NeriPlayer/releases{/id}",
-      "updatedAt": "2026-12-18T10:34:58Z",
-      "latestReleaseDate": "2026-12-18T10:34:58Z",
-      "trendingScore": 5045.0,
-      "popularityScore": 5045,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 3018002118436718122,
       "name": "jtxBoard",
       "fullName": "TechbeeAT/jtxBoard",
@@ -1703,7 +2315,7 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/2dust/v2rayNG",
-      "stargazersCount": 68087,
+      "stargazersCount": 68150,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1723,8 +2335,8 @@
       "releasesUrl": "https://api.github.com/repos/2dust/v2rayNG/releases{/id}",
       "updatedAt": "2026-12-18T09:19:20Z",
       "latestReleaseDate": "2026-12-18T09:19:20Z",
-      "trendingScore": 68087.0,
-      "popularityScore": 68087,
+      "trendingScore": 68150.0,
+      "popularityScore": 68150,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1822,44 +2434,6 @@
       "downloadCount": 0
     },
     {
-      "id": 8079024720021636190,
-      "name": "IReader",
-      "fullName": "IReaderorg/IReader",
-      "owner": {
-        "login": "IReaderorg",
-        "avatarUrl": "https://github.com/IReaderorg.png"
-      },
-      "description": "Free and open source novel reader for Android and Desktop.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/IReaderorg/IReader",
-      "stargazersCount": 1015,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "compose",
-        "hacktoberfest",
-        "ireader",
-        "kotlin",
-        "light-novels",
-        "novel",
-        "novel-reader",
-        "reader",
-        "webnovel",
-        "webnovels"
-      ],
-      "releasesUrl": "https://api.github.com/repos/IReaderorg/IReader/releases{/id}",
-      "updatedAt": "2026-12-18T06:01:18Z",
-      "latestReleaseDate": "2026-12-18T06:01:18Z",
-      "trendingScore": 1015.0,
-      "popularityScore": 1015,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 7746874924509633173,
       "name": "Metrolist",
       "fullName": "MetrolistGroup/Metrolist",
@@ -1870,7 +2444,7 @@
       "description": "Material Design YouTube Music client for Android, iOS and desktop",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
-      "stargazersCount": 16426,
+      "stargazersCount": 16462,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1890,54 +2464,8 @@
       "releasesUrl": "https://api.github.com/repos/MetrolistGroup/Metrolist/releases{/id}",
       "updatedAt": "2026-12-18T02:03:20Z",
       "latestReleaseDate": "2026-12-18T02:03:20Z",
-      "trendingScore": 16426.0,
-      "popularityScore": 16426,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 1189183163965101792,
-      "name": "litedash",
-      "fullName": "IrvingGuerra/litedash",
-      "owner": {
-        "login": "IrvingGuerra",
-        "avatarUrl": "https://github.com/IrvingGuerra.png"
-      },
-      "description": "Launcher para pantallas Android de auto: 2.4 MB con navegaci\u00f3n sin conexi\u00f3n (43 pa\u00edses), esc\u00e1ner OBD2, presi\u00f3n de llantas (TPMS), radio FM de f\u00e1brica, Dise\u00f1os con vidrio l\u00edquido y app de celular \u00b7 Android 6+ \u00b7 Lightweight car launcher for Android head units with offline navigation, OBD2, TPMS, FM radio and glass designs",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/IrvingGuerra/litedash",
-      "stargazersCount": 239,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-head-unit",
-        "android-launcher",
-        "car-launcher",
-        "car-radio",
-        "car-stereo",
-        "carplay",
-        "elm327",
-        "fm-radio",
-        "head-unit",
-        "jetpack-compose",
-        "kotlin",
-        "launcher",
-        "obd2",
-        "obd2-scanner",
-        "offline-maps",
-        "open-source",
-        "tire-pressure",
-        "tpms"
-      ],
-      "releasesUrl": "https://api.github.com/repos/IrvingGuerra/litedash/releases{/id}",
-      "updatedAt": "2026-12-18T00:51:28Z",
-      "latestReleaseDate": "2026-12-18T00:51:28Z",
-      "trendingScore": 239.0,
-      "popularityScore": 239,
+      "trendingScore": 16462.0,
+      "popularityScore": 16462,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1955,7 +2483,7 @@
       "description": "The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/man15h/tellyscope",
-      "stargazersCount": 2843,
+      "stargazersCount": 2859,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1967,8 +2495,8 @@
       "releasesUrl": "https://api.github.com/repos/man15h/tellyscope/releases{/id}",
       "updatedAt": "2026-12-17T22:28:57Z",
       "latestReleaseDate": "2026-12-17T22:28:57Z",
-      "trendingScore": 2843.0,
-      "popularityScore": 2843,
+      "trendingScore": 2859.0,
+      "popularityScore": 2859,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1986,7 +2514,7 @@
       "description": "Customizable, privacy\u2011first, open-source clock app inspired by AOSP DeskClock",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BlackyHawky/Clock",
-      "stargazersCount": 1261,
+      "stargazersCount": 1264,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2014,49 +2542,8 @@
       "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
       "updatedAt": "2026-12-17T21:12:30Z",
       "latestReleaseDate": "2026-12-17T21:12:30Z",
-      "trendingScore": 1261.0,
-      "popularityScore": 1261,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 639901410663622020,
-      "name": "KeepADB",
-      "fullName": "m00sfett/KeepADB",
-      "owner": {
-        "login": "m00sfett",
-        "avatarUrl": "https://github.com/m00sfett.png"
-      },
-      "description": "KeepADB \u2013 Keep Android Wireless Debugging (Wifi-ADB) alive in trusted WLAN: TLS-encrypted with webhook endpoint sync, or an unencrypted fixed port. No root, no PC/USB needed.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/m00sfett/KeepADB",
-      "stargazersCount": 35,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "adb",
-        "android",
-        "android-development",
-        "f-droid",
-        "foss",
-        "homelab",
-        "no-root",
-        "open-source",
-        "quick-settings",
-        "tailscale",
-        "tasker",
-        "webhook",
-        "wifi-adb",
-        "wireless-debugging"
-      ],
-      "releasesUrl": "https://api.github.com/repos/m00sfett/KeepADB/releases{/id}",
-      "updatedAt": "2026-12-17T20:30:16Z",
-      "latestReleaseDate": "2026-12-17T20:30:16Z",
-      "trendingScore": 35.0,
-      "popularityScore": 35,
+      "trendingScore": 1264.0,
+      "popularityScore": 1264,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2074,7 +2561,7 @@
       "description": "Explore apps published on GitHub, view release details, and install APKs instantly \u2014 all in one place. Developed using pure Kotlin, optimized for modern Android devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/samyak2403/RepoStore",
-      "stargazersCount": 1455,
+      "stargazersCount": 1457,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2093,8 +2580,8 @@
       "releasesUrl": "https://api.github.com/repos/samyak2403/RepoStore/releases{/id}",
       "updatedAt": "2026-12-17T17:58:30Z",
       "latestReleaseDate": "2026-12-17T17:58:30Z",
-      "trendingScore": 1455.0,
-      "popularityScore": 1455,
+      "trendingScore": 1457.0,
+      "popularityScore": 1457,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2112,7 +2599,7 @@
       "description": "Cobalt: An offline-first, modern save-for-later app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hanan-bhatti/cobalt",
-      "stargazersCount": 45,
+      "stargazersCount": 46,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2133,8 +2620,8 @@
       "releasesUrl": "https://api.github.com/repos/hanan-bhatti/cobalt/releases{/id}",
       "updatedAt": "2026-12-17T17:57:52Z",
       "latestReleaseDate": "2026-12-17T17:57:52Z",
-      "trendingScore": 45.0,
-      "popularityScore": 45,
+      "trendingScore": 46.0,
+      "popularityScore": 46,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2152,7 +2639,7 @@
       "description": "An Android app to remap the buttons on your devices",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/keymapperorg/KeyMapper",
-      "stargazersCount": 2951,
+      "stargazersCount": 2953,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2176,8 +2663,8 @@
       "releasesUrl": "https://api.github.com/repos/keymapperorg/KeyMapper/releases{/id}",
       "updatedAt": "2026-12-17T17:49:42Z",
       "latestReleaseDate": "2026-12-17T17:49:42Z",
-      "trendingScore": 2951.0,
-      "popularityScore": 2951,
+      "trendingScore": 2953.0,
+      "popularityScore": 2953,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2234,7 +2721,7 @@
       "description": "Browse media content with your own rules on Android TV",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/yuliskov/SmartTube",
-      "stargazersCount": 37382,
+      "stargazersCount": 37420,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2249,8 +2736,8 @@
       "releasesUrl": "https://api.github.com/repos/yuliskov/SmartTube/releases{/id}",
       "updatedAt": "2026-12-17T17:06:25Z",
       "latestReleaseDate": "2026-12-17T17:06:25Z",
-      "trendingScore": 37382.0,
-      "popularityScore": 37382,
+      "trendingScore": 37420.0,
+      "popularityScore": 37420,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2268,7 +2755,7 @@
       "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. No internet, root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VD171/VD-Google",
-      "stargazersCount": 180,
+      "stargazersCount": 181,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2296,8 +2783,8 @@
       "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
       "updatedAt": "2026-12-17T12:42:50Z",
       "latestReleaseDate": "2026-12-17T12:42:50Z",
-      "trendingScore": 180.0,
-      "popularityScore": 180,
+      "trendingScore": 181.0,
+      "popularityScore": 181,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2315,7 +2802,7 @@
       "description": " Monica Pass\uff0cPassword Management, 2FA Generator",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Monica-Pass/Monica",
-      "stargazersCount": 1535,
+      "stargazersCount": 1543,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2334,48 +2821,8 @@
       "releasesUrl": "https://api.github.com/repos/Monica-Pass/Monica/releases{/id}",
       "updatedAt": "2026-12-17T11:10:41Z",
       "latestReleaseDate": "2026-12-17T11:10:41Z",
-      "trendingScore": 1535.0,
-      "popularityScore": 1535,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 6727493932531674123,
-      "name": "FTS-Files",
-      "fullName": "EltanceX/FTS-Files",
-      "owner": {
-        "login": "EltanceX",
-        "avatarUrl": "https://github.com/EltanceX.png"
-      },
-      "description": "\u4e00\u4e2a\u9762\u5411\u5f00\u53d1\u8005\u7684\u3001\u4e3aAndroid Pad\u8bbe\u8ba1\u7684Windows11 Fluent 2\u98ce\u683c\u6587\u4ef6\u7ba1\u7406\u5668\uff0c\u652f\u6301\u952e\u9f20\u64cd\u4f5c \u7f51\u7edc\u9a71\u52a8\u5668 \u4e0e \u7ec8\u7aef\u4eff\u771f\uff0c\u57fa\u4e8eJetpack Compose\u3001C++20 NDK\u6784\u5efa\u3002",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/EltanceX/FTS-Files",
-      "stargazersCount": 14,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "cpp20",
-        "file-manager",
-        "fluent2",
-        "jetpack-compose",
-        "kernelsu",
-        "kotlin",
-        "root",
-        "sftp",
-        "shizuku",
-        "smb",
-        "tablet",
-        "terminal"
-      ],
-      "releasesUrl": "https://api.github.com/repos/EltanceX/FTS-Files/releases{/id}",
-      "updatedAt": "2026-12-17T10:54:43Z",
-      "latestReleaseDate": "2026-12-17T10:54:43Z",
-      "trendingScore": 14.0,
-      "popularityScore": 14,
+      "trendingScore": 1543.0,
+      "popularityScore": 1543,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2438,7 +2885,7 @@
       "description": "Unofficial APK download helper for Morphe Manager. Vibe-coded with AI assistance, then reviewed and tested. APKMirror, APKPure, Uptodown, F-Droid and Aptoide fallbacks",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GeneralZyonix/morphe-download-helper",
-      "stargazersCount": 465,
+      "stargazersCount": 466,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2455,8 +2902,8 @@
       "releasesUrl": "https://api.github.com/repos/GeneralZyonix/morphe-download-helper/releases{/id}",
       "updatedAt": "2026-12-17T08:56:13Z",
       "latestReleaseDate": "2026-12-17T08:56:13Z",
-      "trendingScore": 465.0,
-      "popularityScore": 465,
+      "trendingScore": 466.0,
+      "popularityScore": 466,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2507,80 +2954,6 @@
       "downloadCount": 0
     },
     {
-      "id": 7459707821324069644,
-      "name": "Jiumi",
-      "fullName": "ybblab/Jiumi",
-      "owner": {
-        "login": "ybblab",
-        "avatarUrl": "https://github.com/ybblab.png"
-      },
-      "description": "\u63ea\u54aa Jiumi\uff1a\u5f00\u6e90\u5b89\u5353\u5e94\u7528\u884c\u4e3a\u76d1\u6d4b\u4e0e\u7ba1\u7406 App\uff0c\u67e5\u770b\u6743\u9650\u8bbf\u95ee\u548c\u7f51\u7edc\u6d3b\u52a8\u3002Android app activity & privacy monitor. No root required.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ybblab/Jiumi",
-      "stargazersCount": 3301,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "app-management",
-        "app-monitoring",
-        "appops",
-        "kotlin",
-        "network-monitoring",
-        "privacy",
-        "shizuku",
-        "wireless-debugging"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ybblab/Jiumi/releases{/id}",
-      "updatedAt": "2026-12-17T05:01:11Z",
-      "latestReleaseDate": "2026-12-17T05:01:11Z",
-      "trendingScore": 3301.0,
-      "popularityScore": 3301,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 769477018712284006,
-      "name": "Opusetta",
-      "fullName": "ShintoKosei/Opusetta",
-      "owner": {
-        "login": "ShintoKosei",
-        "avatarUrl": "https://github.com/ShintoKosei.png"
-      },
-      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ShintoKosei/Opusetta",
-      "stargazersCount": 1097,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "claude",
-        "jetpack-compose",
-        "kotlin",
-        "libxposed",
-        "lsposed",
-        "miuix",
-        "privacy",
-        "region-spoofing",
-        "xposed"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ShintoKosei/Opusetta/releases{/id}",
-      "updatedAt": "2026-12-17T04:07:17Z",
-      "latestReleaseDate": "2026-12-17T04:07:17Z",
-      "trendingScore": 1097.0,
-      "popularityScore": 1097,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 2157547847513680055,
       "name": "PixelBoard",
       "fullName": "Akshayykadam/PixelBoard",
@@ -2591,7 +2964,7 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Akshayykadam/PixelBoard",
-      "stargazersCount": 2203,
+      "stargazersCount": 2210,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2616,8 +2989,8 @@
       "releasesUrl": "https://api.github.com/repos/Akshayykadam/PixelBoard/releases{/id}",
       "updatedAt": "2026-12-17T03:18:40Z",
       "latestReleaseDate": "2026-12-17T03:18:40Z",
-      "trendingScore": 2203.0,
-      "popularityScore": 2203,
+      "trendingScore": 2210.0,
+      "popularityScore": 2210,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2676,7 +3049,7 @@
       "description": "A privacy-conscious Android keyboard made for your thumbs",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dessalines/thumb-key",
-      "stargazersCount": 1612,
+      "stargazersCount": 1614,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2688,8 +3061,8 @@
       "releasesUrl": "https://api.github.com/repos/dessalines/thumb-key/releases{/id}",
       "updatedAt": "2026-12-16T19:02:44Z",
       "latestReleaseDate": "2026-12-16T19:02:44Z",
-      "trendingScore": 1612.0,
-      "popularityScore": 1612,
+      "trendingScore": 1614.0,
+      "popularityScore": 1614,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2779,7 +3152,7 @@
       "description": "Pixiv\u7b2c\u4e09\u65b9Android\u5ba2\u6237\u7aef",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft",
-      "stargazersCount": 8690,
+      "stargazersCount": 8693,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2791,8 +3164,8 @@
       "releasesUrl": "https://api.github.com/repos/CeuiLiSA/Pixiv-Shaft/releases{/id}",
       "updatedAt": "2026-12-16T06:44:26Z",
       "latestReleaseDate": "2026-12-16T06:44:26Z",
-      "trendingScore": 8690.0,
-      "popularityScore": 8690,
+      "trendingScore": 8693.0,
+      "popularityScore": 8693,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2857,7 +3230,7 @@
       "description": "Easy to use OpenStreetMap editor for Android and iOS",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/streetcomplete/StreetComplete",
-      "stargazersCount": 5204,
+      "stargazersCount": 5205,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2873,8 +3246,8 @@
       "releasesUrl": "https://api.github.com/repos/streetcomplete/StreetComplete/releases{/id}",
       "updatedAt": "2026-12-16T02:13:21Z",
       "latestReleaseDate": "2026-12-16T02:13:21Z",
-      "trendingScore": 5204.0,
-      "popularityScore": 5204,
+      "trendingScore": 5205.0,
+      "popularityScore": 5205,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2955,7 +3328,7 @@
       "description": "tML Pocket Launcher \u2014 Android tModLoader launcher with touch controls, Steam/GOG resources, mod management and a customizable UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FireworkSky/tML-Pocket-Launcher",
-      "stargazersCount": 228,
+      "stargazersCount": 237,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2968,8 +3341,8 @@
       "releasesUrl": "https://api.github.com/repos/FireworkSky/tML-Pocket-Launcher/releases{/id}",
       "updatedAt": "2026-12-15T15:23:15Z",
       "latestReleaseDate": "2026-12-15T15:23:15Z",
-      "trendingScore": 228.0,
-      "popularityScore": 228,
+      "trendingScore": 237.0,
+      "popularityScore": 237,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2987,7 +3360,7 @@
       "description": "An open-source auto clicker on images for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Nain57/Smart-AutoClicker",
-      "stargazersCount": 3880,
+      "stargazersCount": 3883,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3000,55 +3373,8 @@
       "releasesUrl": "https://api.github.com/repos/Nain57/Smart-AutoClicker/releases{/id}",
       "updatedAt": "2026-12-15T15:04:57Z",
       "latestReleaseDate": "2026-12-15T15:04:57Z",
-      "trendingScore": 3880.0,
-      "popularityScore": 3880,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 5299439436735305341,
-      "name": "buddy-android",
-      "fullName": "ghorbelhamdi/buddy-android",
-      "owner": {
-        "login": "ghorbelhamdi",
-        "avatarUrl": "https://github.com/ghorbelhamdi.png"
-      },
-      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you \u2014 read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ghorbelhamdi/buddy-android",
-      "stargazersCount": 569,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "ai-assistant",
-        "android",
-        "android-app",
-        "android-automation",
-        "antigravity",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "gemini",
-        "grok",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "no-root",
-        "opencode",
-        "phone-automation"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ghorbelhamdi/buddy-android/releases{/id}",
-      "updatedAt": "2026-12-15T12:21:39Z",
-      "latestReleaseDate": "2026-12-15T12:21:39Z",
-      "trendingScore": 569.0,
-      "popularityScore": 569,
+      "trendingScore": 3883.0,
+      "popularityScore": 3883,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3066,7 +3392,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Mahmud0808/TeleDrive",
-      "stargazersCount": 1139,
+      "stargazersCount": 1235,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3087,8 +3413,8 @@
       "releasesUrl": "https://api.github.com/repos/Mahmud0808/TeleDrive/releases{/id}",
       "updatedAt": "2026-12-15T07:03:20Z",
       "latestReleaseDate": "2026-12-15T07:03:20Z",
-      "trendingScore": 1139.0,
-      "popularityScore": 1139,
+      "trendingScore": 1235.0,
+      "popularityScore": 1235,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3106,7 +3432,7 @@
       "description": "Ultra-efficient, battery-friendly Matrix digital rain live wallpaper for Android (FOSS, 0% standby CPU)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kushchou/matrixrain",
-      "stargazersCount": 22,
+      "stargazersCount": 23,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3122,87 +3448,8 @@
       "releasesUrl": "https://api.github.com/repos/kushchou/matrixrain/releases{/id}",
       "updatedAt": "2026-12-15T06:30:46Z",
       "latestReleaseDate": "2026-12-15T06:30:46Z",
-      "trendingScore": 22.0,
-      "popularityScore": 22,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 7526877133078606511,
-      "name": "vivi-music",
-      "fullName": "vivizzz007/vivi-music",
-      "owner": {
-        "login": "vivizzz007",
-        "avatarUrl": "https://github.com/vivizzz007.png"
-      },
-      "description": "Vivi-Music is an expressive Material 3\u2013based YouTube Music client for Android.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/vivizzz007/vivi-music",
-      "stargazersCount": 4434,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "download",
-        "material-3-expressive",
-        "music",
-        "music-client",
-        "ytmusic"
-      ],
-      "releasesUrl": "https://api.github.com/repos/vivizzz007/vivi-music/releases{/id}",
-      "updatedAt": "2026-12-15T05:02:11Z",
-      "latestReleaseDate": "2026-12-15T05:02:11Z",
-      "trendingScore": 4434.0,
-      "popularityScore": 4434,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 5350725083503113645,
-      "name": "Hoshi-Reader-Android",
-      "fullName": "HuangAntimony/Hoshi-Reader-Android",
-      "owner": {
-        "login": "HuangAntimony",
-        "avatarUrl": "https://github.com/HuangAntimony.png"
-      },
-      "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android",
-      "stargazersCount": 554,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anki",
-        "audiobook",
-        "chinese",
-        "dictionary",
-        "ebook-reader",
-        "eink",
-        "english",
-        "epub",
-        "epub-reader",
-        "japanese",
-        "japanese-learning",
-        "korean",
-        "lightnovel",
-        "novel",
-        "reader",
-        "tts",
-        "yomitan"
-      ],
-      "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
-      "updatedAt": "2026-12-15T02:14:07Z",
-      "latestReleaseDate": "2026-12-15T02:14:07Z",
-      "trendingScore": 554.0,
-      "popularityScore": 554,
+      "trendingScore": 23.0,
+      "popularityScore": 23,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3220,7 +3467,7 @@
       "description": "A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wasi-master/wmkeyboard",
-      "stargazersCount": 1348,
+      "stargazersCount": 1354,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3237,8 +3484,8 @@
       "releasesUrl": "https://api.github.com/repos/wasi-master/wmkeyboard/releases{/id}",
       "updatedAt": "2026-12-15T00:22:10Z",
       "latestReleaseDate": "2026-12-15T00:22:10Z",
-      "trendingScore": 1348.0,
-      "popularityScore": 1348,
+      "trendingScore": 1354.0,
+      "popularityScore": 1354,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3334,7 +3581,7 @@
       "description": "Thunderbird for Android \u2013 Open Source Email App for Android (fka K-9 Mail)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thunderbird/thunderbird-android",
-      "stargazersCount": 14426,
+      "stargazersCount": 14429,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3346,8 +3593,8 @@
       "releasesUrl": "https://api.github.com/repos/thunderbird/thunderbird-android/releases{/id}",
       "updatedAt": "2026-12-14T16:41:15Z",
       "latestReleaseDate": "2026-12-14T16:41:15Z",
-      "trendingScore": 14426.0,
-      "popularityScore": 14426,
+      "trendingScore": 14429.0,
+      "popularityScore": 14429,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3365,7 +3612,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1469,
+      "stargazersCount": 1470,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3378,82 +3625,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1469.0,
-      "popularityScore": 1469,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 4430521892992184993,
-      "name": "Anki-Android",
-      "fullName": "ankidroid/Anki-Android",
-      "owner": {
-        "login": "ankidroid",
-        "avatarUrl": "https://github.com/ankidroid.png"
-      },
-      "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ankidroid/Anki-Android",
-      "stargazersCount": 12506,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anki",
-        "ankidroid",
-        "education",
-        "flashcards",
-        "kotlin",
-        "learning",
-        "srs"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ankidroid/Anki-Android/releases{/id}",
-      "updatedAt": "2026-12-14T05:33:07Z",
-      "latestReleaseDate": "2026-12-14T05:33:07Z",
-      "trendingScore": 12506.0,
-      "popularityScore": 12506,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 8759285173864426956,
-      "name": "ytdlnis",
-      "fullName": "deniscerri/ytdlnis",
-      "owner": {
-        "login": "deniscerri",
-        "avatarUrl": "https://github.com/deniscerri.png"
-      },
-      "description": "Full-featured audio/video downloader for Android using yt-dlp",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/deniscerri/ytdlnis",
-      "stargazersCount": 11689,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "audio",
-        "downloader",
-        "kotlin",
-        "material-design",
-        "mp3",
-        "video",
-        "youtube",
-        "youtube-dl",
-        "youtube-downloader",
-        "yt-dlp",
-        "yt-dlp-gui"
-      ],
-      "releasesUrl": "https://api.github.com/repos/deniscerri/ytdlnis/releases{/id}",
-      "updatedAt": "2026-12-14T02:13:05Z",
-      "latestReleaseDate": "2026-12-14T02:13:05Z",
-      "trendingScore": 11689.0,
-      "popularityScore": 11689,
+      "trendingScore": 1470.0,
+      "popularityScore": 1470,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3471,7 +3644,7 @@
       "description": "\u8f7b\u5c0f\u8bf4\u6587\u5e93 (Wenku8.com) \u5b89\u5353\u7248\u7b2c\u4e09\u65b9\u516c\u76caApp\uff0c\u59cb\u4e8e2014\u5e74\u7684\u521d\u7248Material Design\u98ce\u683c\u3001\u975e\u76c8\u5229\u3001Play Store\u4e0a\u5b89\u88c5\u5305\u6700\u5c0f\u7684\u8f7b\u5c0f\u8bf4\u9605\u8bfb\u5668 (light novel reader)\u3002\u76ee\u524d\u7f51\u7ad9\u7684API\u7531\u4e8e\u88ab\u5927\u91cf\u6ee5\u7528\uff0c\u5df2\u66f4\u65b0\u6210\u6211\u81ea\u5df1\u67b6\u7684 Cloudflare Worker API \u4e2d\u7ee7\u8282\u70b9\uff0c\u4e0d\u7136\u7684\u8bdd\u7f51\u7ad9\u5173\u95edAPI\u5c31\u5168\u519b\u8986\u6ca1\u4e86\u3002",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MewX/light-novel-library_Wenku8_Android",
-      "stargazersCount": 4090,
+      "stargazersCount": 4098,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3494,8 +3667,8 @@
       "releasesUrl": "https://api.github.com/repos/MewX/light-novel-library_Wenku8_Android/releases{/id}",
       "updatedAt": "2026-12-13T11:59:50Z",
       "latestReleaseDate": "2026-12-13T11:59:50Z",
-      "trendingScore": 4090.0,
-      "popularityScore": 4090,
+      "trendingScore": 4098.0,
+      "popularityScore": 4098,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3513,7 +3686,7 @@
       "description": "Multiplatform music player.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ymusic-io/YMusicV4",
-      "stargazersCount": 431,
+      "stargazersCount": 437,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3525,8 +3698,8 @@
       "releasesUrl": "https://api.github.com/repos/ymusic-io/YMusicV4/releases{/id}",
       "updatedAt": "2026-12-13T00:18:08Z",
       "latestReleaseDate": "2026-12-13T00:18:08Z",
-      "trendingScore": 431.0,
-      "popularityScore": 431,
+      "trendingScore": 437.0,
+      "popularityScore": 437,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3544,7 +3717,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aleixrodriala/newtube",
-      "stargazersCount": 1267,
+      "stargazersCount": 1281,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3572,8 +3745,8 @@
       "releasesUrl": "https://api.github.com/repos/aleixrodriala/newtube/releases{/id}",
       "updatedAt": "2026-12-12T20:08:43Z",
       "latestReleaseDate": "2026-12-12T20:08:43Z",
-      "trendingScore": 1267.0,
-      "popularityScore": 1267,
+      "trendingScore": 1281.0,
+      "popularityScore": 1281,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3591,7 +3764,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1039,
+      "stargazersCount": 1041,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3608,8 +3781,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-12T18:25:42Z",
       "latestReleaseDate": "2026-12-12T18:25:42Z",
-      "trendingScore": 1039.0,
-      "popularityScore": 1039,
+      "trendingScore": 1041.0,
+      "popularityScore": 1041,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3627,7 +3800,7 @@
       "description": "Pixel Music is an open-source Android music player. Stream YouTube Music & Telegram, play Hi-Res lossless FLAC, with synced lyrics & 10-band EQ.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ianshulyadav/PixelMusic",
-      "stargazersCount": 550,
+      "stargazersCount": 553,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3644,8 +3817,8 @@
       "releasesUrl": "https://api.github.com/repos/ianshulyadav/PixelMusic/releases{/id}",
       "updatedAt": "2026-12-12T14:30:23Z",
       "latestReleaseDate": "2026-12-12T14:30:23Z",
-      "trendingScore": 550.0,
-      "popularityScore": 550,
+      "trendingScore": 553.0,
+      "popularityScore": 553,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3663,7 +3836,7 @@
       "description": "Turn a rooted Android phone into a USB drive, CD-ROM, network adapter and keyboard at once, all from one app.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ravindu644/USB-Arsenal",
-      "stargazersCount": 114,
+      "stargazersCount": 116,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3689,8 +3862,8 @@
       "releasesUrl": "https://api.github.com/repos/ravindu644/USB-Arsenal/releases{/id}",
       "updatedAt": "2026-12-12T14:10:54Z",
       "latestReleaseDate": "2026-12-12T14:10:54Z",
-      "trendingScore": 114.0,
-      "popularityScore": 114,
+      "trendingScore": 116.0,
+      "popularityScore": 116,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3708,7 +3881,7 @@
       "description": "A Kernel based root solution for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tiann/KernelSU",
-      "stargazersCount": 22331,
+      "stargazersCount": 22384,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3721,8 +3894,8 @@
       "releasesUrl": "https://api.github.com/repos/tiann/KernelSU/releases{/id}",
       "updatedAt": "2026-12-12T11:05:56Z",
       "latestReleaseDate": "2026-12-12T11:05:56Z",
-      "trendingScore": 22331.0,
-      "popularityScore": 22331,
+      "trendingScore": 22384.0,
+      "popularityScore": 22384,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3740,7 +3913,7 @@
       "description": "Android file manager for convenience, power, versatility and sharing",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/uukjtisa/filet",
-      "stargazersCount": 52,
+      "stargazersCount": 53,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3758,111 +3931,8 @@
       "releasesUrl": "https://api.github.com/repos/uukjtisa/filet/releases{/id}",
       "updatedAt": "2026-12-11T15:48:50Z",
       "latestReleaseDate": "2026-12-11T15:48:50Z",
-      "trendingScore": 52.0,
-      "popularityScore": 52,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 954855529832571471,
-      "name": "Kvaesitso",
-      "fullName": "MM2-0/Kvaesitso",
-      "owner": {
-        "login": "MM2-0",
-        "avatarUrl": "https://github.com/MM2-0.png"
-      },
-      "description": "A search-focused Android launcher",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/MM2-0/Kvaesitso",
-      "stargazersCount": 5536,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "jetpack-compose",
-        "kotlin",
-        "launcher"
-      ],
-      "releasesUrl": "https://api.github.com/repos/MM2-0/Kvaesitso/releases{/id}",
-      "updatedAt": "2026-12-10T21:03:51Z",
-      "latestReleaseDate": "2026-12-10T21:03:51Z",
-      "trendingScore": 5536.0,
-      "popularityScore": 5536,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 3119627772718261174,
-      "name": "KArchiver",
-      "fullName": "sysrv64/KArchiver",
-      "owner": {
-        "login": "sysrv64",
-        "avatarUrl": "https://github.com/sysrv64.png"
-      },
-      "description": "KArchiver - Android file manager and archiver built with Kotlin / Rust and Material 3 Expressive",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/sysrv64/KArchiver",
-      "stargazersCount": 43,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "file-manager",
-        "kotlin-android",
-        "rust",
-        "rust-crate"
-      ],
-      "releasesUrl": "https://api.github.com/repos/sysrv64/KArchiver/releases{/id}",
-      "updatedAt": "2026-12-10T14:26:20Z",
-      "latestReleaseDate": "2026-12-10T14:26:20Z",
-      "trendingScore": 43.0,
-      "popularityScore": 43,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 422900844963796631,
-      "name": "episteme",
-      "fullName": "Aryan-Raj3112/episteme",
-      "owner": {
-        "login": "Aryan-Raj3112",
-        "avatarUrl": "https://github.com/Aryan-Raj3112.png"
-      },
-      "description": "A multi-platform document and e-book reader.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Aryan-Raj3112/episteme",
-      "stargazersCount": 1649,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "ebook",
-        "epub",
-        "foss",
-        "ios",
-        "jetpack-compose",
-        "kotlin",
-        "linux",
-        "macos",
-        "opensource",
-        "pdf",
-        "reader",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Aryan-Raj3112/episteme/releases{/id}",
-      "updatedAt": "2026-12-10T10:39:10Z",
-      "latestReleaseDate": "2026-12-10T10:39:10Z",
-      "trendingScore": 1649.0,
-      "popularityScore": 1649,
+      "trendingScore": 53.0,
+      "popularityScore": 53,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3880,7 +3950,7 @@
       "description": "Yet another independent fork of kabouzeid/Phonograph -- a  revived classic material designed music player for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chr56/Phonograph_Plus",
-      "stargazersCount": 754,
+      "stargazersCount": 755,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3894,8 +3964,8 @@
       "releasesUrl": "https://api.github.com/repos/chr56/Phonograph_Plus/releases{/id}",
       "updatedAt": "2026-12-10T05:26:11Z",
       "latestReleaseDate": "2026-12-10T05:26:11Z",
-      "trendingScore": 754.0,
-      "popularityScore": 754,
+      "trendingScore": 755.0,
+      "popularityScore": 755,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -3913,7 +3983,7 @@
       "description": "Minimo is a minimalist Android launcher that clears the clutter from your home screen. Find the apps you need quickly, stay focused, and use your phone more intentionally.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VaibhavLakhera/minimo-launcher",
-      "stargazersCount": 212,
+      "stargazersCount": 213,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3930,8 +4000,8 @@
       "releasesUrl": "https://api.github.com/repos/VaibhavLakhera/minimo-launcher/releases{/id}",
       "updatedAt": "2026-12-09T17:33:48Z",
       "latestReleaseDate": "2026-12-09T17:33:48Z",
-      "trendingScore": 212.0,
-      "popularityScore": 212,
+      "trendingScore": 213.0,
+      "popularityScore": 213,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4027,7 +4097,7 @@
       "description": "Yet Another FDroid Client (wide screen / TV friendly)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mlm-games/flicky",
-      "stargazersCount": 499,
+      "stargazersCount": 501,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4041,8 +4111,8 @@
       "releasesUrl": "https://api.github.com/repos/mlm-games/flicky/releases{/id}",
       "updatedAt": "2026-12-09T09:23:19Z",
       "latestReleaseDate": "2026-12-09T09:23:19Z",
-      "trendingScore": 499.0,
-      "popularityScore": 499,
+      "trendingScore": 501.0,
+      "popularityScore": 501,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4060,7 +4130,7 @@
       "description": "JMComic\uff08\u7981\u6f2b\u5929\u5802\uff09\u7b2c\u4e09\u65b9 Android \u5ba2\u6237\u7aef\u3002Kotlin + Jetpack Compose + Room + Retrofit/OkHttp \u56db\u5c42\u67b6\u6784\uff0c\u652f\u6301\u767b\u5f55\u3001\u6536\u85cf\u5939\u540c\u6b65\u3001\u5386\u53f2\u8bb0\u5f55\u3001\u5e73\u677f\u6a21\u5f0f\u3001Material You \u4e0e\u73bb\u7483\u8d28\u611f\u3002\u9605\u8bfb\u5668\u81ea\u7814\u5206\u9875\u4e0e\u56fe\u7247\u89e3\u7801\u7f13\u5b58\uff0c\u9488\u5bf9\u6f2b\u753b\u52a0\u8f7d\u4f18\u5316\u3002",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Utolaris/Kujira-Manga",
-      "stargazersCount": 24,
+      "stargazersCount": 25,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4088,44 +4158,8 @@
       "releasesUrl": "https://api.github.com/repos/Utolaris/Kujira-Manga/releases{/id}",
       "updatedAt": "2026-12-09T08:58:43Z",
       "latestReleaseDate": "2026-12-09T08:58:43Z",
-      "trendingScore": 24.0,
-      "popularityScore": 24,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 7131231714922384740,
-      "name": "scratchpad-launcher",
-      "fullName": "mstcgalis/scratchpad-launcher",
-      "owner": {
-        "login": "mstcgalis",
-        "avatarUrl": "https://github.com/mstcgalis.png"
-      },
-      "description": "A minimal Android launcher with an always-visible scratchpad. Fork of Olauncher.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/mstcgalis/scratchpad-launcher",
-      "stargazersCount": 34,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-launcher",
-        "f-droid",
-        "launcher",
-        "markdown",
-        "minimalist",
-        "notes",
-        "olauncher",
-        "scratchpad"
-      ],
-      "releasesUrl": "https://api.github.com/repos/mstcgalis/scratchpad-launcher/releases{/id}",
-      "updatedAt": "2026-12-08T21:22:46Z",
-      "latestReleaseDate": "2026-12-08T21:22:46Z",
-      "trendingScore": 34.0,
-      "popularityScore": 34,
+      "trendingScore": 25.0,
+      "popularityScore": 25,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4143,7 +4177,7 @@
       "description": "Reqable issue track repo",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/reqable/reqable-app",
-      "stargazersCount": 7074,
+      "stargazersCount": 7075,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4163,8 +4197,8 @@
       "releasesUrl": "https://api.github.com/repos/reqable/reqable-app/releases{/id}",
       "updatedAt": "2026-12-08T18:41:58Z",
       "latestReleaseDate": "2026-12-08T18:41:58Z",
-      "trendingScore": 7074.0,
-      "popularityScore": 7074,
+      "trendingScore": 7075.0,
+      "popularityScore": 7075,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4200,41 +4234,6 @@
       "latestReleaseDate": "2026-12-08T18:32:05Z",
       "trendingScore": 14.0,
       "popularityScore": 14,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 5277856495706591150,
-      "name": "kinetica",
-      "fullName": "EZ-eta/kinetica",
-      "owner": {
-        "login": "EZ-eta",
-        "avatarUrl": "https://github.com/EZ-eta.png"
-      },
-      "description": "Privacy-friendly Android keyboard with two-thumb swipe input",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/EZ-eta/kinetica",
-      "stargazersCount": 87,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "f-droid",
-        "gesture-typing",
-        "ime",
-        "keyboard",
-        "kotlin",
-        "privacy",
-        "swipe-typing"
-      ],
-      "releasesUrl": "https://api.github.com/repos/EZ-eta/kinetica/releases{/id}",
-      "updatedAt": "2026-12-08T13:35:23Z",
-      "latestReleaseDate": "2026-12-08T13:35:23Z",
-      "trendingScore": 87.0,
-      "popularityScore": 87,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4299,7 +4298,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2385,
+      "stargazersCount": 2388,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4315,8 +4314,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2385.0,
-      "popularityScore": 2385,
+      "trendingScore": 2388.0,
+      "popularityScore": 2388,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4334,7 +4333,7 @@
       "description": "\ud83c\udfa7 Open source music streaming app! Available for both desktop & mobile!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/team-spotube/spotube",
-      "stargazersCount": 51436,
+      "stargazersCount": 51465,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4355,8 +4354,8 @@
       "releasesUrl": "https://api.github.com/repos/team-spotube/spotube/releases{/id}",
       "updatedAt": "2026-12-08T03:28:41Z",
       "latestReleaseDate": "2026-12-08T03:28:41Z",
-      "trendingScore": 51436.0,
-      "popularityScore": 51436,
+      "trendingScore": 51465.0,
+      "popularityScore": 51465,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4416,7 +4415,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thejaustin/ShizukuPlus",
-      "stargazersCount": 2213,
+      "stargazersCount": 2232,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4432,8 +4431,8 @@
       "releasesUrl": "https://api.github.com/repos/thejaustin/ShizukuPlus/releases{/id}",
       "updatedAt": "2026-12-07T15:44:33Z",
       "latestReleaseDate": "2026-12-07T15:44:33Z",
-      "trendingScore": 2213.0,
-      "popularityScore": 2213,
+      "trendingScore": 2232.0,
+      "popularityScore": 2232,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4451,7 +4450,7 @@
       "description": "Bangumi for CMP - A full-featured unofficial compose-multiplatform application for the bangumi.tv",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/xiaoyvyv/bangumi",
-      "stargazersCount": 1221,
+      "stargazersCount": 1222,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4479,8 +4478,8 @@
       "releasesUrl": "https://api.github.com/repos/xiaoyvyv/bangumi/releases{/id}",
       "updatedAt": "2026-12-07T11:03:34Z",
       "latestReleaseDate": "2026-12-07T11:03:34Z",
-      "trendingScore": 1221.0,
-      "popularityScore": 1221,
+      "trendingScore": 1222.0,
+      "popularityScore": 1222,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4608,7 +4607,7 @@
       "description": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mhss1/MyBrain",
-      "stargazersCount": 2265,
+      "stargazersCount": 2267,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4634,8 +4633,8 @@
       "releasesUrl": "https://api.github.com/repos/mhss1/MyBrain/releases{/id}",
       "updatedAt": "2026-12-05T11:36:42Z",
       "latestReleaseDate": "2026-12-05T11:36:42Z",
-      "trendingScore": 2265.0,
-      "popularityScore": 2265,
+      "trendingScore": 2267.0,
+      "popularityScore": 2267,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4653,7 +4652,7 @@
       "description": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kylecorry31/Trail-Sense",
-      "stargazersCount": 3108,
+      "stargazersCount": 3109,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4681,8 +4680,8 @@
       "releasesUrl": "https://api.github.com/repos/kylecorry31/Trail-Sense/releases{/id}",
       "updatedAt": "2026-12-05T11:10:56Z",
       "latestReleaseDate": "2026-12-05T11:10:56Z",
-      "trendingScore": 3108.0,
-      "popularityScore": 3108,
+      "trendingScore": 3109.0,
+      "popularityScore": 3109,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4863,7 +4862,7 @@
       "description": "Source code for 2FAS Pass Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/twofas/2fas-pass-android",
-      "stargazersCount": 344,
+      "stargazersCount": 345,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4874,8 +4873,8 @@
       "releasesUrl": "https://api.github.com/repos/twofas/2fas-pass-android/releases{/id}",
       "updatedAt": "2026-12-02T23:37:41Z",
       "latestReleaseDate": "2026-12-02T23:37:41Z",
-      "trendingScore": 344.0,
-      "popularityScore": 344,
+      "trendingScore": 345.0,
+      "popularityScore": 345,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -4968,7 +4967,7 @@
       "description": ":electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. \u4e00\u4e2a\u65e0\u5e7f\u544a\u3001\u4ee5\u7231\u597d\u4e3a\u9a71\u52a8\u3001\u4e0d\u4ee5\u76c8\u5229\u4e3a\u76ee\u7684\u3001\u4e13\u95e8\u505a ACG \u7684\u7c7b\u4f3c\u8c46\u74e3\u7684\u8ffd\u756a\u8bb0\u5f55\uff0cbgm.tv \u7b2c\u4e09\u65b9\u5ba2\u6237\u7aef\u3002\u4e3a\u79fb\u52a8\u7aef\u91cd\u65b0\u8bbe\u8ba1\uff0c\u5185\u7f6e\u5927\u91cf\u52a0\u5f3a\u7684\u7f51\u9875\u7aef\u96be\u4ee5\u5b9e\u73b0\u7684\u529f\u80fd\uff0c\u4e14\u63d0\u4f9b\u4e86\u76f8\u5f53\u7684\u81ea\u5b9a\u4e49\u9009\u9879\u3002 \u76ee\u524d\u5df2\u9002\u914d iOS / Android\u3002",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/czy0729/Bangumi",
-      "stargazersCount": 6361,
+      "stargazersCount": 6362,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -4987,8 +4986,8 @@
       "releasesUrl": "https://api.github.com/repos/czy0729/Bangumi/releases{/id}",
       "updatedAt": "2026-12-02T13:24:49Z",
       "latestReleaseDate": "2026-12-02T13:24:49Z",
-      "trendingScore": 6361.0,
-      "popularityScore": 6361,
+      "trendingScore": 6362.0,
+      "popularityScore": 6362,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5144,6 +5143,50 @@
       "downloadCount": 0
     },
     {
+      "id": 2275854938161901052,
+      "name": "NeriPlayer",
+      "fullName": "cwuom/NeriPlayer",
+      "owner": {
+        "login": "cwuom",
+        "avatarUrl": "https://github.com/cwuom.png"
+      },
+      "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / \u2728 \u4e00\u4e2a\u628a\u591a\u6e90\u5728\u7ebf\u64ad\u653e\u3001\u672c\u5730\u7ba1\u7406\u3001\u6b4c\u8bcd\u4f53\u9a8c\u548c\u81ea\u5efa\u540c\u6b65\u505a\u8fdb\u539f\u751f Android \u7684\u97f3\u9891\u64ad\u653e\u5668 \ud83c\udfb5",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cwuom/NeriPlayer",
+      "stargazersCount": 5076,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "equalizer",
+        "exoplayer",
+        "glsl",
+        "jetpack-compose",
+        "karaoke-lyrics",
+        "listen-together",
+        "media3",
+        "music",
+        "native-apps",
+        "player",
+        "privacy-focused",
+        "self-hosted",
+        "shaders",
+        "usb-exclusive",
+        "webdav",
+        "websocket"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cwuom/NeriPlayer/releases{/id}",
+      "updatedAt": "2026-11-29T12:00:23Z",
+      "latestReleaseDate": "2026-11-29T12:00:23Z",
+      "trendingScore": 5076.0,
+      "popularityScore": 5076,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
       "id": 7889780807258068685,
       "name": "Usagi",
       "fullName": "UsagiApp/Usagi",
@@ -5154,7 +5197,7 @@
       "description": "Just a simple, free and open-source manga reader for Android 5.0+",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/UsagiApp/Usagi",
-      "stargazersCount": 320,
+      "stargazersCount": 321,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5170,8 +5213,8 @@
       "releasesUrl": "https://api.github.com/repos/UsagiApp/Usagi/releases{/id}",
       "updatedAt": "2026-11-28T18:52:01Z",
       "latestReleaseDate": "2026-11-28T18:52:01Z",
-      "trendingScore": 320.0,
-      "popularityScore": 320,
+      "trendingScore": 321.0,
+      "popularityScore": 321,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5268,7 +5311,7 @@
       "description": "An Android app to scan your documents \u2014 simple and respectful",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pynicolas/FairScan",
-      "stargazersCount": 1148,
+      "stargazersCount": 1155,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5285,8 +5328,8 @@
       "releasesUrl": "https://api.github.com/repos/pynicolas/FairScan/releases{/id}",
       "updatedAt": "2026-11-26T11:23:47Z",
       "latestReleaseDate": "2026-11-26T11:23:47Z",
-      "trendingScore": 1148.0,
-      "popularityScore": 1148,
+      "trendingScore": 1155.0,
+      "popularityScore": 1155,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5304,7 +5347,7 @@
       "description": "Catima, a Loyalty Card & Ticket Manager for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CatimaLoyalty/Android",
-      "stargazersCount": 1781,
+      "stargazersCount": 1783,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5319,8 +5362,8 @@
       "releasesUrl": "https://api.github.com/repos/CatimaLoyalty/Android/releases{/id}",
       "updatedAt": "2026-11-25T19:55:46Z",
       "latestReleaseDate": "2026-11-25T19:55:46Z",
-      "trendingScore": 1781.0,
-      "popularityScore": 1781,
+      "trendingScore": 1783.0,
+      "popularityScore": 1783,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5338,7 +5381,7 @@
       "description": "An application designed to silently protect user data from powerful adversaries.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bakad3v/Android-AntiForensic-Tools",
-      "stargazersCount": 225,
+      "stargazersCount": 226,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5349,8 +5392,8 @@
       "releasesUrl": "https://api.github.com/repos/bakad3v/Android-AntiForensic-Tools/releases{/id}",
       "updatedAt": "2026-11-25T04:33:15Z",
       "latestReleaseDate": "2026-11-25T04:33:15Z",
-      "trendingScore": 225.0,
-      "popularityScore": 225,
+      "trendingScore": 226.0,
+      "popularityScore": 226,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5368,7 +5411,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 191,
+      "stargazersCount": 193,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5383,8 +5426,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 191.0,
-      "popularityScore": 191,
+      "trendingScore": 193.0,
+      "popularityScore": 193,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5402,7 +5445,7 @@
       "description": "\u26a1 128-Thread Native Rust Download Accelerator, BitTorrent Swarm Client & 4K/No-Watermark Media Sniffer for Android. 0 Ads \u2022 Smart Link Refresh \u2022 Shizuku \u2022 GPL-3.0",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/djsusmith/hyperstream-android",
-      "stargazersCount": 23,
+      "stargazersCount": 24,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5425,8 +5468,8 @@
       "releasesUrl": "https://api.github.com/repos/djsusmith/hyperstream-android/releases{/id}",
       "updatedAt": "2026-11-22T19:01:49Z",
       "latestReleaseDate": "2026-11-22T19:01:49Z",
-      "trendingScore": 23.0,
-      "popularityScore": 23,
+      "trendingScore": 24.0,
+      "popularityScore": 24,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5444,7 +5487,7 @@
       "description": "Browse your memories without any interruptions with this photo and video gallery",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Gallery",
-      "stargazersCount": 4050,
+      "stargazersCount": 4056,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5457,8 +5500,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Gallery/releases{/id}",
       "updatedAt": "2026-11-21T17:10:55Z",
       "latestReleaseDate": "2026-11-21T17:10:55Z",
-      "trendingScore": 4050.0,
-      "popularityScore": 4050,
+      "trendingScore": 4056.0,
+      "popularityScore": 4056,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5476,7 +5519,7 @@
       "description": "An easy way of recording any discussion or sounds without ads or internet access",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Voice-Recorder",
-      "stargazersCount": 1094,
+      "stargazersCount": 1095,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5489,8 +5532,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Voice-Recorder/releases{/id}",
       "updatedAt": "2026-11-21T17:09:26Z",
       "latestReleaseDate": "2026-11-21T17:09:26Z",
-      "trendingScore": 1094.0,
-      "popularityScore": 1094,
+      "trendingScore": 1095.0,
+      "popularityScore": 1095,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5508,7 +5551,7 @@
       "description": "A clean music player with a customizable widget, stylish interface and no ads.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Music-Player",
-      "stargazersCount": 1002,
+      "stargazersCount": 1003,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5521,8 +5564,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Music-Player/releases{/id}",
       "updatedAt": "2026-11-21T17:09:06Z",
       "latestReleaseDate": "2026-11-21T17:09:06Z",
-      "trendingScore": 1002.0,
-      "popularityScore": 1002,
+      "trendingScore": 1003.0,
+      "popularityScore": 1003,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5540,7 +5583,7 @@
       "description": "Easy app for managing your files without ads, respecting your privacy & security",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/File-Manager",
-      "stargazersCount": 1955,
+      "stargazersCount": 1956,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5553,8 +5596,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/File-Manager/releases{/id}",
       "updatedAt": "2026-11-21T17:08:59Z",
       "latestReleaseDate": "2026-11-21T17:08:59Z",
-      "trendingScore": 1955.0,
-      "popularityScore": 1955,
+      "trendingScore": 1956.0,
+      "popularityScore": 1956,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5572,7 +5615,7 @@
       "description": "An easy and quick way of managing SMS and MMS messages without ads.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Messages",
-      "stargazersCount": 1704,
+      "stargazersCount": 1706,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5585,8 +5628,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Messages/releases{/id}",
       "updatedAt": "2026-11-21T17:08:36Z",
       "latestReleaseDate": "2026-11-21T17:08:36Z",
-      "trendingScore": 1704.0,
-      "popularityScore": 1704,
+      "trendingScore": 1706.0,
+      "popularityScore": 1706,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5604,7 +5647,7 @@
       "description": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Jasonzhu1207/ZenConverter",
-      "stargazersCount": 2150,
+      "stargazersCount": 2156,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5631,8 +5674,8 @@
       "releasesUrl": "https://api.github.com/repos/Jasonzhu1207/ZenConverter/releases{/id}",
       "updatedAt": "2026-11-21T13:02:34Z",
       "latestReleaseDate": "2026-11-21T13:02:34Z",
-      "trendingScore": 2150.0,
-      "popularityScore": 2150,
+      "trendingScore": 2156.0,
+      "popularityScore": 2156,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5686,50 +5729,6 @@
       "downloadCount": 0
     },
     {
-      "id": 9219855344076731213,
-      "name": "MirrlyGram",
-      "fullName": "joycecurcirt539-dot/MirrlyGram",
-      "owner": {
-        "login": "joycecurcirt539-dot",
-        "avatarUrl": "https://github.com/joycecurcirt539-dot.png"
-      },
-      "description": "Open-source Android Telegram client with embedded Rust proxy core (mirrlyengine: SOCKS5, MTProto FakeTLS, Cloudflare Anycast/Workers), local edit history, notes, and Yandex Maps",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/joycecurcirt539-dot/MirrlyGram",
-      "stargazersCount": 33,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anti-censorship",
-        "cloudflare",
-        "dpi-bypass",
-        "foss",
-        "messaging",
-        "mirrly",
-        "mtproto",
-        "open-source",
-        "privacy",
-        "rust",
-        "socks5",
-        "telegram",
-        "telegram-client",
-        "telegram-fork",
-        "telegram-proxy",
-        "yandex-maps"
-      ],
-      "releasesUrl": "https://api.github.com/repos/joycecurcirt539-dot/MirrlyGram/releases{/id}",
-      "updatedAt": "2026-11-20T10:42:55Z",
-      "latestReleaseDate": "2026-11-20T10:42:55Z",
-      "trendingScore": 33.0,
-      "popularityScore": 33,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 2648064825302212600,
       "name": "animeko",
       "fullName": "open-ani/animeko",
@@ -5740,7 +5739,7 @@
       "description": "\u96c6\u627e\u756a\u3001\u8ffd\u756a\u3001\u770b\u756a\u7684\u4e00\u7ad9\u5f0f\u5f39\u5e55\u8ffd\u756a\u5e73\u53f0\uff0c\u4e91\u6536\u85cf\u540c\u6b65 (Bangumi)\uff0c\u79bb\u7ebf\u7f13\u5b58\uff0cBitTorrent\uff0c\u5f39\u5e55\u4e91\u8fc7\u6ee4\u3002100% Kotlin/Compose Multiplatform",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/open-ani/animeko",
-      "stargazersCount": 22699,
+      "stargazersCount": 22722,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5767,8 +5766,8 @@
       "releasesUrl": "https://api.github.com/repos/open-ani/animeko/releases{/id}",
       "updatedAt": "2026-11-18T14:44:06Z",
       "latestReleaseDate": "2026-11-18T14:44:06Z",
-      "trendingScore": 22699.0,
-      "popularityScore": 22699,
+      "trendingScore": 22722.0,
+      "popularityScore": 22722,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5817,7 +5816,7 @@
       "description": "Android wallpaper changer: rotate your own albums on the home and lock screen on a schedule, with blur, dim and vignette effects",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Anthonyy232/Paperize",
-      "stargazersCount": 1315,
+      "stargazersCount": 1316,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5838,8 +5837,8 @@
       "releasesUrl": "https://api.github.com/repos/Anthonyy232/Paperize/releases{/id}",
       "updatedAt": "2026-11-17T08:56:09Z",
       "latestReleaseDate": "2026-11-17T08:56:09Z",
-      "trendingScore": 1315.0,
-      "popularityScore": 1315,
+      "trendingScore": 1316.0,
+      "popularityScore": 1316,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5889,7 +5888,7 @@
       "description": "Say it. Reev types it. Open-source Android keyboard with push-to-talk dictation: on-device NVIDIA Parakeet or ElevenLabs / Cartesia / Smallest / Sarvam.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/asispan/reev",
-      "stargazersCount": 172,
+      "stargazersCount": 173,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5906,8 +5905,8 @@
       "releasesUrl": "https://api.github.com/repos/asispan/reev/releases{/id}",
       "updatedAt": "2026-11-15T04:45:36Z",
       "latestReleaseDate": "2026-11-15T04:45:36Z",
-      "trendingScore": 172.0,
-      "popularityScore": 172,
+      "trendingScore": 173.0,
+      "popularityScore": 173,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -5963,7 +5962,7 @@
       "description": "A text based Android Launcher with powerful features",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/luantak/FokusLauncher",
-      "stargazersCount": 325,
+      "stargazersCount": 327,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -5983,8 +5982,8 @@
       "releasesUrl": "https://api.github.com/repos/luantak/FokusLauncher/releases{/id}",
       "updatedAt": "2026-11-14T11:05:49Z",
       "latestReleaseDate": "2026-11-14T11:05:49Z",
-      "trendingScore": 325.0,
-      "popularityScore": 325,
+      "trendingScore": 327.0,
+      "popularityScore": 327,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6038,7 +6037,7 @@
       "description": "\u57fa\u4e8e\u65e0\u969c\u788d\uff0c\u9ad8\u7ea7\u9009\u62e9\u5668\uff0c\u8ba2\u9605\u89c4\u5219\u7684\u81ea\u5b9a\u4e49\u5c4f\u5e55\u70b9\u51fb\u5b89\u5353\u5e94\u7528 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gkd-kit/gkd",
-      "stargazersCount": 46624,
+      "stargazersCount": 46672,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6057,8 +6056,8 @@
       "releasesUrl": "https://api.github.com/repos/gkd-kit/gkd/releases{/id}",
       "updatedAt": "2026-11-13T07:44:00Z",
       "latestReleaseDate": "2026-11-13T07:44:00Z",
-      "trendingScore": 46624.0,
-      "popularityScore": 46624,
+      "trendingScore": 46672.0,
+      "popularityScore": 46672,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6076,7 +6075,7 @@
       "description": "Free implementation of Play Services",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/microg/GmsCore",
-      "stargazersCount": 15818,
+      "stargazersCount": 15834,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6098,8 +6097,8 @@
       "releasesUrl": "https://api.github.com/repos/microg/GmsCore/releases{/id}",
       "updatedAt": "2026-11-12T13:54:29Z",
       "latestReleaseDate": "2026-11-12T13:54:29Z",
-      "trendingScore": 15818.0,
-      "popularityScore": 15818,
+      "trendingScore": 15834.0,
+      "popularityScore": 15834,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6186,7 +6185,7 @@
       "description": "Inkita is a lightweight Android reader for Kavita: fast browsing, offline downloads, and reliable progress sync. It caches metadata, pages, and thumbnails so you can read on the go and resume exactly where you left off.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dom-53/Inkita",
-      "stargazersCount": 119,
+      "stargazersCount": 120,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6204,8 +6203,8 @@
       "releasesUrl": "https://api.github.com/repos/dom-53/Inkita/releases{/id}",
       "updatedAt": "2026-11-09T13:06:42Z",
       "latestReleaseDate": "2026-11-09T13:06:42Z",
-      "trendingScore": 119.0,
-      "popularityScore": 119,
+      "trendingScore": 120.0,
+      "popularityScore": 120,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6223,7 +6222,7 @@
       "description": "An app to view libraries used in apps in your device.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LibChecker/LibChecker",
-      "stargazersCount": 7440,
+      "stargazersCount": 7441,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6235,8 +6234,8 @@
       "releasesUrl": "https://api.github.com/repos/LibChecker/LibChecker/releases{/id}",
       "updatedAt": "2026-11-08T15:47:46Z",
       "latestReleaseDate": "2026-11-08T15:47:46Z",
-      "trendingScore": 7440.0,
-      "popularityScore": 7440,
+      "trendingScore": 7441.0,
+      "popularityScore": 7441,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6302,6 +6301,44 @@
       "downloadCount": 0
     },
     {
+      "id": 1492018364562520855,
+      "name": "StradaOS",
+      "fullName": "lordnordic-debug/StradaOS",
+      "owner": {
+        "login": "lordnordic-debug",
+        "avatarUrl": "https://github.com/lordnordic-debug.png"
+      },
+      "description": "A new lease on life for your vehicle\u2019s Android screen.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lordnordic-debug/StradaOS",
+      "stargazersCount": 799,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-4-4",
+        "android-app",
+        "android-application",
+        "android-automation",
+        "android-launcher",
+        "android17",
+        "car-launcher",
+        "head-unit",
+        "offline-maps",
+        "openstreetmap"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lordnordic-debug/StradaOS/releases{/id}",
+      "updatedAt": "2026-11-06T04:25:33Z",
+      "latestReleaseDate": "2026-11-06T04:25:33Z",
+      "trendingScore": 799.0,
+      "popularityScore": 799,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
       "id": 1201339922604453650,
       "name": "MoeMemosAndroid",
       "fullName": "mudkipme/MoeMemosAndroid",
@@ -6312,7 +6349,7 @@
       "description": "An app to help you capture thoughts and ideas",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mudkipme/MoeMemosAndroid",
-      "stargazersCount": 1277,
+      "stargazersCount": 1278,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6328,8 +6365,8 @@
       "releasesUrl": "https://api.github.com/repos/mudkipme/MoeMemosAndroid/releases{/id}",
       "updatedAt": "2026-11-04T04:09:14Z",
       "latestReleaseDate": "2026-11-04T04:09:14Z",
-      "trendingScore": 1277.0,
-      "popularityScore": 1277,
+      "trendingScore": 1278.0,
+      "popularityScore": 1278,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6347,7 +6384,7 @@
       "description": "Modern weather app with graphs and thoughtful data visualization",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/davidtakac/bura",
-      "stargazersCount": 401,
+      "stargazersCount": 400,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6363,8 +6400,8 @@
       "releasesUrl": "https://api.github.com/repos/davidtakac/bura/releases{/id}",
       "updatedAt": "2026-11-03T22:15:08Z",
       "latestReleaseDate": "2026-11-03T22:15:08Z",
-      "trendingScore": 401.0,
-      "popularityScore": 401,
+      "trendingScore": 400.0,
+      "popularityScore": 400,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6428,7 +6465,7 @@
       "description": "attempting to detect smart glasses nearby and warn you",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/yjeanrenaud/yj_nearbyglasses",
-      "stargazersCount": 2668,
+      "stargazersCount": 2670,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6445,8 +6482,8 @@
       "releasesUrl": "https://api.github.com/repos/yjeanrenaud/yj_nearbyglasses/releases{/id}",
       "updatedAt": "2026-11-01T00:43:50Z",
       "latestReleaseDate": "2026-11-01T00:43:50Z",
-      "trendingScore": 2668.0,
-      "popularityScore": 2668,
+      "trendingScore": 2670.0,
+      "popularityScore": 2670,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6464,7 +6501,7 @@
       "description": "open-source application that can copy OTP and codes from notifications automatically for you",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jd1378/otphelper",
-      "stargazersCount": 965,
+      "stargazersCount": 966,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6490,8 +6527,8 @@
       "releasesUrl": "https://api.github.com/repos/jd1378/otphelper/releases{/id}",
       "updatedAt": "2026-10-31T18:41:32Z",
       "latestReleaseDate": "2026-10-31T18:41:32Z",
-      "trendingScore": 965.0,
-      "popularityScore": 965,
+      "trendingScore": 966.0,
+      "popularityScore": 966,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6582,7 +6619,7 @@
       "description": "Free and open source manga reader for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mihonapp/mihon",
-      "stargazersCount": 26362,
+      "stargazersCount": 26393,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6599,8 +6636,8 @@
       "releasesUrl": "https://api.github.com/repos/mihonapp/mihon/releases{/id}",
       "updatedAt": "2026-10-25T21:53:00Z",
       "latestReleaseDate": "2026-10-25T21:53:00Z",
-      "trendingScore": 26362.0,
-      "popularityScore": 26362,
+      "trendingScore": 26393.0,
+      "popularityScore": 26393,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6618,7 +6655,7 @@
       "description": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gsantner/markor",
-      "stargazersCount": 6605,
+      "stargazersCount": 6611,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6646,8 +6683,8 @@
       "releasesUrl": "https://api.github.com/repos/gsantner/markor/releases{/id}",
       "updatedAt": "2026-10-25T21:23:23Z",
       "latestReleaseDate": "2026-10-25T21:23:23Z",
-      "trendingScore": 6605.0,
-      "popularityScore": 6605,
+      "trendingScore": 6611.0,
+      "popularityScore": 6611,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6692,42 +6729,6 @@
       "downloadCount": 0
     },
     {
-      "id": 7124465909958512517,
-      "name": "ShizuCallRecorder",
-      "fullName": "kitsumed/ShizuCallRecorder",
-      "owner": {
-        "login": "kitsumed",
-        "avatarUrl": "https://github.com/kitsumed.png"
-      },
-      "description": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/kitsumed/ShizuCallRecorder",
-      "stargazersCount": 2387,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "adb",
-        "android",
-        "call-recorder",
-        "call-recording",
-        "callrecorder",
-        "foss",
-        "no-root",
-        "privacy",
-        "shizuku"
-      ],
-      "releasesUrl": "https://api.github.com/repos/kitsumed/ShizuCallRecorder/releases{/id}",
-      "updatedAt": "2026-10-24T20:05:01Z",
-      "latestReleaseDate": "2026-10-24T20:05:01Z",
-      "trendingScore": 2387.0,
-      "popularityScore": 2387,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
       "id": 6990145126539526951,
       "name": "overlay-translator",
       "fullName": "ciddwd/overlay-translator",
@@ -6738,7 +6739,7 @@
       "description": "\u65e0\u9700 ROOT \u7684\u5f00\u6e90 Android \u5c4f\u5e55\u5b9e\u65f6\u7ffb\u8bd1\u5de5\u5177\uff0c\u9002\u5408\u6e38\u620f\u3001\u89c6\u89c9\u5c0f\u8bf4\u548c\u6f2b\u753b\u3002\u652f\u6301\u7aef\u4fa7\u4e0e\u4e91\u7aef OCR\u3001\u79bb\u7ebf LLM\u3001\u591a\u79cd\u7ffb\u8bd1\u670d\u52a1\u548c\u6587\u5b57\u6717\u8bfb\uff08TTS\uff09\uff0c\u8bd1\u6587\u53ef\u76f4\u63a5\u663e\u793a\u5728\u753b\u9762\u4e0a\u3002Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ciddwd/overlay-translator",
-      "stargazersCount": 1595,
+      "stargazersCount": 1607,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6766,8 +6767,8 @@
       "releasesUrl": "https://api.github.com/repos/ciddwd/overlay-translator/releases{/id}",
       "updatedAt": "2026-10-24T16:33:17Z",
       "latestReleaseDate": "2026-10-24T16:33:17Z",
-      "trendingScore": 1595.0,
-      "popularityScore": 1595,
+      "trendingScore": 1607.0,
+      "popularityScore": 1607,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6785,7 +6786,7 @@
       "description": "\ud83e\ude75 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo \u2014 browse, discover, and install apps with one click. Formerly GitHub Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/komi-store/komi-store",
-      "stargazersCount": 25741,
+      "stargazersCount": 26030,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6803,8 +6804,8 @@
       "releasesUrl": "https://api.github.com/repos/komi-store/komi-store/releases{/id}",
       "updatedAt": "2026-10-24T06:23:03Z",
       "latestReleaseDate": "2026-10-24T06:23:03Z",
-      "trendingScore": 25741.0,
-      "popularityScore": 25741,
+      "trendingScore": 26030.0,
+      "popularityScore": 26030,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6858,7 +6859,7 @@
       "description": "AirPods liberated from Apple's ecosystem.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/librepods-org/librepods",
-      "stargazersCount": 31326,
+      "stargazersCount": 31338,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6876,8 +6877,8 @@
       "releasesUrl": "https://api.github.com/repos/librepods-org/librepods/releases{/id}",
       "updatedAt": "2026-10-23T09:50:57Z",
       "latestReleaseDate": "2026-10-23T09:50:57Z",
-      "trendingScore": 31326.0,
-      "popularityScore": 31326,
+      "trendingScore": 31338.0,
+      "popularityScore": 31338,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6895,7 +6896,7 @@
       "description": "An F-Droid client with modern UI and an arsenal of extra features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/NeoApplications/Neo-Store",
-      "stargazersCount": 5894,
+      "stargazersCount": 5898,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -6907,8 +6908,8 @@
       "releasesUrl": "https://api.github.com/repos/NeoApplications/Neo-Store/releases{/id}",
       "updatedAt": "2026-10-23T00:58:55Z",
       "latestReleaseDate": "2026-10-23T00:58:55Z",
-      "trendingScore": 5894.0,
-      "popularityScore": 5894,
+      "trendingScore": 5898.0,
+      "popularityScore": 5898,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -6998,7 +6999,7 @@
       "description": "\u4e00\u4e2a\u5f00\u6e90\u7684 Android \u97f3\u4e50\u6807\u7b7e\u7f16\u8f91\u5668\uff0c\u652f\u6301\u6807\u7b7e\u641c\u7d22\u4e0e\u7f16\u8f91\uff0c\u5e76\u63d0\u4f9b\u9010\u5b57\u6b4c\u8bcd\u652f\u6301\u3002\u7075\u611f\u6765\u6e90\u4e8e LDDC \u548c\u97f3\u4e50\u6807\u7b7e\u3002",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Replica0110/Lyrico",
-      "stargazersCount": 1632,
+      "stargazersCount": 1641,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7012,8 +7013,8 @@
       "releasesUrl": "https://api.github.com/repos/Replica0110/Lyrico/releases{/id}",
       "updatedAt": "2026-10-19T09:28:40Z",
       "latestReleaseDate": "2026-10-19T09:28:40Z",
-      "trendingScore": 1632.0,
-      "popularityScore": 1632,
+      "trendingScore": 1641.0,
+      "popularityScore": 1641,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7057,7 +7058,7 @@
       "description": "Easily select, start, and manage your preferred AI digital assistants on Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/WSTxda/SwitchAI",
-      "stargazersCount": 1493,
+      "stargazersCount": 1494,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7083,8 +7084,8 @@
       "releasesUrl": "https://api.github.com/repos/WSTxda/SwitchAI/releases{/id}",
       "updatedAt": "2026-10-17T02:46:17Z",
       "latestReleaseDate": "2026-10-17T02:46:17Z",
-      "trendingScore": 1493.0,
-      "popularityScore": 1493,
+      "trendingScore": 1494.0,
+      "popularityScore": 1494,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7102,7 +7103,7 @@
       "description": "\u4e00\u6b3e\u57fa\u4e8eCompose\u7684\u591a\u6570\u636e\u6e90\u8f7b\u5c0f\u8bf4\u9605\u8bfb\u5668\u3002\u652f\u6301epub\u5bfc\u51fa\uff0c\u81ea\u5b9a\u4e49\u80cc\u666f\u6837\u5f0f\uff0c\u672c\u5730\u4e66\u67b6\u548c\u66f4\u65b0\u63d0\u9192\u7b49\u529f\u80fd\u3002",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dmzz-yyhyy/LightNovelReader",
-      "stargazersCount": 2427,
+      "stargazersCount": 2429,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7126,8 +7127,8 @@
       "releasesUrl": "https://api.github.com/repos/dmzz-yyhyy/LightNovelReader/releases{/id}",
       "updatedAt": "2026-10-16T18:46:59Z",
       "latestReleaseDate": "2026-10-16T18:46:59Z",
-      "trendingScore": 2427.0,
-      "popularityScore": 2427,
+      "trendingScore": 2429.0,
+      "popularityScore": 2429,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7145,7 +7146,7 @@
       "description": "An open-source file manager for Android: two panes, archives, APK and DEX editing, a code editor, network storages and an encrypted vault. No ads, no accounts, no tracking.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CluvexStudio/Strata",
-      "stargazersCount": 212,
+      "stargazersCount": 214,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7173,8 +7174,8 @@
       "releasesUrl": "https://api.github.com/repos/CluvexStudio/Strata/releases{/id}",
       "updatedAt": "2026-10-16T11:09:00Z",
       "latestReleaseDate": "2026-10-16T11:09:00Z",
-      "trendingScore": 212.0,
-      "popularityScore": 212,
+      "trendingScore": 214.0,
+      "popularityScore": 214,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7218,7 +7219,7 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6158,
+      "stargazersCount": 6165,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7242,8 +7243,8 @@
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
       "updatedAt": "2026-10-13T20:51:16Z",
       "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "trendingScore": 6158.0,
-      "popularityScore": 6158,
+      "trendingScore": 6165.0,
+      "popularityScore": 6165,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7448,7 +7449,7 @@
       "description": "An unofficial open source Android app for Reddit.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/QuantumBadger/RedReader",
-      "stargazersCount": 2763,
+      "stargazersCount": 2765,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7460,8 +7461,8 @@
       "releasesUrl": "https://api.github.com/repos/QuantumBadger/RedReader/releases{/id}",
       "updatedAt": "2026-10-06T17:59:40Z",
       "latestReleaseDate": "2026-10-06T17:59:40Z",
-      "trendingScore": 2763.0,
-      "popularityScore": 2763,
+      "trendingScore": 2765.0,
+      "popularityScore": 2765,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7479,7 +7480,7 @@
       "description": "Easily access essential Google apps features directly from your launcher app drawer.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/WSTxda/Google-Shortcuts-Launcher",
-      "stargazersCount": 743,
+      "stargazersCount": 744,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7507,8 +7508,8 @@
       "releasesUrl": "https://api.github.com/repos/WSTxda/Google-Shortcuts-Launcher/releases{/id}",
       "updatedAt": "2026-10-01T17:31:28Z",
       "latestReleaseDate": "2026-10-01T17:31:28Z",
-      "trendingScore": 743.0,
-      "popularityScore": 743,
+      "trendingScore": 744.0,
+      "popularityScore": 744,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7565,7 +7566,7 @@
       "description": "Material Design file manager for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/zhanghai/MaterialFiles",
-      "stargazersCount": 9832,
+      "stargazersCount": 9840,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7579,8 +7580,8 @@
       "releasesUrl": "https://api.github.com/repos/zhanghai/MaterialFiles/releases{/id}",
       "updatedAt": "2026-09-20T06:28:21Z",
       "latestReleaseDate": "2026-09-20T06:28:21Z",
-      "trendingScore": 9832.0,
-      "popularityScore": 9832,
+      "trendingScore": 9840.0,
+      "popularityScore": 9840,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7635,7 +7636,7 @@
       "description": "Strategy game with countless unique and challenging levels.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Sesu8642/FeudalTactics",
-      "stargazersCount": 126,
+      "stargazersCount": 127,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7657,8 +7658,8 @@
       "releasesUrl": "https://api.github.com/repos/Sesu8642/FeudalTactics/releases{/id}",
       "updatedAt": "2026-09-17T21:19:47Z",
       "latestReleaseDate": "2026-09-17T21:19:47Z",
-      "trendingScore": 126.0,
-      "popularityScore": 126,
+      "trendingScore": 127.0,
+      "popularityScore": 127,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7676,7 +7677,7 @@
       "description": "Minimal AF Launcher for Android. Reduce your screen time. Daily wallpapers.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tanujnotes/Olauncher",
-      "stargazersCount": 4077,
+      "stargazersCount": 4082,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7695,8 +7696,8 @@
       "releasesUrl": "https://api.github.com/repos/tanujnotes/Olauncher/releases{/id}",
       "updatedAt": "2026-09-17T10:29:29Z",
       "latestReleaseDate": "2026-09-17T10:29:29Z",
-      "trendingScore": 4077.0,
-      "popularityScore": 4077,
+      "trendingScore": 4082.0,
+      "popularityScore": 4082,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7714,7 +7715,7 @@
       "description": "Advanced Text Editor for Android ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Xed-Editor/Xed-Editor",
-      "stargazersCount": 2511,
+      "stargazersCount": 2512,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7741,8 +7742,8 @@
       "releasesUrl": "https://api.github.com/repos/Xed-Editor/Xed-Editor/releases{/id}",
       "updatedAt": "2026-09-14T06:10:26Z",
       "latestReleaseDate": "2026-09-14T06:10:26Z",
-      "trendingScore": 2511.0,
-      "popularityScore": 2511,
+      "trendingScore": 2512.0,
+      "popularityScore": 2512,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7760,7 +7761,7 @@
       "description": "GameStream client for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/moonlight-stream/moonlight-android",
-      "stargazersCount": 7863,
+      "stargazersCount": 7872,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7773,8 +7774,8 @@
       "releasesUrl": "https://api.github.com/repos/moonlight-stream/moonlight-android/releases{/id}",
       "updatedAt": "2026-09-12T19:28:27Z",
       "latestReleaseDate": "2026-09-12T19:28:27Z",
-      "trendingScore": 7863.0,
-      "popularityScore": 7863,
+      "trendingScore": 7872.0,
+      "popularityScore": 7872,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7792,7 +7793,7 @@
       "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Droid-ify/client",
-      "stargazersCount": 7938,
+      "stargazersCount": 7941,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7806,8 +7807,8 @@
       "releasesUrl": "https://api.github.com/repos/Droid-ify/client/releases{/id}",
       "updatedAt": "2026-09-12T18:59:36Z",
       "latestReleaseDate": "2026-09-12T18:59:36Z",
-      "trendingScore": 7938.0,
-      "popularityScore": 7938,
+      "trendingScore": 7941.0,
+      "popularityScore": 7941,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7825,7 +7826,7 @@
       "description": "A toolkit for ebooks, audiobooks and comics written in Kotlin",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/readium/kotlin-toolkit",
-      "stargazersCount": 409,
+      "stargazersCount": 411,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7847,8 +7848,8 @@
       "releasesUrl": "https://api.github.com/repos/readium/kotlin-toolkit/releases{/id}",
       "updatedAt": "2026-09-11T17:18:39Z",
       "latestReleaseDate": "2026-09-11T17:18:39Z",
-      "trendingScore": 409.0,
-      "popularityScore": 409,
+      "trendingScore": 411.0,
+      "popularityScore": 411,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7945,7 +7946,7 @@
       "description": "Android file manager for local storage, root, archives, network shares, and optional cloud accounts. Includes previews, transfers, vaults, and storage analysis.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/SysAdminDoc/FileExplorer",
-      "stargazersCount": 70,
+      "stargazersCount": 71,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -7973,8 +7974,8 @@
       "releasesUrl": "https://api.github.com/repos/SysAdminDoc/FileExplorer/releases{/id}",
       "updatedAt": "2026-09-05T07:25:58Z",
       "latestReleaseDate": "2026-09-05T07:25:58Z",
-      "trendingScore": 70.0,
-      "popularityScore": 70,
+      "trendingScore": 71.0,
+      "popularityScore": 71,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -7992,7 +7993,7 @@
       "description": "An alternative frontend for YouTube, for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/libre-tube/LibreTube",
-      "stargazersCount": 13215,
+      "stargazersCount": 13220,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8007,8 +8008,8 @@
       "releasesUrl": "https://api.github.com/repos/libre-tube/LibreTube/releases{/id}",
       "updatedAt": "2026-09-02T09:31:35Z",
       "latestReleaseDate": "2026-09-02T09:31:35Z",
-      "trendingScore": 13215.0,
-      "popularityScore": 13215,
+      "trendingScore": 13220.0,
+      "popularityScore": 13220,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8057,7 +8058,7 @@
       "description": "\ud83c\udfb6 Song.link client to open songs from different platforms to your favourite one",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/acszo/Redomi",
-      "stargazersCount": 619,
+      "stargazersCount": 618,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8081,8 +8082,8 @@
       "releasesUrl": "https://api.github.com/repos/acszo/Redomi/releases{/id}",
       "updatedAt": "2026-09-01T12:42:44Z",
       "latestReleaseDate": "2026-09-01T12:42:44Z",
-      "trendingScore": 619.0,
-      "popularityScore": 619,
+      "trendingScore": 618.0,
+      "popularityScore": 618,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8139,7 +8140,7 @@
       "description": "Free Android reader for web novels, light novels, ranobe, webtoons & EPUB, FB2. 25+ sources, built-in Google/Gemini translator, TTS, offline reading, Cloudflare bypass. Alternative to LNReader & NovelDokusha.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HnDK0/NoveLA",
-      "stargazersCount": 125,
+      "stargazersCount": 126,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8163,8 +8164,8 @@
       "releasesUrl": "https://api.github.com/repos/HnDK0/NoveLA/releases{/id}",
       "updatedAt": "2026-08-31T01:43:19Z",
       "latestReleaseDate": "2026-08-31T01:43:19Z",
-      "trendingScore": 125.0,
-      "popularityScore": 125,
+      "trendingScore": 126.0,
+      "popularityScore": 126,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8215,7 +8216,7 @@
       "description": "Disable / Hide / Suspend / Uninstall Android apps without root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aistra0528/Hail",
-      "stargazersCount": 7836,
+      "stargazersCount": 7851,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8230,8 +8231,8 @@
       "releasesUrl": "https://api.github.com/repos/aistra0528/Hail/releases{/id}",
       "updatedAt": "2026-08-26T07:23:01Z",
       "latestReleaseDate": "2026-08-26T07:23:01Z",
-      "trendingScore": 7836.0,
-      "popularityScore": 7836,
+      "trendingScore": 7851.0,
+      "popularityScore": 7851,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8317,7 +8318,7 @@
       "description": "A sane music player built with media3 and material design library that is following android's standard strictly.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FoedusProgramme/Gramophone",
-      "stargazersCount": 2451,
+      "stargazersCount": 2453,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8335,8 +8336,8 @@
       "releasesUrl": "https://api.github.com/repos/FoedusProgramme/Gramophone/releases{/id}",
       "updatedAt": "2026-08-20T10:00:43Z",
       "latestReleaseDate": "2026-08-20T10:00:43Z",
-      "trendingScore": 2451.0,
-      "popularityScore": 2451,
+      "trendingScore": 2453.0,
+      "popularityScore": 2453,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8354,7 +8355,7 @@
       "description": "Open-source, ad-free Android multimedia recorder with background video recording, screen recording, live streaming, and remote camera control",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/anonfaded/FadCam",
-      "stargazersCount": 2986,
+      "stargazersCount": 2989,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8380,8 +8381,8 @@
       "releasesUrl": "https://api.github.com/repos/anonfaded/FadCam/releases{/id}",
       "updatedAt": "2026-08-17T23:04:17Z",
       "latestReleaseDate": "2026-08-17T23:04:17Z",
-      "trendingScore": 2986.0,
-      "popularityScore": 2986,
+      "trendingScore": 2989.0,
+      "popularityScore": 2989,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8437,7 +8438,7 @@
       "description": "An android app to compress image, video and audio files through ffmpeg before sharing them",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/caydey/ffshare",
-      "stargazersCount": 1162,
+      "stargazersCount": 1164,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8451,8 +8452,8 @@
       "releasesUrl": "https://api.github.com/repos/caydey/ffshare/releases{/id}",
       "updatedAt": "2026-08-14T12:32:41Z",
       "latestReleaseDate": "2026-08-14T12:32:41Z",
-      "trendingScore": 1162.0,
-      "popularityScore": 1162,
+      "trendingScore": 1164.0,
+      "popularityScore": 1164,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8470,7 +8471,7 @@
       "description": "Best Material You Design music player for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
-      "stargazersCount": 5448,
+      "stargazersCount": 5449,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8488,8 +8489,8 @@
       "releasesUrl": "https://api.github.com/repos/RetroMusicPlayer/RetroMusicPlayer/releases{/id}",
       "updatedAt": "2026-08-13T16:45:08Z",
       "latestReleaseDate": "2026-08-13T16:45:08Z",
-      "trendingScore": 5448.0,
-      "popularityScore": 5448,
+      "trendingScore": 5449.0,
+      "popularityScore": 5449,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8545,7 +8546,7 @@
       "description": "A simple, rational music player for android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OxygenCobalt/Auxio",
-      "stargazersCount": 4608,
+      "stargazersCount": 4611,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8570,8 +8571,8 @@
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
       "updatedAt": "2026-08-04T04:07:24Z",
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "trendingScore": 4608.0,
-      "popularityScore": 4608,
+      "trendingScore": 4611.0,
+      "popularityScore": 4611,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8668,7 +8669,7 @@
       "description": "Radio frequency scanner with recon and offensive capabilities",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thomasbuilds/Spectre",
-      "stargazersCount": 227,
+      "stargazersCount": 230,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8692,8 +8693,8 @@
       "releasesUrl": "https://api.github.com/repos/thomasbuilds/Spectre/releases{/id}",
       "updatedAt": "2026-07-30T10:47:15Z",
       "latestReleaseDate": "2026-07-30T10:47:15Z",
-      "trendingScore": 227.0,
-      "popularityScore": 227,
+      "trendingScore": 230.0,
+      "popularityScore": 230,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8746,7 +8747,7 @@
       "description": "\ud83d\udc8a Application to use ReVanced on Android ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ReVanced/revanced-manager",
-      "stargazersCount": 30503,
+      "stargazersCount": 30520,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8760,8 +8761,8 @@
       "releasesUrl": "https://api.github.com/repos/ReVanced/revanced-manager/releases{/id}",
       "updatedAt": "2026-07-29T18:19:18Z",
       "latestReleaseDate": "2026-07-29T18:19:18Z",
-      "trendingScore": 30503.0,
-      "popularityScore": 30503,
+      "trendingScore": 30520.0,
+      "popularityScore": 30520,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8825,7 +8826,7 @@
       "description": "Fcitx5 input method framework and engines ported to Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fcitx5-android/fcitx5-android",
-      "stargazersCount": 6043,
+      "stargazersCount": 6046,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8841,8 +8842,8 @@
       "releasesUrl": "https://api.github.com/repos/fcitx5-android/fcitx5-android/releases{/id}",
       "updatedAt": "2026-07-26T10:38:52Z",
       "latestReleaseDate": "2026-07-26T10:38:52Z",
-      "trendingScore": 6043.0,
-      "popularityScore": 6043,
+      "trendingScore": 6046.0,
+      "popularityScore": 6046,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -8939,7 +8940,7 @@
       "description": "\u62f7\u8d1d\u6f2b\u753b\u7684\u7b2c\u4e09\u65b9APP\uff0c\u4ec5\u63d0\u4f9b\u57fa\u7840\u529f\u80fd\uff0c\u66f4\u591a\u4e30\u5bcc\u529f\u80fd\u8bf7\u79fb\u6b65\u5b98\u65b9\u7248\u672c",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fumiama/copymanga",
-      "stargazersCount": 4446,
+      "stargazersCount": 4451,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8961,8 +8962,8 @@
       "releasesUrl": "https://api.github.com/repos/fumiama/copymanga/releases{/id}",
       "updatedAt": "2026-07-15T13:08:54Z",
       "latestReleaseDate": "2026-07-15T13:08:54Z",
-      "trendingScore": 4446.0,
-      "popularityScore": 4446,
+      "trendingScore": 4451.0,
+      "popularityScore": 4451,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9248,7 +9249,7 @@
       "description": "A beautiful notes app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OmGodse/Notally",
-      "stargazersCount": 2234,
+      "stargazersCount": 2236,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9261,8 +9262,8 @@
       "releasesUrl": "https://api.github.com/repos/OmGodse/Notally/releases{/id}",
       "updatedAt": "2026-05-16T15:17:57Z",
       "latestReleaseDate": "2026-05-16T15:17:57Z",
-      "trendingScore": 2234.0,
-      "popularityScore": 2234,
+      "trendingScore": 2236.0,
+      "popularityScore": 2236,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9456,7 +9457,7 @@
       "description": "All in one emulator on Android!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Swordfish90/Lemuroid",
-      "stargazersCount": 4620,
+      "stargazersCount": 4625,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9483,8 +9484,8 @@
       "releasesUrl": "https://api.github.com/repos/Swordfish90/Lemuroid/releases{/id}",
       "updatedAt": "2026-04-21T08:52:05Z",
       "latestReleaseDate": "2026-04-21T08:52:05Z",
-      "trendingScore": 4620.0,
-      "popularityScore": 4620,
+      "trendingScore": 4625.0,
+      "popularityScore": 4625,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9535,7 +9536,7 @@
       "description": "Android app by TrianguloY: URLCheck",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TrianguloY/URLCheck",
-      "stargazersCount": 2197,
+      "stargazersCount": 2198,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9548,8 +9549,8 @@
       "releasesUrl": "https://api.github.com/repos/TrianguloY/URLCheck/releases{/id}",
       "updatedAt": "2026-04-07T18:11:50Z",
       "latestReleaseDate": "2026-04-07T18:11:50Z",
-      "trendingScore": 2197.0,
-      "popularityScore": 2197,
+      "trendingScore": 2198.0,
+      "popularityScore": 2198,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9567,7 +9568,7 @@
       "description": "A comic app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/venera-app/venera",
-      "stargazersCount": 11687,
+      "stargazersCount": 11695,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9582,8 +9583,8 @@
       "releasesUrl": "https://api.github.com/repos/venera-app/venera/releases{/id}",
       "updatedAt": "2026-03-08T09:49:52Z",
       "latestReleaseDate": "2026-03-08T09:49:52Z",
-      "trendingScore": 11687.0,
-      "popularityScore": 11687,
+      "trendingScore": 11695.0,
+      "popularityScore": 11695,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9645,7 +9646,7 @@
       "description": "A realtime malware scanner (fork of Divestos version)| Maintained by: Hopefully Someone",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MaintainTeam/Hypatia",
-      "stargazersCount": 500,
+      "stargazersCount": 501,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9656,8 +9657,8 @@
       "releasesUrl": "https://api.github.com/repos/MaintainTeam/Hypatia/releases{/id}",
       "updatedAt": "2026-02-20T17:47:33Z",
       "latestReleaseDate": "2026-02-20T17:47:33Z",
-      "trendingScore": 500.0,
-      "popularityScore": 500,
+      "trendingScore": 501.0,
+      "popularityScore": 501,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9675,7 +9676,7 @@
       "description": "A practical and customizable launcher for launching your favorite apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Launcher",
-      "stargazersCount": 755,
+      "stargazersCount": 756,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9688,8 +9689,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Launcher/releases{/id}",
       "updatedAt": "2026-02-17T02:37:58Z",
       "latestReleaseDate": "2026-02-17T02:37:58Z",
-      "trendingScore": 755.0,
-      "popularityScore": 755,
+      "trendingScore": 756.0,
+      "popularityScore": 756,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9707,7 +9708,7 @@
       "description": "\u77ed\u4fe1\u8f6c\u53d1\u5668\u2014\u2014\u76d1\u63a7Android\u624b\u673a\u77ed\u4fe1\u3001\u6765\u7535\u3001APP\u901a\u77e5\uff0c\u5e76\u6839\u636e\u6307\u5b9a\u89c4\u5219\u8f6c\u53d1\u5230\u5176\u4ed6\u624b\u673a\uff1a\u9489\u9489\u7fa4\u81ea\u5b9a\u4e49\u673a\u5668\u4eba\u3001\u9489\u9489\u4f01\u4e1a\u5185\u673a\u5668\u4eba\u3001\u4f01\u4e1a\u5fae\u4fe1\u7fa4\u673a\u5668\u4eba\u3001\u98de\u4e66\u673a\u5668\u4eba\u3001\u4f01\u4e1a\u5fae\u4fe1\u5e94\u7528\u6d88\u606f\u3001\u90ae\u7bb1\u3001bark\u3001webhook\u3001Telegram\u673a\u5668\u4eba\u3001Server\u9171\u3001PushPlus\u3001\u624b\u673a\u77ed\u4fe1\u7b49\u3002\u5305\u62ec\u4e3b\u52a8\u63a7\u5236\u670d\u52a1\u7aef\u4e0e\u5ba2\u6237\u7aef\uff0c\u8ba9\u4f60\u8f7b\u677e\u8fdc\u7a0b\u53d1\u77ed\u4fe1\u3001\u67e5\u77ed\u4fe1\u3001\u67e5\u901a\u8bdd\u3001\u67e5\u8bdd\u7c3f\u3001\u67e5\u7535\u91cf\u7b49\u3002\uff08V3.0 \u65b0\u589e\uff09PS.\u8fd9\u4e2aAPK\u4e3b\u8981\u662f\u5b66\u4e60\u4e0e\u81ea\u7528\uff0c\u5982\u6709BUG\u8bf7\u63d0ISSUE\uff0c\u540c\u65f6\u6b22\u8fce\u5927\u5bb6\u63d0PR\u6307\u6b63",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pppscn/SmsForwarder",
-      "stargazersCount": 29700,
+      "stargazersCount": 29731,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9732,8 +9733,8 @@
       "releasesUrl": "https://api.github.com/repos/pppscn/SmsForwarder/releases{/id}",
       "updatedAt": "2026-02-14T01:03:00Z",
       "latestReleaseDate": "2026-02-14T01:03:00Z",
-      "trendingScore": 29700.0,
-      "popularityScore": 29700,
+      "trendingScore": 29731.0,
+      "popularityScore": 29731,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9751,7 +9752,7 @@
       "description": "A shadowsocks client for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/shadowsocks/shadowsocks-android",
-      "stargazersCount": 36900,
+      "stargazersCount": 36899,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9761,8 +9762,8 @@
       "releasesUrl": "https://api.github.com/repos/shadowsocks/shadowsocks-android/releases{/id}",
       "updatedAt": "2026-02-10T06:47:17Z",
       "latestReleaseDate": "2026-02-10T06:47:17Z",
-      "trendingScore": 36900.0,
-      "popularityScore": 36900,
+      "trendingScore": 36899.0,
+      "popularityScore": 36899,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9780,7 +9781,7 @@
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
-      "stargazersCount": 23744,
+      "stargazersCount": 23754,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9796,8 +9797,8 @@
       "releasesUrl": "https://api.github.com/repos/MatsuriDayo/NekoBoxForAndroid/releases{/id}",
       "updatedAt": "2026-02-09T03:55:00Z",
       "latestReleaseDate": "2026-02-09T03:55:00Z",
-      "trendingScore": 23744.0,
-      "popularityScore": 23744,
+      "trendingScore": 23754.0,
+      "popularityScore": 23754,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -9985,7 +9986,7 @@
       "description": "Easy and quick contact management with no ads, handles groups and favorites too.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Contacts",
-      "stargazersCount": 976,
+      "stargazersCount": 978,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -9998,8 +9999,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Contacts/releases{/id}",
       "updatedAt": "2026-01-30T20:46:35Z",
       "latestReleaseDate": "2026-01-30T20:46:35Z",
-      "trendingScore": 976.0,
-      "popularityScore": 976,
+      "trendingScore": 978.0,
+      "popularityScore": 978,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10089,7 +10090,7 @@
       "description": "An open-source keyboard for Android which respects your privacy. Currently in beta.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/florisboard/florisboard",
-      "stargazersCount": 8860,
+      "stargazersCount": 8864,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10102,8 +10103,8 @@
       "releasesUrl": "https://api.github.com/repos/florisboard/florisboard/releases{/id}",
       "updatedAt": "2026-01-23T00:13:12Z",
       "latestReleaseDate": "2026-01-23T00:13:12Z",
-      "trendingScore": 8860.0,
-      "popularityScore": 8860,
+      "trendingScore": 8864.0,
+      "popularityScore": 8864,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10121,7 +10122,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 764,
+      "stargazersCount": 765,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10147,8 +10148,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
       "updatedAt": "2026-01-18T13:36:44Z",
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "trendingScore": 764.0,
-      "popularityScore": 764,
+      "trendingScore": 765.0,
+      "popularityScore": 765,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10166,7 +10167,7 @@
       "description": "A minimalist android launcher to help you quit your phone addiction",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GeorgeClensy/Escape-Launcher",
-      "stargazersCount": 502,
+      "stargazersCount": 503,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10193,8 +10194,8 @@
       "releasesUrl": "https://api.github.com/repos/GeorgeClensy/Escape-Launcher/releases{/id}",
       "updatedAt": "2026-01-02T20:22:12Z",
       "latestReleaseDate": "2026-01-02T20:22:12Z",
-      "trendingScore": 502.0,
-      "popularityScore": 502,
+      "trendingScore": 503.0,
+      "popularityScore": 503,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10336,7 +10337,7 @@
       "description": "Book's Story \u2014 Material You eBook reader built with Jetpack Compose. Free & Open source & Ad-free, with extensive customization options and support for multiple file formats.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Acclorite/book-story",
-      "stargazersCount": 1458,
+      "stargazersCount": 1461,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10363,8 +10364,8 @@
       "releasesUrl": "https://api.github.com/repos/Acclorite/book-story/releases{/id}",
       "updatedAt": "2025-10-13T11:53:04Z",
       "latestReleaseDate": "2025-10-13T11:53:04Z",
-      "trendingScore": 1458.0,
-      "popularityScore": 1458,
+      "trendingScore": 1461.0,
+      "popularityScore": 1461,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10602,7 +10603,7 @@
       "description": "An Android keyboard that performs speech-to-text (STT/ASR) with OpenAI Whisper and input the recognized text; Supports English, Chinese, Japanese, etc. and even mixed languages.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/j3soon/whisper-to-input",
-      "stargazersCount": 146,
+      "stargazersCount": 147,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10629,8 +10630,8 @@
       "releasesUrl": "https://api.github.com/repos/j3soon/whisper-to-input/releases{/id}",
       "updatedAt": "2025-07-10T20:24:37Z",
       "latestReleaseDate": "2025-07-10T20:24:37Z",
-      "trendingScore": 146.0,
-      "popularityScore": 146,
+      "trendingScore": 147.0,
+      "popularityScore": 147,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10758,7 +10759,7 @@
       "description": "Android 1.0+ mini file explorer and manager",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/martinmimigames/little-file-explorer",
-      "stargazersCount": 646,
+      "stargazersCount": 647,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10778,8 +10779,8 @@
       "releasesUrl": "https://api.github.com/repos/martinmimigames/little-file-explorer/releases{/id}",
       "updatedAt": "2025-04-17T12:49:04Z",
       "latestReleaseDate": "2025-04-17T12:49:04Z",
-      "trendingScore": 646.0,
-      "popularityScore": 646,
+      "trendingScore": 647.0,
+      "popularityScore": 647,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -10869,7 +10870,7 @@
       "description": "",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/simondankelmann/Bluetooth-LE-Spam",
-      "stargazersCount": 5049,
+      "stargazersCount": 5051,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -10881,8 +10882,8 @@
       "releasesUrl": "https://api.github.com/repos/simondankelmann/Bluetooth-LE-Spam/releases{/id}",
       "updatedAt": "2025-01-22T09:29:51Z",
       "latestReleaseDate": "2025-01-22T09:29:51Z",
-      "trendingScore": 5049.0,
-      "popularityScore": 5049,
+      "trendingScore": 5051.0,
+      "popularityScore": 5051,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
