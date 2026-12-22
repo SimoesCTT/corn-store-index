@@ -5,7 +5,8 @@
   "price": 69.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/4gM00c0zIful8693INeUU00",
-  "download": "https://github.com/SimoesCTT/bundle-everything/releases"
+  "download": "https://github.com/SimoesCTT/bundle-everything/releases",
+  "description": "Every SimoesCTT app in one bundle \u2014 Android and Linux, one payment, no store taking a cut."
  },
  {
   "sku": "bundle-linux-pro",
@@ -13,7 +14,8 @@
   "price": 49.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/00wbIUaaidmd5Y11AFeUU01",
-  "download": "https://github.com/SimoesCTT/bundle-linux-pro/releases"
+  "download": "https://github.com/SimoesCTT/bundle-linux-pro/releases",
+  "description": "The Linux pro bundle: SimoesCTT desktop tools together for one price."
  },
  {
   "sku": "bundle-android",
@@ -21,7 +23,8 @@
   "price": 29.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/5kQ14gciqdmd3PTdjneUU02",
-  "download": "https://github.com/SimoesCTT/bundle-android/releases"
+  "download": "https://github.com/SimoesCTT/bundle-android/releases",
+  "description": "All SimoesCTT Android apps in one bundle \u2014 buy once, install direct."
  },
  {
   "sku": "constantine",
@@ -29,7 +32,8 @@
   "price": 29.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/eVq4gsaaiaa1bil1AFeUU03",
-  "download": "https://github.com/SimoesCTT/constantine/releases"
+  "download": "https://github.com/SimoesCTT/constantine/releases",
+  "description": "Robotics control software by SimoesCTT \u2014 fleet status, pose-graph and fault handling."
  },
  {
   "sku": "phase-forge",
@@ -37,7 +41,8 @@
   "price": 19.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/fZu6oAeqy6XPfyB4MReUU04",
-  "download": "https://github.com/SimoesCTT/phase-forge/releases"
+  "download": "https://github.com/SimoesCTT/phase-forge/releases",
+  "description": "Is it in sync? Phase-Forge checks phase alignment and timing sync."
  },
  {
   "sku": "sysadmin-audit",
@@ -45,7 +50,8 @@
   "price": 499.0,
   "currency": "SGD",
   "stripe": "https://buy.stripe.com/9B6aEQ96e2Hzbil6UZeUU05",
-  "download": "https://github.com/SimoesCTT/sysadmin-audit/releases"
+  "download": "https://github.com/SimoesCTT/sysadmin-audit/releases",
+  "description": "A one-off server audit: security, updates, exposure and hardening, reported plainly. We connect remotely with access you grant."
  },
  {
   "sku": "sysadmin-watchtower",
@@ -53,7 +59,8 @@
   "price": 299.0,
   "currency": "SGD",
   "stripe": "https://buy.stripe.com/5kQcMY96eeqh9ad7Z3eUU06",
-  "download": "https://github.com/SimoesCTT/sysadmin-watchtower/releases"
+  "download": "https://github.com/SimoesCTT/sysadmin-watchtower/releases",
+  "description": "Ongoing server watching per server \u2014 monitoring, alerts and monthly reporting."
  },
  {
   "sku": "astrodash",
@@ -61,7 +68,8 @@
   "price": 3.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/9B628k2HQ81T0DH6UZeUU07",
-  "download": "https://github.com/SimoesCTT/astrodash/releases"
+  "download": "https://github.com/SimoesCTT/astrodash/releases",
+  "description": "Native Android space-weather dashboard: ISS tracking, geomagnetic Kp indices and atmospheric telemetry in real time."
  },
  {
   "sku": "cob-player",
@@ -69,7 +77,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/4gMdR2bemgypfyB7Z3eUU08",
-  "download": "https://github.com/SimoesCTT/cob-player/releases"
+  "download": "https://github.com/SimoesCTT/cob-player/releases",
+  "description": "Corn-themed Android media player with universal codecs, SMB/SFTP and cross-device resume."
  },
  {
   "sku": "freedom-file-manager",
@@ -77,7 +86,8 @@
   "price": 2.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/00w8wIciq6XPaehfrveUU09",
-  "download": "https://github.com/SimoesCTT/freedom-file-manager/releases"
+  "download": "https://github.com/SimoesCTT/freedom-file-manager/releases",
+  "description": "A free, open Android file manager \u2014 browse, move and manage files without ads or accounts."
  },
  {
   "sku": "line16",
@@ -85,7 +95,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/9B63cofuC4PH5Y1enreUU0a",
-  "download": "https://github.com/SimoesCTT/line16/releases"
+  "download": "https://github.com/SimoesCTT/line16/releases",
+  "description": "SimoesCTT Android app, direct from the builder."
  },
  {
   "sku": "mars-clock",
@@ -93,7 +104,8 @@
   "price": 2.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/3cI28k6Y61DvaehdjneUU0b",
-  "download": "https://github.com/SimoesCTT/mars-clock/releases"
+  "download": "https://github.com/SimoesCTT/mars-clock/releases",
+  "description": "Mars time on Android \u2014 a clock for the red planet, not just Earth."
  },
  {
   "sku": "medphase",
@@ -101,7 +113,8 @@
   "price": 9.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/cNi3co5U2aa1fyB6UZeUU0c",
-  "download": "https://github.com/SimoesCTT/medphase/releases"
+  "download": "https://github.com/SimoesCTT/medphase/releases",
+  "description": "Medical phase/timing app by SimoesCTT. Research and education use, not a diagnostic device."
  },
  {
   "sku": "mill",
@@ -109,7 +122,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/bJe5kweqy81T9ad4MReUU0d",
-  "download": "https://github.com/SimoesCTT/mill/releases"
+  "download": "https://github.com/SimoesCTT/mill/releases",
+  "description": "SimoesCTT Android app, direct from the builder."
  },
  {
   "sku": "neurocardia",
@@ -117,7 +131,8 @@
   "price": 19.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/eVq7sE4PY2HzgCFenreUU0e",
-  "download": "https://github.com/SimoesCTT/neurocardia/releases"
+  "download": "https://github.com/SimoesCTT/neurocardia/releases",
+  "description": "On-device ECG analyzer for a hospital/clinic tablet. No cloud, no telemetry. Research/education, not diagnostic."
  },
  {
   "sku": "niblet",
@@ -125,7 +140,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/aFadR282a95X725cfjeUU0f",
-  "download": "https://github.com/SimoesCTT/niblet/releases"
+  "download": "https://github.com/SimoesCTT/niblet/releases",
+  "description": "SimoesCTT Android app, direct from the builder."
  },
  {
   "sku": "phaseflow",
@@ -133,7 +149,8 @@
   "price": 9.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/dRm9AMciqdmdfyB5QVeUU0g",
-  "download": "https://github.com/SimoesCTT/phaseflow/releases"
+  "download": "https://github.com/SimoesCTT/phaseflow/releases",
+  "description": "Is it in sync? PhaseFlow tracks flow phase and timing alignment."
  },
  {
   "sku": "phasescope",
@@ -141,7 +158,8 @@
   "price": 7.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/9B600c3LU95X5Y1937eUU0h",
-  "download": "https://github.com/SimoesCTT/phasescope/releases"
+  "download": "https://github.com/SimoesCTT/phasescope/releases",
+  "description": "Is it in sync? PhaseScope visualizes phase and signal alignment."
  },
  {
   "sku": "phasevib",
@@ -149,7 +167,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/6oU14g3LUful1HL3INeUU0i",
-  "download": "https://github.com/SimoesCTT/phasevib/releases"
+  "download": "https://github.com/SimoesCTT/phasevib/releases",
+  "description": "Is it in sync? PhaseVib checks vibration phase and alignment."
  },
  {
   "sku": "spore",
@@ -157,7 +176,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/fZu7sE0zIgyp9ada7beUU0j",
-  "download": "https://github.com/SimoesCTT/spore/releases"
+  "download": "https://github.com/SimoesCTT/spore/releases",
+  "description": "SimoesCTT Android app, direct from the builder."
  },
  {
   "sku": "vega-calc",
@@ -165,7 +185,8 @@
   "price": 5.0,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/aFadR2aaici95Y16UZeUU0k",
-  "download": "https://github.com/SimoesCTT/vega-calc/releases"
+  "download": "https://github.com/SimoesCTT/vega-calc/releases",
+  "description": "Scientific calculator with a keystroke state machine \u2014 no expression parser, so 2+3x4=20, exactly like the real thing. Android and Linux GUI."
  },
  {
   "sku": "navier-stokes",
@@ -173,7 +194,8 @@
   "price": 9.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/9B6bIUbem1Dv869bbfeUU0l",
-  "download": "https://github.com/SimoesCTT/navier-stokes/releases"
+  "download": "https://github.com/SimoesCTT/navier-stokes/releases",
+  "description": "CTT Navier-Stokes solver \u2014 fluid-flow simulation by SimoesCTT."
  },
  {
   "sku": "ctt-audio-recorder",
@@ -181,7 +203,8 @@
   "price": 4.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/cNi14g4PYful4TXbbfeUU0m",
-  "download": "https://github.com/SimoesCTT/ctt-audio-recorder/releases"
+  "download": "https://github.com/SimoesCTT/ctt-audio-recorder/releases",
+  "description": "Straightforward Android audio recorder by SimoesCTT, no ads theatre."
  },
  {
   "sku": "trump-slingshot",
@@ -189,6 +212,7 @@
   "price": 2.99,
   "currency": "USD",
   "stripe": "https://buy.stripe.com/00weV61DM3LDdqtcfjeUU0n",
-  "download": "https://github.com/SimoesCTT/trump-slingshot/releases"
+  "download": "https://github.com/SimoesCTT/trump-slingshot/releases",
+  "description": "Parody slingshot game. Fling, laugh, repeat."
  }
 ]

@@ -15,13 +15,15 @@ function bindTracking(root) {
 
 function renderProducts() {
   const q = $("search").value.toLowerCase(), sort = $("sort").value;
-  let list = products.filter(p => p.name.toLowerCase().includes(q));
+  let list = products.filter(p =>
+    (p.name+" "+(p.description||"")).toLowerCase().includes(q));
   if (sort === "low") list.sort((a,b)=>a.price-b.price);
   else if (sort === "high") list.sort((a,b)=>b.price-a.price);
   else list.sort((a,b)=>a.name.localeCompare(b.name));
   $("apps").innerHTML = list.map(p => `
    <article class="card">
     <h3>${esc(p.name)}</h3>
+    <p class="desc">${esc(p.description || "")}</p>
     <div class="price">${money(p)} <small>one-time · Stripe</small></div>
     <div class="row">
      <a class="buy" href="${esc(p.stripe)}" data-track="buy_click" data-sku="${esc(p.sku)}">Buy</a>
@@ -56,7 +58,7 @@ function renderCatalog() {
      <div><h3>${esc(a.label || a.package)}</h3>
      <p class="pkg">${esc(a.repo || a.package)}</p></div>
     </div>
-    <p class="desc">${esc(a.description || "No description.")}</p>
+    <p class="desc">${esc(a.description || ((a.label||a.package)+" — FOSS Android app from "+(a.repo||"GitHub")+", free direct download."))}</p>
     <p class="meta">${[a.versionName&&"v"+a.versionName, mb(a.apk_size),
       a.stars&&"★ "+a.stars, a.license].filter(Boolean).map(esc).join(" · ")}</p>
     <div class="row">
