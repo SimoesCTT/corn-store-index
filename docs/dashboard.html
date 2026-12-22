@@ -1,38 +1,84 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corn Store dashboard</title><link rel="stylesheet" href="style.css"></head>
+<title>Corn Store — stats dashboard</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
-<h1 style="font-size:2.2rem">🌽 Store dashboard</h1>
-<p>First-party traffic, downloads, buy clicks and leads logged by this
-browser. Point <code>CORN_ANALYTICS_ENDPOINT</code> /
-<code>CORN_LEAD_ENDPOINT</code> at a collector to aggregate across visitors.</p>
-<div class="stats" id="summary"></div>
-<h2>By product</h2><div id="byproduct"></div>
-<h2>Leads</h2><div id="leads"></div>
-<p><button class="btn gold" id="csv">Export events CSV</button>
-<button class="btn ghost" id="leadcsv">Export leads CSV</button></p>
 <p><a href="index.html">← Back to store</a></p>
+<h1 style="font-size:2.4rem">📊 Corn Store stats</h1>
+<p>Traffic, downloads, buy clicks and leads logged first-party by this
+browser, plus live catalog size. Point
+<code>CORN_ANALYTICS_ENDPOINT</code> / <code>CORN_LEAD_ENDPOINT</code>
+at a collector to aggregate across all visitors.</p>
+
+<section class="stat-grid" id="summary" aria-live="polite">
+ <div class="stat-card"><b id="st-visitors">0</b><span>Visitors (this browser)</span></div>
+ <div class="stat-card"><b id="st-events">0</b><span>Events</span></div>
+ <div class="stat-card"><b id="st-downloads">0</b><span>Download clicks</span></div>
+ <div class="stat-card"><b id="st-buys">0</b><span>Buy clicks</span></div>
+ <div class="stat-card"><b id="st-leads">0</b><span>Leads</span></div>
+ <div class="stat-card"><b id="st-catalog">…</b><span>Apps in scraped catalog</span></div>
+ <div class="stat-card"><b id="st-priced">…</b><span>Priced SimoesCTT apps</span></div>
+ <div class="stat-card"><b id="st-updated">…</b><span>Catalog updated</span></div>
+</section>
+<p id="dash-note" class="section-sub"></p>
+<p><button class="btn gold" id="refresh">↻ Refresh stats</button>
+<button class="btn ghost" id="csv">Export events CSV</button>
+<button class="btn ghost" id="leadcsv">Export leads CSV</button></p>
+
+<h2>By product / app</h2><div id="byproduct"><p>No clicks logged yet in this browser — browse the store and download or buy something, then refresh.</p></div>
+<h2>Recent events</h2><div id="recent"><p>No events yet.</p></div>
+<h2>Leads</h2><div id="leads"><p>No leads yet in this browser.</p></div>
+<p><a href="index.html">← Back to store</a> · <a href="index.json">Catalog index.json</a></p>
 </main>
 <script src="analytics.js"></script>
 <script>
-const events=JSON.parse(localStorage.getItem(CornAnalytics.LOG_KEY)||"[]");
-const leads=JSON.parse(localStorage.getItem(CornAnalytics.LEAD_KEY)||"[]");
-const s=CornAnalytics.summarise(events);
-document.getElementById("summary").innerHTML=
- [["Visitors",s.visitorCount],["Events",s.total],["Downloads",s.downloads],
-  ["Buy clicks",s.buys],["Leads",s.leads]]
- .map(([k,v])=>`<span><b>${v}</b>${k}</span>`).join("");
-document.getElementById("byproduct").innerHTML="<table><tr><th>SKU</th><th>Events</th></tr>"+
- Object.entries(s.byProduct).sort((a,b)=>b[1]-a[1])
- .map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join("")+"</table>";
-document.getElementById("leads").innerHTML=leads.length?
- "<table><tr><th>When</th><th>Email</th><th>Interest</th><th>Source</th></tr>"+
- leads.map(l=>`<tr><td>${l.ts}</td><td>${l.email}</td><td>${l.interest||""}</td><td>${(l.utm||{}).utm_source||l.referrer||""}</td></tr>`).join("")+"</table>"
- :"<p>No leads yet in this browser.</p>";
+"use strict";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
+  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function read(key){ try { return JSON.parse(localStorage.getItem(key)||"[]"); }
+  catch(e){ return []; } }
+let events = [], leads = [];
+function render(){
+  events = read(CornAnalytics.LOG_KEY);
+  leads = read(CornAnalytics.LEAD_KEY);
+  const s = CornAnalytics.summarise(events);
+  const set = (id,v)=>{ document.getElementById(id).textContent = v; };
+  set("st-visitors", s.visitorCount); set("st-events", s.total);
+  set("st-downloads", s.downloads); set("st-buys", s.buys);
+  set("st-leads", leads.length);
+  document.getElementById("dash-note").textContent = s.total
+    ? "Showing first-party events stored in this browser. A collector endpoint aggregates every visitor."
+    : "No events in this browser yet — the cards above will fill as you browse, download and buy. Catalog stats load live below.";
+  const rows = Object.entries(s.byProduct).sort((a,b)=>b[1]-a[1]);
+  document.getElementById("byproduct").innerHTML = rows.length ?
+    "<table><tr><th>Product / app</th><th>Events</th></tr>" +
+    rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v}</td></tr>`).join("") + "</table>"
+    : "<p>No clicks logged yet in this browser — browse the store and download or buy something, then refresh.</p>";
+  document.getElementById("recent").innerHTML = events.length ?
+    "<table><tr><th>When</th><th>Event</th><th>Product / app</th><th>Source</th></tr>" +
+    events.slice(-20).reverse().map(e=>`<tr><td>${esc(e.ts)}</td><td>${esc(e.type)}</td><td>${esc(e.sku||"")}</td><td>${esc((e.utm||{}).utm_source||e.referrer||"")}</td></tr>`).join("") + "</table>"
+    : "<p>No events yet.</p>";
+  document.getElementById("leads").innerHTML = leads.length ?
+    "<table><tr><th>When</th><th>Email</th><th>Interest</th><th>Source</th></tr>" +
+    leads.map(l=>`<tr><td>${esc(l.ts)}</td><td>${esc(l.email)}</td><td>${esc(l.interest||"")}</td><td>${esc((l.utm||{}).utm_source||l.referrer||"")}</td></tr>`).join("") + "</table>"
+    : "<p>No leads yet in this browser.</p>";
+}
+function catalogStats(){
+  fetch("index.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+    document.getElementById("st-catalog").textContent = d.count ?? (d.apps||[]).length;
+    document.getElementById("st-updated").textContent =
+      String(d.generated_at||"").slice(0,10) || "—";
+  }).catch(()=>{ document.getElementById("st-catalog").textContent = "—"; });
+  fetch("products.json").then(r=>r.json()).then(d=>{
+    document.getElementById("st-priced").textContent = d.length;
+  }).catch(()=>{});
+}
 function dl(name,text){const a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));
  a.download=name;a.click();}
-document.getElementById("csv").onclick=()=>dl("cornstore-events.csv",CornAnalytics.toCsv(events));
-document.getElementById("leadcsv").onclick=()=>dl("cornstore-leads.csv",
- "ts,name,email,interest,utm_source\n"+leads.map(l=>[l.ts,l.name||"",l.email,l.interest||"", (l.utm||{}).utm_source||""].join(",")).join("\n"));
+document.getElementById("refresh").onclick = ()=>{ render(); catalogStats(); };
+document.getElementById("csv").onclick = ()=>dl("cornstore-events.csv",CornAnalytics.toCsv(events));
+document.getElementById("leadcsv").onclick = ()=>dl("cornstore-leads.csv",
+ "ts,name,email,interest,utm_source\n"+leads.map(l=>[l.ts,l.name||"",l.email,l.interest||"", (l.utm||{}).utm_source||""]
+ .map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n"));
+render(); catalogStats();
 </script></body></html>

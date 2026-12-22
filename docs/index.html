@@ -1,31 +1,60 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corn Store — SimoesCTT apps, priced and direct</title>
-<meta name="description" content="Buy SimoesCTT Android and Linux apps direct via Stripe. No ads, no accounts, no middleman taking a cut.">
+<title>Corn Store — FOSS Android catalog + SimoesCTT apps direct</title>
+<meta name="description" content="Corn Store: a daily-scraped catalog of FOSS Android apps from GitHub Releases, plus SimoesCTT apps priced direct via Stripe. No ads, no accounts, no middleman.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header class="hero">
  <div class="corn" aria-hidden="true">🌽</div>
  <h1>Corn Store</h1>
- <p class="tag">SimoesCTT apps, direct from the builder. Priced in the open,
- paid through Stripe, delivered without a landlord.</p>
+ <p class="tag">A daily-scraped catalog of FOSS Android apps from GitHub
+ Releases — plus SimoesCTT apps direct from the builder, priced in the
+ open and paid through Stripe. No landlord taking a cut.</p>
  <div class="hero-cta">
-  <a class="btn gold" href="#apps" data-track="cta_click" data-sku="browse">Browse apps</a>
+  <a class="btn gold" href="#catalog-section" data-track="cta_click" data-sku="browse-catalog">Browse catalog</a>
+  <a class="btn ghost" href="#featured" data-track="cta_click" data-sku="browse">SimoesCTT apps</a>
+  <a class="btn ghost" href="dashboard.html" data-track="cta_click" data-sku="dashboard">📊 Stats dashboard</a>
   <a class="btn ghost" href="#leads" data-track="cta_click" data-sku="lead">Get release alerts</a>
  </div>
- <div class="stats" id="stats"></div>
+ <div class="stats" id="stats">
+  <span><b>…</b>apps in catalog</span>
+  <span><b>…</b>priced SimoesCTT apps</span>
+ </div>
 </header>
 <main>
- <section class="controls">
-  <input id="search" type="search" placeholder="Search apps…" aria-label="Search apps">
-  <select id="sort" aria-label="Sort">
-   <option value="name">Name A–Z</option>
-   <option value="low">Price low → high</option>
-   <option value="high">Price high → low</option>
-  </select>
+ <section id="featured">
+  <h2 class="section-title">⭐ SimoesCTT — priced, direct via Stripe</h2>
+  <section class="controls">
+   <input id="search" type="search" placeholder="Search SimoesCTT apps…" aria-label="Search SimoesCTT apps">
+   <select id="sort" aria-label="Sort priced apps">
+    <option value="name">Name A–Z</option>
+    <option value="low">Price low → high</option>
+    <option value="high">Price high → low</option>
+   </select>
+  </section>
+  <section id="apps" class="grid" aria-live="polite"></section>
  </section>
- <section id="apps" class="grid" aria-live="polite"></section>
+
+ <section id="catalog-section">
+  <h2 class="section-title">🌽 Full catalog — scraped FOSS Android apps</h2>
+  <p class="section-sub">Every app below is scraped daily from GitHub
+  Releases, signature-verified, and indexed in
+  <a href="index.json">index.json</a> for the Corn Store client and
+  Obtainium. Downloads go straight to the developer's release — free.</p>
+  <section class="controls">
+   <input id="cat-search" type="search" placeholder="Search catalog: name, package, repo, topic…" aria-label="Search catalog">
+   <select id="cat-sort" aria-label="Sort catalog">
+    <option value="recent">Recently updated</option>
+    <option value="name">Name A–Z</option>
+    <option value="stars">Most stars</option>
+   </select>
+  </section>
+  <div id="chips" class="chips"></div>
+  <p id="cat-count" class="section-sub" role="status">Loading catalog…</p>
+  <section id="catalog" class="grid" aria-live="polite"></section>
+  <p style="text-align:center"><button class="btn gold" id="cat-more" style="display:none">Show more apps</button></p>
+ </section>
 
  <section id="leads" class="leadbox">
   <h2>Release alerts &amp; lead list</h2>
@@ -44,11 +73,12 @@
 </main>
 <footer>
  <span>Corn Store · SimoesCTT · Americo Simoes</span>
- <span><a href="dashboard.html">Store dashboard</a> ·
+ <span><a href="dashboard.html">📊 Store dashboard</a> ·
+ <a href="index.json">Catalog index.json</a> ·
  <a href="https://github.com/SimoesCTT/corn-store-index">Source</a></span>
- <p class="fine">Prices in USD unless marked S$. Payment by Stripe.
- First-party visit/download logging only — see dashboard. No refunds
- policy is stated on each Stripe checkout.</p>
+ <p class="fine">Catalog apps are free downloads from their developers'
+ GitHub releases. SimoesCTT prices in USD unless marked S$, payment by
+ Stripe. First-party visit/download logging only — see dashboard.</p>
 </footer>
 <script>window.CORN_ANALYTICS_ENDPOINT=window.CORN_ANALYTICS_ENDPOINT||"";window.CORN_LEAD_ENDPOINT=window.CORN_LEAD_ENDPOINT||"";</script>
 <script src="analytics.js"></script>
