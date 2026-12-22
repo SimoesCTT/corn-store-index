@@ -1,56 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corn Store — FOSS Android App Index</title>
-<meta name="description" content="A daily-updated index of free and open-source Android apps distributed via GitHub Releases. No accounts, no ads, no tracking.">
-<link rel="icon" href="corn.png">
-<link rel="stylesheet" href="style.css">
-</head>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corn Store — SimoesCTT apps, priced and direct</title>
+<meta name="description" content="Buy SimoesCTT Android and Linux apps direct via Stripe. No ads, no accounts, no middleman taking a cut.">
+<link rel="stylesheet" href="style.css"></head>
 <body>
-<div class="wrap">
+<header class="hero">
+ <div class="corn" aria-hidden="true">🌽</div>
+ <h1>Corn Store</h1>
+ <p class="tag">SimoesCTT apps, direct from the builder. Priced in the open,
+ paid through Stripe, delivered without a landlord.</p>
+ <div class="hero-cta">
+  <a class="btn gold" href="#apps" data-track="cta_click" data-sku="browse">Browse apps</a>
+  <a class="btn ghost" href="#leads" data-track="cta_click" data-sku="lead">Get release alerts</a>
+ </div>
+ <div class="stats" id="stats"></div>
+</header>
+<main>
+ <section class="controls">
+  <input id="search" type="search" placeholder="Search apps…" aria-label="Search apps">
+  <select id="sort" aria-label="Sort">
+   <option value="name">Name A–Z</option>
+   <option value="low">Price low → high</option>
+   <option value="high">Price high → low</option>
+  </select>
+ </section>
+ <section id="apps" class="grid" aria-live="polite"></section>
 
-  <header class="site" id="header-top">
-    <div class="title-row">
-      <h1>Corn Store</h1>
-      <a class="btn-paper" href="whitepaper.html">White paper</a>
-    </div>
-    <p class="tagline">A daily-updated index of free and open-source Android apps. No accounts, no ads, no tracking.</p>
-    <div class="stats" id="stats"></div>
-  </header>
-
-  <div class="controls" id="controls">
-    <input id="search" class="search" type="search" placeholder="Search apps, packages, topics…" autocomplete="off" spellcheck="false">
-    <select id="sort" class="sort">
-      <option value="recent">Recently updated</option>
-      <option value="name">Name (A–Z)</option>
-      <option value="downloads">Most downloads</option>
-      <option value="stars">Most stars</option>
-    </select>
-  </div>
-
-  <div class="chips" id="chips"></div>
-
-  <div class="apps" id="apps">
-    <div class="empty">Loading…</div>
-  </div>
-
-  <footer class="site">
-    <span>
-      <a href="about.html">About</a> ·
-      <a href="submit.html">Submit an app</a> ·
-      <a href="whitepaper.html">White paper</a> ·
-      <a href="contact.html">Contact</a> ·
-      <a href="privacy.html">Privacy</a> ·
-      <a href="terms.html">Terms</a> ·
-      <a href="license.html">License</a> ·
-      <a href="https://github.com/SimoesCTT/corn-store-index">Source</a>
-    </span>
-    <span>GPL-3.0-or-later</span>
-  </footer>
-
-</div>
+ <section id="leads" class="leadbox">
+  <h2>Release alerts &amp; lead list</h2>
+  <p>New apps, price drops, bundle deals. One email when there is
+     something worth your time — no spam theatre.</p>
+  <form id="lead-form">
+   <input name="name" placeholder="Name (optional)" autocomplete="name">
+   <input name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+   <select name="interest" id="interest"></select>
+   <label class="consent"><input type="checkbox" name="consent" required>
+     Email me about SimoesCTT releases. Unsubscribe any time.</label>
+   <button class="btn gold" type="submit">Join the list</button>
+   <p id="lead-msg" role="status"></p>
+  </form>
+ </section>
+</main>
+<footer>
+ <span>Corn Store · SimoesCTT · Americo Simoes</span>
+ <span><a href="dashboard.html">Store dashboard</a> ·
+ <a href="https://github.com/SimoesCTT/corn-store-index">Source</a></span>
+ <p class="fine">Prices in USD unless marked S$. Payment by Stripe.
+ First-party visit/download logging only — see dashboard. No refunds
+ policy is stated on each Stripe checkout.</p>
+</footer>
+<script>window.CORN_ANALYTICS_ENDPOINT=window.CORN_ANALYTICS_ENDPOINT||"";window.CORN_LEAD_ENDPOINT=window.CORN_LEAD_ENDPOINT||"";</script>
+<script src="analytics.js"></script>
 <script src="app.js"></script>
-</body>
-</html>
+</body></html>

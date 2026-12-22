@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corn Store dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1 style="font-size:2.2rem">🌽 Store dashboard</h1>
+<p>First-party traffic, downloads, buy clicks and leads logged by this
+browser. Point <code>CORN_ANALYTICS_ENDPOINT</code> /
+<code>CORN_LEAD_ENDPOINT</code> at a collector to aggregate across visitors.</p>
+<div class="stats" id="summary"></div>
+<h2>By product</h2><div id="byproduct"></div>
+<h2>Leads</h2><div id="leads"></div>
+<p><button class="btn gold" id="csv">Export events CSV</button>
+<button class="btn ghost" id="leadcsv">Export leads CSV</button></p>
+<p><a href="index.html">← Back to store</a></p>
+</main>
+<script src="analytics.js"></script>
+<script>
+const events=JSON.parse(localStorage.getItem(CornAnalytics.LOG_KEY)||"[]");
+const leads=JSON.parse(localStorage.getItem(CornAnalytics.LEAD_KEY)||"[]");
+const s=CornAnalytics.summarise(events);
+document.getElementById("summary").innerHTML=
+ [["Visitors",s.visitorCount],["Events",s.total],["Downloads",s.downloads],
+  ["Buy clicks",s.buys],["Leads",s.leads]]
+ .map(([k,v])=>`<span><b>${v}</b>${k}</span>`).join("");
+document.getElementById("byproduct").innerHTML="<table><tr><th>SKU</th><th>Events</th></tr>"+
+ Object.entries(s.byProduct).sort((a,b)=>b[1]-a[1])
+ .map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join("")+"</table>";
+document.getElementById("leads").innerHTML=leads.length?
+ "<table><tr><th>When</th><th>Email</th><th>Interest</th><th>Source</th></tr>"+
+ leads.map(l=>`<tr><td>${l.ts}</td><td>${l.email}</td><td>${l.interest||""}</td><td>${(l.utm||{}).utm_source||l.referrer||""}</td></tr>`).join("")+"</table>"
+ :"<p>No leads yet in this browser.</p>";
+function dl(name,text){const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));
+ a.download=name;a.click();}
+document.getElementById("csv").onclick=()=>dl("cornstore-events.csv",CornAnalytics.toCsv(events));
+document.getElementById("leadcsv").onclick=()=>dl("cornstore-leads.csv",
+ "ts,name,email,interest,utm_source\n"+leads.map(l=>[l.ts,l.name||"",l.email,l.interest||"", (l.utm||{}).utm_source||""].join(",")).join("\n"));
+</script></body></html>

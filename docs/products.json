@@ -1,0 +1,194 @@
+[
+ {
+  "sku": "bundle-everything",
+  "name": "SimoesCTT Everything Bundle",
+  "price": 69.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/4gM00c0zIful8693INeUU00",
+  "download": "https://github.com/SimoesCTT/bundle-everything/releases"
+ },
+ {
+  "sku": "bundle-linux-pro",
+  "name": "SimoesCTT Linux Pro Bundle",
+  "price": 49.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/00wbIUaaidmd5Y11AFeUU01",
+  "download": "https://github.com/SimoesCTT/bundle-linux-pro/releases"
+ },
+ {
+  "sku": "bundle-android",
+  "name": "SimoesCTT Android Bundle",
+  "price": 29.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/5kQ14gciqdmd3PTdjneUU02",
+  "download": "https://github.com/SimoesCTT/bundle-android/releases"
+ },
+ {
+  "sku": "constantine",
+  "name": "Constantine",
+  "price": 29.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/eVq4gsaaiaa1bil1AFeUU03",
+  "download": "https://github.com/SimoesCTT/constantine/releases"
+ },
+ {
+  "sku": "phase-forge",
+  "name": "Phase-Forge - Is it in sync?",
+  "price": 19.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/fZu6oAeqy6XPfyB4MReUU04",
+  "download": "https://github.com/SimoesCTT/phase-forge/releases"
+ },
+ {
+  "sku": "sysadmin-audit",
+  "name": "AI Sysadmin - Server Audit",
+  "price": 499.0,
+  "currency": "SGD",
+  "stripe": "https://buy.stripe.com/9B6aEQ96e2Hzbil6UZeUU05",
+  "download": "https://github.com/SimoesCTT/sysadmin-audit/releases"
+ },
+ {
+  "sku": "sysadmin-watchtower",
+  "name": "AI Sysadmin - Watchtower (per server)",
+  "price": 299.0,
+  "currency": "SGD",
+  "stripe": "https://buy.stripe.com/5kQcMY96eeqh9ad7Z3eUU06",
+  "download": "https://github.com/SimoesCTT/sysadmin-watchtower/releases"
+ },
+ {
+  "sku": "astrodash",
+  "name": "AstroDash",
+  "price": 3.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/9B628k2HQ81T0DH6UZeUU07",
+  "download": "https://github.com/SimoesCTT/astrodash/releases"
+ },
+ {
+  "sku": "cob-player",
+  "name": "Cob Player",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/4gMdR2bemgypfyB7Z3eUU08",
+  "download": "https://github.com/SimoesCTT/cob-player/releases"
+ },
+ {
+  "sku": "freedom-file-manager",
+  "name": "Freedom File Manager",
+  "price": 2.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/00w8wIciq6XPaehfrveUU09",
+  "download": "https://github.com/SimoesCTT/freedom-file-manager/releases"
+ },
+ {
+  "sku": "line16",
+  "name": "Line16",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/9B63cofuC4PH5Y1enreUU0a",
+  "download": "https://github.com/SimoesCTT/line16/releases"
+ },
+ {
+  "sku": "mars-clock",
+  "name": "Mars Clock",
+  "price": 2.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/3cI28k6Y61DvaehdjneUU0b",
+  "download": "https://github.com/SimoesCTT/mars-clock/releases"
+ },
+ {
+  "sku": "medphase",
+  "name": "MedPhase",
+  "price": 9.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/cNi3co5U2aa1fyB6UZeUU0c",
+  "download": "https://github.com/SimoesCTT/medphase/releases"
+ },
+ {
+  "sku": "mill",
+  "name": "Mill",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/bJe5kweqy81T9ad4MReUU0d",
+  "download": "https://github.com/SimoesCTT/mill/releases"
+ },
+ {
+  "sku": "neurocardia",
+  "name": "NeuroCardia",
+  "price": 19.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/eVq7sE4PY2HzgCFenreUU0e",
+  "download": "https://github.com/SimoesCTT/neurocardia/releases"
+ },
+ {
+  "sku": "niblet",
+  "name": "Niblet",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/aFadR282a95X725cfjeUU0f",
+  "download": "https://github.com/SimoesCTT/niblet/releases"
+ },
+ {
+  "sku": "phaseflow",
+  "name": "PhaseFlow - Is it in sync?",
+  "price": 9.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/dRm9AMciqdmdfyB5QVeUU0g",
+  "download": "https://github.com/SimoesCTT/phaseflow/releases"
+ },
+ {
+  "sku": "phasescope",
+  "name": "PhaseScope - Is it in sync?",
+  "price": 7.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/9B600c3LU95X5Y1937eUU0h",
+  "download": "https://github.com/SimoesCTT/phasescope/releases"
+ },
+ {
+  "sku": "phasevib",
+  "name": "PhaseVib - Is it in sync?",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/6oU14g3LUful1HL3INeUU0i",
+  "download": "https://github.com/SimoesCTT/phasevib/releases"
+ },
+ {
+  "sku": "spore",
+  "name": "SPORE",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/fZu7sE0zIgyp9ada7beUU0j",
+  "download": "https://github.com/SimoesCTT/spore/releases"
+ },
+ {
+  "sku": "vega-calc",
+  "name": "Vega-Calc",
+  "price": 5.0,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/aFadR2aaici95Y16UZeUU0k",
+  "download": "https://github.com/SimoesCTT/vega-calc/releases"
+ },
+ {
+  "sku": "navier-stokes",
+  "name": "CTT Navier-Stokes Solver",
+  "price": 9.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/9B6bIUbem1Dv869bbfeUU0l",
+  "download": "https://github.com/SimoesCTT/navier-stokes/releases"
+ },
+ {
+  "sku": "ctt-audio-recorder",
+  "name": "CTT Audio Recorder",
+  "price": 4.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/cNi14g4PYful4TXbbfeUU0m",
+  "download": "https://github.com/SimoesCTT/ctt-audio-recorder/releases"
+ },
+ {
+  "sku": "trump-slingshot",
+  "name": "Trump Slingshot",
+  "price": 2.99,
+  "currency": "USD",
+  "stripe": "https://buy.stripe.com/00weV61DM3LDdqtcfjeUU0n",
+  "download": "https://github.com/SimoesCTT/trump-slingshot/releases"
+ }
+]
