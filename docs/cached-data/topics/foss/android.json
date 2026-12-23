@@ -1,9 +1,53 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-23T09:55:44.275242+00:00",
-  "totalCount": 61,
+  "lastUpdated": "2026-12-23T16:39:03.074991+00:00",
+  "totalCount": 62,
   "repositories": [
+    {
+      "id": 1107334174214948566,
+      "name": "aerofiles",
+      "fullName": "abhinaykuma/aerofiles",
+      "owner": {
+        "login": "abhinaykuma",
+        "avatarUrl": "https://github.com/abhinaykuma.png"
+      },
+      "description": "Material You 3 Expressive Android file manager with AES-256 Vault, built-in OCR scanner, Photo Editor, Office/PDF viewers, synced lyrics music player & opt-in automation.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abhinaykuma/aerofiles",
+      "stargazersCount": 14,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-file-manager",
+        "apk",
+        "file-manager",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-3",
+        "material-you",
+        "mobile",
+        "ocr",
+        "offline",
+        "open-source",
+        "pdf-viewer",
+        "privacy",
+        "vault"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abhinaykuma/aerofiles/releases{/id}",
+      "updatedAt": "2026-12-21T06:52:44Z",
+      "latestReleaseDate": "2026-12-21T06:52:44Z",
+      "trendingScore": 14.0,
+      "popularityScore": 14,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
     {
       "id": 8845599191458150356,
       "name": "apex-music-player",
@@ -145,7 +189,7 @@
       "description": "A simple, rational music player for android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OxygenCobalt/Auxio",
-      "stargazersCount": 4620,
+      "stargazersCount": 4622,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -170,8 +214,8 @@
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
       "updatedAt": "2026-08-04T04:07:24Z",
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "trendingScore": 4620.0,
-      "popularityScore": 4620,
+      "trendingScore": 4622.0,
+      "popularityScore": 4622,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +279,7 @@
       "description": "Clean, fast, and Material-driven Android music player with powerful features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mardous/BoomingMusic",
-      "stargazersCount": 658,
+      "stargazersCount": 659,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -256,8 +300,8 @@
       "releasesUrl": "https://api.github.com/repos/mardous/BoomingMusic/releases{/id}",
       "updatedAt": "2026-12-19T19:23:32Z",
       "latestReleaseDate": "2026-12-19T19:23:32Z",
-      "trendingScore": 658.0,
-      "popularityScore": 658,
+      "trendingScore": 659.0,
+      "popularityScore": 659,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -614,7 +658,7 @@
       "description": "Open-source, ad-free Android multimedia recorder with background video recording, screen recording, live streaming, and remote camera control",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/anonfaded/FadCam",
-      "stargazersCount": 2992,
+      "stargazersCount": 2991,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -640,8 +684,8 @@
       "releasesUrl": "https://api.github.com/repos/anonfaded/FadCam/releases{/id}",
       "updatedAt": "2026-08-17T23:04:17Z",
       "latestReleaseDate": "2026-08-17T23:04:17Z",
-      "trendingScore": 2992.0,
-      "popularityScore": 2992,
+      "trendingScore": 2991.0,
+      "popularityScore": 2991,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -691,7 +735,7 @@
       "description": "Easy app for managing your files without ads, respecting your privacy & security",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/File-Manager",
-      "stargazersCount": 1964,
+      "stargazersCount": 1963,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -704,8 +748,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/File-Manager/releases{/id}",
       "updatedAt": "2026-11-21T17:08:59Z",
       "latestReleaseDate": "2026-11-21T17:08:59Z",
-      "trendingScore": 1964.0,
-      "popularityScore": 1964,
+      "trendingScore": 1963.0,
+      "popularityScore": 1963,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -770,7 +814,7 @@
       "description": "Browse your memories without any interruptions with this photo and video gallery",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Gallery",
-      "stargazersCount": 4064,
+      "stargazersCount": 4066,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -783,8 +827,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Gallery/releases{/id}",
       "updatedAt": "2026-11-21T17:10:55Z",
       "latestReleaseDate": "2026-11-21T17:10:55Z",
-      "trendingScore": 4064.0,
-      "popularityScore": 4064,
+      "trendingScore": 4066.0,
+      "popularityScore": 4066,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1186,7 +1230,7 @@
       "description": "Ultra-efficient, battery-friendly Matrix digital rain live wallpaper for Android (FOSS, 0% standby CPU)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kushchou/matrixrain",
-      "stargazersCount": 27,
+      "stargazersCount": 29,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1202,8 +1246,8 @@
       "releasesUrl": "https://api.github.com/repos/kushchou/matrixrain/releases{/id}",
       "updatedAt": "2026-12-15T06:30:46Z",
       "latestReleaseDate": "2026-12-15T06:30:46Z",
-      "trendingScore": 27.0,
-      "popularityScore": 27,
+      "trendingScore": 29.0,
+      "popularityScore": 29,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1367,7 +1411,7 @@
       "description": "An F-Droid client with modern UI and an arsenal of extra features.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/NeoApplications/Neo-Store",
-      "stargazersCount": 5903,
+      "stargazersCount": 5904,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1379,8 +1423,8 @@
       "releasesUrl": "https://api.github.com/repos/NeoApplications/Neo-Store/releases{/id}",
       "updatedAt": "2026-10-23T00:58:55Z",
       "latestReleaseDate": "2026-10-23T00:58:55Z",
-      "trendingScore": 5903.0,
-      "popularityScore": 5903,
+      "trendingScore": 5904.0,
+      "popularityScore": 5904,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1468,7 +1512,7 @@
       "description": "Markdown Editor & Notebook for Android built with Jetpack Compose.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/YangDai2003/OpenNote-Compose",
-      "stargazersCount": 781,
+      "stargazersCount": 780,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1496,8 +1540,8 @@
       "releasesUrl": "https://api.github.com/repos/YangDai2003/OpenNote-Compose/releases{/id}",
       "updatedAt": "2025-09-17T15:20:17Z",
       "latestReleaseDate": "2025-09-17T15:20:17Z",
-      "trendingScore": 781.0,
-      "popularityScore": 781,
+      "trendingScore": 780.0,
+      "popularityScore": 780,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1533,8 +1577,8 @@
         "opensource"
       ],
       "releasesUrl": "https://api.github.com/repos/Fandroid745/Open-notes/releases{/id}",
-      "updatedAt": "2026-12-22T15:58:33Z",
-      "latestReleaseDate": "2026-12-22T15:58:33Z",
+      "updatedAt": "2026-12-23T13:54:38Z",
+      "latestReleaseDate": "2026-12-23T13:54:38Z",
       "trendingScore": 73.0,
       "popularityScore": 73,
       "dailyStars": 0,
@@ -1554,7 +1598,7 @@
       "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
-      "stargazersCount": 260,
+      "stargazersCount": 269,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1582,8 +1626,8 @@
       "releasesUrl": "https://api.github.com/repos/bonfiglioalessio/openLauncher/releases{/id}",
       "updatedAt": "2026-12-22T08:48:54Z",
       "latestReleaseDate": "2026-12-22T08:48:54Z",
-      "trendingScore": 260.0,
-      "popularityScore": 260,
+      "trendingScore": 269.0,
+      "popularityScore": 269,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1621,8 +1665,8 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/BEKO2210/ordo/releases{/id}",
-      "updatedAt": "2026-12-23T02:34:36Z",
-      "latestReleaseDate": "2026-12-23T02:34:36Z",
+      "updatedAt": "2026-12-23T13:54:16Z",
+      "latestReleaseDate": "2026-12-23T13:54:16Z",
       "trendingScore": 20.0,
       "popularityScore": 20,
       "dailyStars": 0,
@@ -1688,7 +1732,7 @@
       "description": "A handy phone call manager with phonebook, number blocking and multi-SIM support",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Phone",
-      "stargazersCount": 1453,
+      "stargazersCount": 1454,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1701,8 +1745,8 @@
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Phone/releases{/id}",
       "updatedAt": "2026-02-03T02:36:25Z",
       "latestReleaseDate": "2026-02-03T02:36:25Z",
-      "trendingScore": 1453.0,
-      "popularityScore": 1453,
+      "trendingScore": 1454.0,
+      "popularityScore": 1454,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -1873,8 +1917,8 @@
         "storyteller"
       ],
       "releasesUrl": "https://api.github.com/repos/pkmetski/riffle/releases{/id}",
-      "updatedAt": "2026-12-22T14:10:08Z",
-      "latestReleaseDate": "2026-12-22T14:10:08Z",
+      "updatedAt": "2026-12-23T14:08:59Z",
+      "latestReleaseDate": "2026-12-23T14:08:59Z",
       "trendingScore": 18.0,
       "popularityScore": 18,
       "dailyStars": 0,
@@ -1894,7 +1938,7 @@
       "description": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kitsumed/ShizuCallRecorder",
-      "stargazersCount": 2413,
+      "stargazersCount": 2418,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -1911,8 +1955,8 @@
       "releasesUrl": "https://api.github.com/repos/kitsumed/ShizuCallRecorder/releases{/id}",
       "updatedAt": "2026-12-20T23:41:29Z",
       "latestReleaseDate": "2026-12-20T23:41:29Z",
-      "trendingScore": 2413.0,
-      "popularityScore": 2413,
+      "trendingScore": 2418.0,
+      "popularityScore": 2418,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2122,7 +2166,7 @@
       "description": "Track your network and data usage with privacy",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leekleak/traffic-light",
-      "stargazersCount": 991,
+      "stargazersCount": 990,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2139,8 +2183,8 @@
       "releasesUrl": "https://api.github.com/repos/leekleak/traffic-light/releases{/id}",
       "updatedAt": "2026-12-22T17:21:38Z",
       "latestReleaseDate": "2026-12-22T17:21:38Z",
-      "trendingScore": 991.0,
-      "popularityScore": 991,
+      "trendingScore": 990.0,
+      "popularityScore": 990,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2205,7 +2249,7 @@
       "description": "Android OTG Ventoy-style USB writer - GPL-3.0-only, ad-free, available on F-Droid",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GPLaider/Ventoid",
-      "stargazersCount": 503,
+      "stargazersCount": 504,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2223,8 +2267,8 @@
       "releasesUrl": "https://api.github.com/repos/GPLaider/Ventoid/releases{/id}",
       "updatedAt": "2026-12-05T04:53:33Z",
       "latestReleaseDate": "2026-12-05T04:53:33Z",
-      "trendingScore": 503.0,
-      "popularityScore": 503,
+      "trendingScore": 504.0,
+      "popularityScore": 504,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -2274,7 +2318,7 @@
       "description": "A full-featured open-source Android launcher in 0.7 MB. No libraries, no ads, no internet permission.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/krishnanunnir/vulcan-launcher",
-      "stargazersCount": 175,
+      "stargazersCount": 176,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -2297,8 +2341,8 @@
       "releasesUrl": "https://api.github.com/repos/krishnanunnir/vulcan-launcher/releases{/id}",
       "updatedAt": "2026-12-18T15:33:12Z",
       "latestReleaseDate": "2026-12-18T15:33:12Z",
-      "trendingScore": 175.0,
-      "popularityScore": 175,
+      "trendingScore": 176.0,
+      "popularityScore": 176,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
