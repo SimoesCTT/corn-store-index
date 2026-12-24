@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-23T19:53:43.334345+00:00",
+  "lastUpdated": "2026-12-24T10:09:13.654384+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2392,
+      "stargazersCount": 2396,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2392.0,
-      "popularityScore": 2392,
+      "trendingScore": 2396.0,
+      "popularityScore": 2396,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1287,
+      "stargazersCount": 1290,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1287.0,
-      "popularityScore": 1287,
+      "trendingScore": 1290.0,
+      "popularityScore": 1290,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +235,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1471,
+      "stargazersCount": 1473,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -248,8 +248,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1471.0,
-      "popularityScore": 1471,
+      "trendingScore": 1473.0,
+      "popularityScore": 1473,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -348,7 +348,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 195,
+      "stargazersCount": 196,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -363,8 +363,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 195.0,
-      "popularityScore": 195,
+      "trendingScore": 196.0,
+      "popularityScore": 196,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -448,7 +448,7 @@
       "description": "An application designed to silently protect user data from powerful adversaries.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bakad3v/Android-AntiForensic-Tools",
-      "stargazersCount": 226,
+      "stargazersCount": 225,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -459,8 +459,8 @@
       "releasesUrl": "https://api.github.com/repos/bakad3v/Android-AntiForensic-Tools/releases{/id}",
       "updatedAt": "2026-11-25T04:33:15Z",
       "latestReleaseDate": "2026-11-25T04:33:15Z",
-      "trendingScore": 226.0,
-      "popularityScore": 226,
+      "trendingScore": 225.0,
+      "popularityScore": 225,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -524,7 +524,7 @@
       "description": "Simple Android PDF viewer based on pdf.js and content providers. The app doesn't require any permissions. The PDF stream is fed into the sandboxed WebView without giving it access to content or files. CSP is used to enforce that the JavaScript and styling properties within the WebView are entirely static.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/PdfViewer",
-      "stargazersCount": 1087,
+      "stargazersCount": 1088,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -538,8 +538,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/PdfViewer/releases{/id}",
       "updatedAt": "2026-07-30T22:59:39Z",
       "latestReleaseDate": "2026-07-30T22:59:39Z",
-      "trendingScore": 1087.0,
-      "popularityScore": 1087,
+      "trendingScore": 1088.0,
+      "popularityScore": 1088,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -593,7 +593,7 @@
       "description": "A simple app for discovering tools that respects your privacy.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kaleedtc/Privacium",
-      "stargazersCount": 313,
+      "stargazersCount": 314,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -618,8 +618,8 @@
       "releasesUrl": "https://api.github.com/repos/kaleedtc/Privacium/releases{/id}",
       "updatedAt": "2026-12-05T20:32:00Z",
       "latestReleaseDate": "2026-12-05T20:32:00Z",
-      "trendingScore": 313.0,
-      "popularityScore": 313,
+      "trendingScore": 314.0,
+      "popularityScore": 314,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
