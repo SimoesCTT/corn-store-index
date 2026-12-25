@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-24T10:09:13.654384+00:00",
+  "lastUpdated": "2026-12-25T10:14:37.294897+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -15,7 +15,7 @@
       "description": "Source code for 2FAS Pass Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/twofas/2fas-pass-android",
-      "stargazersCount": 347,
+      "stargazersCount": 348,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -26,8 +26,8 @@
       "releasesUrl": "https://api.github.com/repos/twofas/2fas-pass-android/releases{/id}",
       "updatedAt": "2026-12-02T23:37:41Z",
       "latestReleaseDate": "2026-12-02T23:37:41Z",
-      "trendingScore": 347.0,
-      "popularityScore": 347,
+      "trendingScore": 348.0,
+      "popularityScore": 348,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2396,
+      "stargazersCount": 2401,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2396.0,
-      "popularityScore": 2396,
+      "trendingScore": 2401.0,
+      "popularityScore": 2401,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -115,7 +115,7 @@
       "description": "Powerful privacy tool to lock apps from intruders",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aload0/AppLock",
-      "stargazersCount": 920,
+      "stargazersCount": 921,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -131,8 +131,8 @@
       "releasesUrl": "https://api.github.com/repos/aload0/AppLock/releases{/id}",
       "updatedAt": "2026-07-09T06:56:05Z",
       "latestReleaseDate": "2026-07-09T06:56:05Z",
-      "trendingScore": 920.0,
-      "popularityScore": 920,
+      "trendingScore": 921.0,
+      "popularityScore": 921,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1290,
+      "stargazersCount": 1293,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1290.0,
-      "popularityScore": 1290,
+      "trendingScore": 1293.0,
+      "popularityScore": 1293,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -190,7 +190,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 765,
+      "stargazersCount": 766,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -216,8 +216,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
       "updatedAt": "2026-01-18T13:36:44Z",
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "trendingScore": 765.0,
-      "popularityScore": 765,
+      "trendingScore": 766.0,
+      "popularityScore": 766,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -348,7 +348,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 196,
+      "stargazersCount": 198,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -363,8 +363,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 196.0,
-      "popularityScore": 196,
+      "trendingScore": 198.0,
+      "popularityScore": 198,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -524,7 +524,7 @@
       "description": "Simple Android PDF viewer based on pdf.js and content providers. The app doesn't require any permissions. The PDF stream is fed into the sandboxed WebView without giving it access to content or files. CSP is used to enforce that the JavaScript and styling properties within the WebView are entirely static.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/PdfViewer",
-      "stargazersCount": 1088,
+      "stargazersCount": 1090,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -538,8 +538,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/PdfViewer/releases{/id}",
       "updatedAt": "2026-07-30T22:59:39Z",
       "latestReleaseDate": "2026-07-30T22:59:39Z",
-      "trendingScore": 1088.0,
-      "popularityScore": 1088,
+      "trendingScore": 1090.0,
+      "popularityScore": 1090,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
