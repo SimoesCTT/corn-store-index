@@ -1,8 +1,8 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-27T10:08:06.084829+00:00",
-  "totalCount": 22,
+  "lastUpdated": "2026-12-28T11:14:41.868855+00:00",
+  "totalCount": 21,
   "repositories": [
     {
       "id": 2184408259867453264,
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2405,
+      "stargazersCount": 2406,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2405.0,
-      "popularityScore": 2405,
+      "trendingScore": 2406.0,
+      "popularityScore": 2406,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -115,7 +115,7 @@
       "description": "Powerful privacy tool to lock apps from intruders",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aload0/AppLock",
-      "stargazersCount": 922,
+      "stargazersCount": 923,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -131,8 +131,8 @@
       "releasesUrl": "https://api.github.com/repos/aload0/AppLock/releases{/id}",
       "updatedAt": "2026-07-09T06:56:05Z",
       "latestReleaseDate": "2026-07-09T06:56:05Z",
-      "trendingScore": 922.0,
-      "popularityScore": 922,
+      "trendingScore": 923.0,
+      "popularityScore": 923,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1297,
+      "stargazersCount": 1298,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,8 +171,40 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1297.0,
-      "popularityScore": 1297,
+      "trendingScore": 1298.0,
+      "popularityScore": 1298,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5577659902132321089,
+      "name": "AstraCrypt",
+      "fullName": "gromif/AstraCrypt",
+      "owner": {
+        "login": "gromif",
+        "avatarUrl": "https://github.com/gromif.png"
+      },
+      "description": "Hide and encrypt your files with modern security standards.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gromif/AstraCrypt",
+      "stargazersCount": 160,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "jetpack-compose",
+        "kotlin",
+        "security"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gromif/AstraCrypt/releases{/id}",
+      "updatedAt": "2025-09-22T17:02:36Z",
+      "latestReleaseDate": "2025-09-22T17:02:36Z",
+      "trendingScore": 160.0,
+      "popularityScore": 160,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -190,7 +222,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 765,
+      "stargazersCount": 766,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -216,8 +248,8 @@
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
       "updatedAt": "2026-01-18T13:36:44Z",
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "trendingScore": 765.0,
-      "popularityScore": 765,
+      "trendingScore": 766.0,
+      "popularityScore": 766,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +267,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1474,
+      "stargazersCount": 1475,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -248,8 +280,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1474.0,
-      "popularityScore": 1474,
+      "trendingScore": 1475.0,
+      "popularityScore": 1475,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -304,7 +336,7 @@
       "description": "Copy links from the sharing menu with automatic removal of shorteners and trackers.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/WSTxda/Clippy",
-      "stargazersCount": 449,
+      "stargazersCount": 450,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -329,8 +361,8 @@
       "releasesUrl": "https://api.github.com/repos/WSTxda/Clippy/releases{/id}",
       "updatedAt": "2026-02-22T23:50:06Z",
       "latestReleaseDate": "2026-02-22T23:50:06Z",
-      "trendingScore": 449.0,
-      "popularityScore": 449,
+      "trendingScore": 450.0,
+      "popularityScore": 450,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -348,7 +380,7 @@
       "description": "Android Work Profile isolation app modernized with current security patches and a Material Design 3 UI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kenneth-Cho-InfoSec/Haven",
-      "stargazersCount": 199,
+      "stargazersCount": 200,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -363,8 +395,8 @@
       "releasesUrl": "https://api.github.com/repos/Kenneth-Cho-InfoSec/Haven/releases{/id}",
       "updatedAt": "2026-11-25T00:21:59Z",
       "latestReleaseDate": "2026-11-25T00:21:59Z",
-      "trendingScore": 199.0,
-      "popularityScore": 199,
+      "trendingScore": 200.0,
+      "popularityScore": 200,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -557,7 +589,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1045,
+      "stargazersCount": 1048,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -574,8 +606,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-22T21:50:30Z",
       "latestReleaseDate": "2026-12-22T21:50:30Z",
-      "trendingScore": 1045.0,
-      "popularityScore": 1045,
+      "trendingScore": 1048.0,
+      "popularityScore": 1048,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -725,7 +757,7 @@
       "description": "Radio frequency scanner with recon and offensive capabilities",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thomasbuilds/Spectre",
-      "stargazersCount": 234,
+      "stargazersCount": 237,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -749,102 +781,8 @@
       "releasesUrl": "https://api.github.com/repos/thomasbuilds/Spectre/releases{/id}",
       "updatedAt": "2026-07-30T10:47:15Z",
       "latestReleaseDate": "2026-07-30T10:47:15Z",
-      "trendingScore": 234.0,
-      "popularityScore": 234,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 2720625552745440181,
-      "name": "VD-Google",
-      "fullName": "VD171/VD-Google",
-      "owner": {
-        "login": "VD171",
-        "avatarUrl": "https://github.com/VD171.png"
-      },
-      "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. Zero telemetry, root required.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/VD171/VD-Google",
-      "stargazersCount": 183,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "attestation",
-        "droidguard",
-        "gemini",
-        "google-wallet",
-        "jetpack-compose",
-        "kernelsu",
-        "kotlin",
-        "lsposed",
-        "magisk",
-        "material3",
-        "nfc",
-        "no-telemetry",
-        "play-integrity",
-        "play-protect",
-        "privacy",
-        "rcs",
-        "root",
-        "security",
-        "vdgoogle"
-      ],
-      "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
-      "updatedAt": "2026-12-23T02:10:09Z",
-      "latestReleaseDate": "2026-12-23T02:10:09Z",
-      "trendingScore": 183.0,
-      "popularityScore": 183,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 5715408653811531940,
-      "name": "VD-Infos",
-      "fullName": "VD171/VD-Infos",
-      "owner": {
-        "login": "VD171",
-        "avatarUrl": "https://github.com/VD171.png"
-      },
-      "description": "The VD Infos app reads several of these details and information to show you an example of what can be captured from your device in use.\u200b A.k.a VDInfos, VDInfo, VD Info.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/VD171/VD-Infos",
-      "stargazersCount": 213,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anti-detection",
-        "attestation",
-        "device-fingerprint",
-        "diagnostics",
-        "hook-detection",
-        "kernelsu",
-        "keystore",
-        "kotlin",
-        "lsposed",
-        "magisk",
-        "play-integrity",
-        "privacy",
-        "reverse-engineering",
-        "root-detection",
-        "scanner",
-        "security",
-        "spoof-detection",
-        "tamper-detection",
-        "tee"
-      ],
-      "releasesUrl": "https://api.github.com/repos/VD171/VD-Infos/releases{/id}",
-      "updatedAt": "2026-12-22T18:43:38Z",
-      "latestReleaseDate": "2026-12-22T18:43:38Z",
-      "trendingScore": 213.0,
-      "popularityScore": 213,
+      "trendingScore": 237.0,
+      "popularityScore": 237,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
