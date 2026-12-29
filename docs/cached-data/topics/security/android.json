@@ -1,8 +1,8 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-28T11:14:41.868855+00:00",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-29T10:49:24.597251+00:00",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 2184408259867453264,
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2406,
+      "stargazersCount": 2408,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2406.0,
-      "popularityScore": 2406,
+      "trendingScore": 2408.0,
+      "popularityScore": 2408,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -80,7 +80,7 @@
       "description": "Unlock your Android phone with an alternative PIN, and run any root command when you enter it. Works before the first unlock after a reboot. (Xposed)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leohearts/AlternativeUnlockXposed",
-      "stargazersCount": 219,
+      "stargazersCount": 220,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -96,8 +96,8 @@
       "releasesUrl": "https://api.github.com/repos/leohearts/AlternativeUnlockXposed/releases{/id}",
       "updatedAt": "2026-10-07T04:47:19Z",
       "latestReleaseDate": "2026-10-07T04:47:19Z",
-      "trendingScore": 219.0,
-      "popularityScore": 219,
+      "trendingScore": 220.0,
+      "popularityScore": 220,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -115,7 +115,7 @@
       "description": "Powerful privacy tool to lock apps from intruders",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aload0/AppLock",
-      "stargazersCount": 923,
+      "stargazersCount": 924,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -131,8 +131,8 @@
       "releasesUrl": "https://api.github.com/repos/aload0/AppLock/releases{/id}",
       "updatedAt": "2026-07-09T06:56:05Z",
       "latestReleaseDate": "2026-07-09T06:56:05Z",
-      "trendingScore": 923.0,
-      "popularityScore": 923,
+      "trendingScore": 924.0,
+      "popularityScore": 924,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -150,7 +150,7 @@
       "description": "Verify apps easily.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/soupslurpr/AppVerifier",
-      "stargazersCount": 1298,
+      "stargazersCount": 1300,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -171,40 +171,8 @@
       "releasesUrl": "https://api.github.com/repos/soupslurpr/AppVerifier/releases{/id}",
       "updatedAt": "2025-04-23T02:06:39Z",
       "latestReleaseDate": "2025-04-23T02:06:39Z",
-      "trendingScore": 1298.0,
-      "popularityScore": 1298,
-      "dailyStars": 0,
-      "availablePlatforms": [
-        "Android"
-      ],
-      "downloadCount": 0
-    },
-    {
-      "id": 5577659902132321089,
-      "name": "AstraCrypt",
-      "fullName": "gromif/AstraCrypt",
-      "owner": {
-        "login": "gromif",
-        "avatarUrl": "https://github.com/gromif.png"
-      },
-      "description": "Hide and encrypt your files with modern security standards.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/gromif/AstraCrypt",
-      "stargazersCount": 160,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "app",
-        "jetpack-compose",
-        "kotlin",
-        "security"
-      ],
-      "releasesUrl": "https://api.github.com/repos/gromif/AstraCrypt/releases{/id}",
-      "updatedAt": "2025-09-22T17:02:36Z",
-      "latestReleaseDate": "2025-09-22T17:02:36Z",
-      "trendingScore": 160.0,
-      "popularityScore": 160,
+      "trendingScore": 1300.0,
+      "popularityScore": 1300,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -267,7 +235,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1475,
+      "stargazersCount": 1477,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -280,8 +248,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1475.0,
-      "popularityScore": 1475,
+      "trendingScore": 1477.0,
+      "popularityScore": 1477,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -299,7 +267,7 @@
       "description": "Notes. Encrypted. Local. Nothing more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CipherApps/cipher-notes",
-      "stargazersCount": 50,
+      "stargazersCount": 51,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -317,8 +285,8 @@
       "releasesUrl": "https://api.github.com/repos/CipherApps/cipher-notes/releases{/id}",
       "updatedAt": "2026-09-19T10:58:51Z",
       "latestReleaseDate": "2026-09-19T10:58:51Z",
-      "trendingScore": 50.0,
-      "popularityScore": 50,
+      "trendingScore": 51.0,
+      "popularityScore": 51,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -414,7 +382,7 @@
       "description": "A realtime malware scanner (fork of Divestos version)| Maintained by: Hopefully Someone",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MaintainTeam/Hypatia",
-      "stargazersCount": 503,
+      "stargazersCount": 504,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -425,8 +393,8 @@
       "releasesUrl": "https://api.github.com/repos/MaintainTeam/Hypatia/releases{/id}",
       "updatedAt": "2026-02-20T17:47:33Z",
       "latestReleaseDate": "2026-02-20T17:47:33Z",
-      "trendingScore": 503.0,
-      "popularityScore": 503,
+      "trendingScore": 504.0,
+      "popularityScore": 504,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -589,7 +557,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1048,
+      "stargazersCount": 1050,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -606,8 +574,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-22T21:50:30Z",
       "latestReleaseDate": "2026-12-22T21:50:30Z",
-      "trendingScore": 1048.0,
-      "popularityScore": 1048,
+      "trendingScore": 1050.0,
+      "popularityScore": 1050,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -669,7 +637,7 @@
       "description": "An Activist Grade Privacy & Security App that provides multi-layered defense by isolating data within encrypted sandbox, inaccessible to other apps, the OS, or unauthorized physical extraction - With the Belief \"Privacy Without the Tradeoff of Ease\"",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/duckniii/SeekPrivacy",
-      "stargazersCount": 92,
+      "stargazersCount": 94,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -697,8 +665,8 @@
       "releasesUrl": "https://api.github.com/repos/duckniii/SeekPrivacy/releases{/id}",
       "updatedAt": "2026-07-07T16:59:04Z",
       "latestReleaseDate": "2026-07-07T16:59:04Z",
-      "trendingScore": 92.0,
-      "popularityScore": 92,
+      "trendingScore": 94.0,
+      "popularityScore": 94,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -783,6 +751,100 @@
       "latestReleaseDate": "2026-07-30T10:47:15Z",
       "trendingScore": 237.0,
       "popularityScore": 237,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 2720625552745440181,
+      "name": "VD-Google",
+      "fullName": "VD171/VD-Google",
+      "owner": {
+        "login": "VD171",
+        "avatarUrl": "https://github.com/VD171.png"
+      },
+      "description": "Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations, Play Protect Certification) read on-device. Zero telemetry, root required.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VD171/VD-Google",
+      "stargazersCount": 184,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apatch",
+        "attestation",
+        "droidguard",
+        "gemini",
+        "google-wallet",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "material3",
+        "nfc",
+        "no-telemetry",
+        "play-integrity",
+        "play-protect",
+        "privacy",
+        "rcs",
+        "root",
+        "security",
+        "vdgoogle"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VD171/VD-Google/releases{/id}",
+      "updatedAt": "2026-12-28T18:14:12Z",
+      "latestReleaseDate": "2026-12-28T18:14:12Z",
+      "trendingScore": 184.0,
+      "popularityScore": 184,
+      "dailyStars": 0,
+      "availablePlatforms": [
+        "Android"
+      ],
+      "downloadCount": 0
+    },
+    {
+      "id": 5715408653811531940,
+      "name": "VD-Infos",
+      "fullName": "VD171/VD-Infos",
+      "owner": {
+        "login": "VD171",
+        "avatarUrl": "https://github.com/VD171.png"
+      },
+      "description": "The VD Infos app reads several of these details and information to show you an example of what can be captured from your device in use.\u200b A.k.a VDInfos, VDInfo, VD Info.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VD171/VD-Infos",
+      "stargazersCount": 215,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anti-detection",
+        "attestation",
+        "device-fingerprint",
+        "diagnostics",
+        "hook-detection",
+        "kernelsu",
+        "keystore",
+        "kotlin",
+        "lsposed",
+        "magisk",
+        "play-integrity",
+        "privacy",
+        "reverse-engineering",
+        "root-detection",
+        "scanner",
+        "security",
+        "spoof-detection",
+        "tamper-detection",
+        "tee"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VD171/VD-Infos/releases{/id}",
+      "updatedAt": "2026-12-28T19:27:44Z",
+      "latestReleaseDate": "2026-12-28T19:27:44Z",
+      "trendingScore": 215.0,
+      "popularityScore": 215,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
