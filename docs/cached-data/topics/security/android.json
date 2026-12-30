@@ -1,7 +1,7 @@
 {
   "category": "topic",
   "platform": "android",
-  "lastUpdated": "2026-12-29T10:49:24.597251+00:00",
+  "lastUpdated": "2026-12-30T10:37:20.629700+00:00",
   "totalCount": 22,
   "repositories": [
     {
@@ -45,7 +45,7 @@
       "description": "A novel Android app store focused on security, privacy, and usability",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/accrescent/accrescent",
-      "stargazersCount": 2408,
+      "stargazersCount": 2410,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -61,8 +61,8 @@
       "releasesUrl": "https://api.github.com/repos/accrescent/accrescent/releases{/id}",
       "updatedAt": "2026-12-08T04:09:51Z",
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "trendingScore": 2408.0,
-      "popularityScore": 2408,
+      "trendingScore": 2410.0,
+      "popularityScore": 2410,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -80,7 +80,7 @@
       "description": "Unlock your Android phone with an alternative PIN, and run any root command when you enter it. Works before the first unlock after a reboot. (Xposed)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leohearts/AlternativeUnlockXposed",
-      "stargazersCount": 220,
+      "stargazersCount": 221,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -96,8 +96,8 @@
       "releasesUrl": "https://api.github.com/repos/leohearts/AlternativeUnlockXposed/releases{/id}",
       "updatedAt": "2026-10-07T04:47:19Z",
       "latestReleaseDate": "2026-10-07T04:47:19Z",
-      "trendingScore": 220.0,
-      "popularityScore": 220,
+      "trendingScore": 221.0,
+      "popularityScore": 221,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -115,7 +115,7 @@
       "description": "Powerful privacy tool to lock apps from intruders",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aload0/AppLock",
-      "stargazersCount": 924,
+      "stargazersCount": 923,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -131,8 +131,8 @@
       "releasesUrl": "https://api.github.com/repos/aload0/AppLock/releases{/id}",
       "updatedAt": "2026-07-09T06:56:05Z",
       "latestReleaseDate": "2026-07-09T06:56:05Z",
-      "trendingScore": 924.0,
-      "popularityScore": 924,
+      "trendingScore": 923.0,
+      "popularityScore": 923,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -235,7 +235,7 @@
       "description": "Modern camera app focused on privacy and security with QR & barcode scanning.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GrapheneOS/Camera",
-      "stargazersCount": 1477,
+      "stargazersCount": 1478,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -248,8 +248,8 @@
       "releasesUrl": "https://api.github.com/repos/GrapheneOS/Camera/releases{/id}",
       "updatedAt": "2026-12-14T07:01:24Z",
       "latestReleaseDate": "2026-12-14T07:01:24Z",
-      "trendingScore": 1477.0,
-      "popularityScore": 1477,
+      "trendingScore": 1478.0,
+      "popularityScore": 1478,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -427,8 +427,8 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleI2P/i2pd-android/releases{/id}",
-      "updatedAt": "2026-10-24T01:42:52Z",
-      "latestReleaseDate": "2026-10-24T01:42:52Z",
+      "updatedAt": "2026-12-29T20:59:55Z",
+      "latestReleaseDate": "2026-12-29T20:59:55Z",
       "trendingScore": 358.0,
       "popularityScore": 358,
       "dailyStars": 0,
@@ -448,7 +448,7 @@
       "description": "An application designed to silently protect user data from powerful adversaries.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bakad3v/Android-AntiForensic-Tools",
-      "stargazersCount": 225,
+      "stargazersCount": 226,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -459,8 +459,8 @@
       "releasesUrl": "https://api.github.com/repos/bakad3v/Android-AntiForensic-Tools/releases{/id}",
       "updatedAt": "2026-11-25T04:33:15Z",
       "latestReleaseDate": "2026-11-25T04:33:15Z",
-      "trendingScore": 225.0,
-      "popularityScore": 225,
+      "trendingScore": 226.0,
+      "popularityScore": 226,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -557,7 +557,7 @@
       "description": "Private photo vault for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonlatsch/Photok",
-      "stargazersCount": 1050,
+      "stargazersCount": 1052,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -574,8 +574,8 @@
       "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
       "updatedAt": "2026-12-22T21:50:30Z",
       "latestReleaseDate": "2026-12-22T21:50:30Z",
-      "trendingScore": 1050.0,
-      "popularityScore": 1050,
+      "trendingScore": 1052.0,
+      "popularityScore": 1052,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
@@ -725,7 +725,7 @@
       "description": "Radio frequency scanner with recon and offensive capabilities",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thomasbuilds/Spectre",
-      "stargazersCount": 237,
+      "stargazersCount": 238,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -734,7 +734,6 @@
         "bluetooth",
         "cellular",
         "gnss",
-        "grapheneos",
         "jetpack-compose",
         "kotlin",
         "material3",
@@ -749,8 +748,8 @@
       "releasesUrl": "https://api.github.com/repos/thomasbuilds/Spectre/releases{/id}",
       "updatedAt": "2026-07-30T10:47:15Z",
       "latestReleaseDate": "2026-07-30T10:47:15Z",
-      "trendingScore": 237.0,
-      "popularityScore": 237,
+      "trendingScore": 238.0,
+      "popularityScore": 238,
       "dailyStars": 0,
       "availablePlatforms": [
         "Android"
